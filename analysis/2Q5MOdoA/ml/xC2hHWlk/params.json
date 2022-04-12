@@ -29,7 +29,7 @@
     "ascending": true
   },
   "calibration": {
-    "calibrationMethod": "SIGMOID"
+    "calibrationMethod": "NO_CALIBRATION"
   },
   "preprocessing": {
     "feature_selection_params": {
