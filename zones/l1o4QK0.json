@@ -53,10 +53,6 @@
     {
       "objectId": "evaluation_data",
       "objectType": "DATASET"
-    },
-    {
-      "objectId": "evaluation_data_s3",
-      "objectType": "DATASET"
     }
   ],
   "shared": [],
