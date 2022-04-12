@@ -2479,6 +2479,10 @@
       {
         "type": "ML_DIAGNOSTICS_ML_ASSERTIONS",
         "enabled": true
+      },
+      {
+        "type": "ML_DIAGNOSTICS_ABNORMAL_PREDICTIONS_DETECTION",
+        "enabled": true
       }
     ]
   },
