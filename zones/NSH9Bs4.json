@@ -1,7 +1,20 @@
 {
   "name": "Data Source",
   "color": "#0F786B",
-  "items": [],
+  "items": [
+    {
+      "objectId": "web_last_year",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "country_gdp",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "crm_last_year",
+      "objectType": "DATASET"
+    }
+  ],
   "shared": [],
   "tags": [],
   "customFields": {},
