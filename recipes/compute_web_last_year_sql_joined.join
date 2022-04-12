@@ -4,84 +4,50 @@
       "table2": 1,
       "table1": 0,
       "conditionsMode": "AND",
-      "rightLimit": {
-        "decisionColumn": {},
-        "maxMatches": 1,
-        "type": "KEEP_LARGEST",
-        "enabled": false
-      },
-      "type": "INNER",
+      "type": "LEFT",
       "outerJoinOnTheLeft": true,
-      "on": [
-        {
-          "column1": {
-            "name": "customer_id",
-            "table": 0
-          },
-          "dateDiffUnit": "DAY",
-          "column2": {
-            "name": "customer_id",
-            "table": 1
-          },
-          "maxMatches": 1,
-          "caseInsensitive": false,
-          "maxDistance": 0,
-          "normalizeText": false,
-          "type": "EQ",
-          "strict": false
-        }
-      ]
+      "on": []
     }
   ],
   "selectedColumns": [
     {
       "name": "customer_id",
-      "type": "string",
       "table": 0
     },
     {
       "name": "ip",
-      "type": "string",
       "table": 0
     },
     {
       "name": "Country",
-      "type": "string",
       "table": 0
     },
     {
       "name": "pages_visited",
-      "type": "double",
       "table": 0
     },
     {
       "name": "campaign",
-      "type": "boolean",
       "table": 0
     },
     {
       "name": "GDP_per_cap",
-      "type": "bigint",
       "table": 0
     },
     {
       "name": "birth",
-      "type": "string",
       "table": 1
     },
     {
       "name": "price_first_item_purchased",
-      "type": "string",
       "table": 1
     },
     {
       "name": "gender",
-      "type": "string",
       "table": 1
     },
     {
       "name": "revenue",
-      "type": "string",
       "table": 1
     }
   ],
@@ -142,56 +108,5 @@
       "computedColumns": []
     }
   ],
-  "computedColumns": [],
-  "postFilter": {
-    "$status": {
-      "schema": {
-        "columns": [
-          {
-            "name": "customer_id",
-            "type": "string"
-          },
-          {
-            "name": "ip",
-            "type": "string"
-          },
-          {
-            "name": "Country",
-            "type": "string"
-          },
-          {
-            "name": "pages_visited",
-            "type": "double"
-          },
-          {
-            "name": "campaign",
-            "type": "boolean"
-          },
-          {
-            "name": "GDP_per_cap",
-            "type": "bigint"
-          },
-          {
-            "name": "birth",
-            "type": "string"
-          },
-          {
-            "name": "price_first_item_purchased",
-            "type": "string"
-          },
-          {
-            "name": "gender",
-            "type": "string"
-          },
-          {
-            "meaning": "LongMeaning",
-            "name": "revenue",
-            "type": "string"
-          }
-        ],
-        "userModified": false
-      }
-    }
-  },
   "enableAutoCastInJoinConditions": false
 }
