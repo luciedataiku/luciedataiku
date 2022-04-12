@@ -9,6 +9,6 @@ SELECT
     "crm_last_year_sql"."price_first_item_purchased" AS "price_first_item_purchased",
     "crm_last_year_sql"."gender" AS "gender",
     "crm_last_year_sql"."revenue" AS "revenue"
-  FROM "CLV_web_last_year_sql" "web_last_year_sql"
-  LEFT JOIN "CLV_crm_last_year_sql" "crm_last_year_sql"
+  FROM "SEDEMO"."MIKEW"."CLV_WEB_LAST_YEAR_SQL" "web_last_year_sql"
+  LEFT JOIN "SEDEMO"."MIKEW"."CLV_CRM_LAST_YEAR_SQL" "crm_last_year_sql"
     ON "web_last_year_sql"."customer_id" = "crm_last_year_sql"."customer_id"
