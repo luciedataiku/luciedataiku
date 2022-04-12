@@ -26,7 +26,7 @@
     "main": {
       "items": [
         {
-          "ref": "new_customer_data_1_sql",
+          "ref": "new_customer_data_1",
           "deps": []
         }
       ]
@@ -44,11 +44,11 @@
   },
   "labels": [],
   "versionTag": {
-    "versionNumber": 19,
+    "versionNumber": 20,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649775491067
+    "lastModifiedOn": 1649777847508
   },
   "creationTag": {
     "versionNumber": 0,
