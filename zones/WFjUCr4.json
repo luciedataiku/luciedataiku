@@ -29,6 +29,10 @@
     {
       "objectId": "customer_clean_r",
       "objectType": "DATASET"
+    },
+    {
+      "objectId": "compute_customer_clean_r",
+      "objectType": "RECIPE"
     }
   ],
   "shared": [],
