@@ -23,6 +23,7 @@
       },
       "latestPartitionsN": 1,
       "maxRecords": 100000,
+      "maxRecordsForDisplay": -1,
       "ordering": {
         "rules": [],
         "enabled": false
@@ -64,7 +65,7 @@
             ],
             "timezone_id": "UTC",
             "appliesTo": "SINGLE_COLUMN",
-            "lang": "auto"
+            "lang": "en_US"
           },
           "alwaysShowComment": false
         },
