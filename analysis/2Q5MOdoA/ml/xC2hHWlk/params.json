@@ -2359,27 +2359,58 @@
     },
     "custom_python": [],
     "plugin_python": {
-      "CustomPyPredAlgo_generalized-linear-models_generalized-linear-models_binary-classification": {
-        "pluginId": "generalized-linear-models",
-        "pluginVersion": "0.1.2",
-        "elementId": "generalized-linear-models_binary-classification",
-        "name": "Generalized Linear Model Classification",
+      "CustomPyPredAlgo_model-lightgbm_model-lightgbm_classification": {
+        "pluginId": "model-lightgbm",
+        "pluginVersion": "1.0.0",
+        "elementId": "model-lightgbm_classification",
+        "name": "LightGBM Classification",
         "params": {
-          "penalty": [
+          "boosting_type": [
+            "gbdt"
+          ],
+          "num_leaves": [
+            50.0,
+            100.0
+          ],
+          "max_depth": [
+            50.0,
+            100.0
+          ],
+          "learning_rate": [
+            0.2
+          ],
+          "n_estimators": [
+            50.0,
+            100.0
+          ],
+          "early_stopping": false,
+          "early_stopping_rounds": 4.0,
+          "min_split_gain": [
             0.0
           ],
-          "family_name": "binomial",
-          "binomial_link": "logit",
-          "gamma_link": "inverse_power",
-          "gaussian_link": "identity",
-          "inverse_gaussian_link": "inverse_squared",
-          "poisson_link": "log",
-          "negative_binomial_link": "log",
-          "tweedie_link": "log",
-          "offset_mode": "BASIC",
-          "alpha": 1.0,
-          "power": 1.0,
-          "var_power": 1.0
+          "min_child_weight": [
+            0.001
+          ],
+          "min_child_samples": [
+            20.0
+          ],
+          "subsample": [
+            1.0
+          ],
+          "subsample_freq": [
+            0.0
+          ],
+          "colsample_bytree": [
+            1.0
+          ],
+          "reg_alpha": [
+            0.0
+          ],
+          "reg_lambda": [
+            0.0
+          ],
+          "random_state": 1337.0,
+          "n_jobs": 4.0
         },
         "supportsSampleWeights": false,
         "acceptsSparseMatrix": false,
