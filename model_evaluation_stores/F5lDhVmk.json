@@ -97,7 +97,7 @@
       "model:name",
       "evaluationDataset:dataset-name"
     ],
-    "graphStyle": "BAR",
+    "graphStyle": "LINE",
     "sortColumn": "refStr",
     "sortDescending": false,
     "showConfidenceIntervals": true,
@@ -105,11 +105,11 @@
   },
   "governSyncOptOut": false,
   "versionTag": {
-    "versionNumber": 75,
+    "versionNumber": 79,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649784175974
+    "lastModifiedOn": 1649784496511
   },
   "creationTag": {
     "versionNumber": 0,
