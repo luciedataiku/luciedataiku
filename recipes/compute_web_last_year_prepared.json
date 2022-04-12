@@ -57,7 +57,7 @@
     "main": {
       "items": [
         {
-          "ref": "web_last_year",
+          "ref": "web_last_year_s3",
           "deps": []
         }
       ]
@@ -83,11 +83,11 @@
   },
   "labels": [],
   "versionTag": {
-    "versionNumber": 5,
+    "versionNumber": 6,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649150632862
+    "lastModifiedOn": 1649772660718
   },
   "creationTag": {
     "versionNumber": 0,
