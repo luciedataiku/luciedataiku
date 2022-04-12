@@ -17,6 +17,9 @@
             },
             "web_last_year_s3": {
               "repartition": 10
+            },
+            "country_gdp_sqlk": {
+              "repartition": 10
             }
           }
         },
@@ -78,7 +81,7 @@
     "main": {
       "items": [
         {
-          "ref": "web_last_year_prepared",
+          "ref": "web_last_year_sql",
           "appendMode": false
         }
       ]
@@ -86,11 +89,11 @@
   },
   "labels": [],
   "versionTag": {
-    "versionNumber": 8,
+    "versionNumber": 9,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649772773391
+    "lastModifiedOn": 1649781556314
   },
   "creationTag": {
     "versionNumber": 0,
