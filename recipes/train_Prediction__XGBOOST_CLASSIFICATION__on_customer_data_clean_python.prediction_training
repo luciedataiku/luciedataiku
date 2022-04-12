@@ -253,7 +253,7 @@
     "algorithm": "XGBOOST_CLASSIFICATION",
     "gridLength": 1
   },
-  "generatingModelId": "A-CLV-2Q5MOdoA-xC2hHWlk-s29-pp4-m1",
+  "generatingModelId": "A-CLV-2Q5MOdoA-xC2hHWlk-s30-pp4-m1",
   "preprocessing": {
     "reduce": {
       "kept_variance": 0.0,
@@ -937,13 +937,13 @@
       "enabled": false
     },
     "calibration": {
-      "calibrationMethod": "SIGMOID"
+      "calibrationMethod": "NO_CALIBRATION"
     },
     "prediction_type": "BINARY_CLASSIFICATION"
   },
   "operationMode": "TRAIN_SPLITTED_ONLY",
   "partSource": "ACTIVE_VERSION",
-  "modelVersionNamePrefix": "XGBoost (s29)",
+  "modelVersionNamePrefix": "XGBoost (s30)",
   "assertionsParams": {
     "assertions": []
   },
