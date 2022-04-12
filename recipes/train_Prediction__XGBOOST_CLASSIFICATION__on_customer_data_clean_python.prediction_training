@@ -3,95 +3,8 @@
     "envMode": "USE_BUILTIN_MODE"
   },
   "modeling": {
-    "rf_classifier_grid": {
-      "max_features": {
-        "randomMode": "RANGE",
-        "values": [
-          5
-        ],
-        "limit": {
-          "min": 1
-        },
-        "range": {
-          "scaling": "LINEAR",
-          "min": 1,
-          "max": 20,
-          "nbValues": 3
-        },
-        "gridMode": "EXPLICIT"
-      },
-      "max_feature_prop": {
-        "randomMode": "RANGE",
-        "values": [
-          0.3
-        ],
-        "limit": {
-          "min": 1.0E-23,
-          "max": 1.0
-        },
-        "range": {
-          "scaling": "LINEAR",
-          "min": 0.1,
-          "max": 0.7,
-          "nbValues": 3
-        },
-        "gridMode": "EXPLICIT"
-      },
-      "n_jobs": 4,
-      "n_estimators": {
-        "randomMode": "RANGE",
-        "values": [
-          100
-        ],
-        "limit": {
-          "min": 1
-        },
-        "range": {
-          "scaling": "LINEAR",
-          "min": 80,
-          "max": 200,
-          "nbValues": 3
-        },
-        "gridMode": "EXPLICIT"
-      },
-      "selection_mode": "auto",
-      "min_samples_leaf": {
-        "randomMode": "RANGE",
-        "values": [
-          1
-        ],
-        "limit": {
-          "min": 1
-        },
-        "range": {
-          "scaling": "LINEAR",
-          "min": 1,
-          "max": 20,
-          "nbValues": 3
-        },
-        "gridMode": "EXPLICIT"
-      },
-      "enabled": true,
-      "max_tree_depth": {
-        "randomMode": "RANGE",
-        "values": [
-          6,
-          13
-        ],
-        "limit": {
-          "min": 1
-        },
-        "range": {
-          "scaling": "LINEAR",
-          "min": 5,
-          "max": 10,
-          "nbValues": 3
-        },
-        "gridMode": "EXPLICIT"
-      }
-    },
     "computeLearningCurves": false,
-    "max_ensemble_nodes_serialized": 6000,
+    "max_ensemble_nodes_serialized": 0,
     "pluginAlgoCustomGridSearch": false,
     "metrics": {
       "customEvaluationMetricGIB": true,
@@ -127,10 +40,220 @@
       "nContainers": 4
     },
     "skipExpensiveReports": false,
-    "algorithm": "RANDOM_FOREST_CLASSIFICATION",
-    "gridLength": 2
+    "xgboost_grid": {
+      "scale_pos_weight": 1.0,
+      "base_score": 0.5,
+      "seed": 1337,
+      "enable_early_stopping": true,
+      "max_depth": {
+        "randomMode": "RANGE",
+        "values": [
+          3
+        ],
+        "limit": {
+          "min": 1
+        },
+        "range": {
+          "scaling": "LINEAR",
+          "min": 2,
+          "max": 5,
+          "nbValues": 3
+        },
+        "gridMode": "EXPLICIT"
+      },
+      "n_estimators": 300,
+      "booster": {
+        "values": {
+          "dart": {
+            "enabled": false
+          },
+          "gbtree": {
+            "enabled": true
+          }
+        }
+      },
+      "enabled": true,
+      "objective": {
+        "values": {
+          "reg_logistic": {
+            "enabled": false
+          },
+          "reg_linear": {
+            "enabled": true
+          },
+          "binary_logistic": {
+            "enabled": false
+          },
+          "reg_gamma": {
+            "enabled": false
+          },
+          "multi_softprob": {
+            "enabled": false
+          }
+        }
+      },
+      "lambda": {
+        "randomMode": "RANGE",
+        "values": [
+          1.0
+        ],
+        "limit": {
+          "min": 1.0E-23,
+          "max": 1.0
+        },
+        "range": {
+          "scaling": "LINEAR",
+          "min": 0.5,
+          "max": 1.0,
+          "nbValues": 3
+        },
+        "gridMode": "EXPLICIT"
+      },
+      "impute_missing": false,
+      "alpha": {
+        "randomMode": "RANGE",
+        "values": [
+          0.0
+        ],
+        "limit": {
+          "min": 0.0,
+          "max": 1.0
+        },
+        "range": {
+          "scaling": "LINEAR",
+          "min": 0.0,
+          "max": 1.0,
+          "nbValues": 3
+        },
+        "gridMode": "EXPLICIT"
+      },
+      "missing": 0.0,
+      "cpu_tree_method": "auto",
+      "min_child_weight": {
+        "randomMode": "RANGE",
+        "values": [
+          1.0
+        ],
+        "limit": {
+          "min": 0.0
+        },
+        "range": {
+          "scaling": "LINEAR",
+          "min": 0.5,
+          "max": 5.0,
+          "nbValues": 3
+        },
+        "gridMode": "EXPLICIT"
+      },
+      "max_delta_step": {
+        "randomMode": "RANGE",
+        "values": [
+          0.0
+        ],
+        "limit": {
+          "min": 0.0
+        },
+        "range": {
+          "scaling": "LINEAR",
+          "min": 0.0,
+          "max": 1.0,
+          "nbValues": 3
+        },
+        "gridMode": "EXPLICIT"
+      },
+      "colsample_bytree": {
+        "randomMode": "RANGE",
+        "values": [
+          1.0
+        ],
+        "limit": {
+          "min": 1.0E-23,
+          "max": 1.0
+        },
+        "range": {
+          "scaling": "LINEAR",
+          "min": 0.5,
+          "max": 1.0,
+          "nbValues": 3
+        },
+        "gridMode": "EXPLICIT"
+      },
+      "enable_cuda": false,
+      "early_stopping_rounds": 4,
+      "gpu_tree_method": "gpu_exact",
+      "nthread": 4,
+      "subsample": {
+        "randomMode": "RANGE",
+        "values": [
+          1.0
+        ],
+        "limit": {
+          "min": 1.0E-23,
+          "max": 1.0
+        },
+        "range": {
+          "scaling": "LINEAR",
+          "min": 0.5,
+          "max": 1.0,
+          "nbValues": 3
+        },
+        "gridMode": "EXPLICIT"
+      },
+      "colsample_bylevel": {
+        "randomMode": "RANGE",
+        "values": [
+          1.0
+        ],
+        "limit": {
+          "min": 1.0E-23,
+          "max": 1.0
+        },
+        "range": {
+          "scaling": "LINEAR",
+          "min": 0.5,
+          "max": 1.0,
+          "nbValues": 3
+        },
+        "gridMode": "EXPLICIT"
+      },
+      "learning_rate": {
+        "randomMode": "RANGE",
+        "values": [
+          0.2
+        ],
+        "limit": {
+          "min": 1.0E-23,
+          "max": 1.0
+        },
+        "range": {
+          "scaling": "LINEAR",
+          "min": 0.1,
+          "max": 0.5,
+          "nbValues": 3
+        },
+        "gridMode": "EXPLICIT"
+      },
+      "gamma": {
+        "randomMode": "RANGE",
+        "values": [
+          0.0
+        ],
+        "limit": {
+          "min": 0.0
+        },
+        "range": {
+          "scaling": "LINEAR",
+          "min": 0.0,
+          "max": 1.0,
+          "nbValues": 3
+        },
+        "gridMode": "EXPLICIT"
+      }
+    },
+    "algorithm": "XGBOOST_CLASSIFICATION",
+    "gridLength": 1
   },
-  "generatingModelId": "A-CLV-2Q5MOdoA-xC2hHWlk-s28-pp1-m1",
+  "generatingModelId": "A-CLV-2Q5MOdoA-xC2hHWlk-s29-pp4-m1",
   "preprocessing": {
     "reduce": {
       "kept_variance": 0.0,
@@ -671,6 +794,7 @@
         },
         "latestPartitionsN": 1,
         "maxRecords": 100000,
+        "maxRecordsForDisplay": -1,
         "ordering": {
           "rules": [],
           "enabled": false
@@ -753,6 +877,10 @@
         {
           "type": "ML_DIAGNOSTICS_ML_ASSERTIONS",
           "enabled": true
+        },
+        {
+          "type": "ML_DIAGNOSTICS_ABNORMAL_PREDICTIONS_DETECTION",
+          "enabled": true
         }
       ],
       "enabled": true
@@ -815,7 +943,7 @@
   },
   "operationMode": "TRAIN_SPLITTED_ONLY",
   "partSource": "ACTIVE_VERSION",
-  "modelVersionNamePrefix": "Random forest (s28)",
+  "modelVersionNamePrefix": "XGBoost (s29)",
   "assertionsParams": {
     "assertions": []
   },
