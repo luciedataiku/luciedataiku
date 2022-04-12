@@ -1,0 +1,587 @@
+{
+  "dashboardAuthorizations": {
+    "allAuthorized": false,
+    "authorizations": [
+      {
+        "objectRef": {
+          "objectId": "customer_data_clean",
+          "objectType": "DATASET"
+        },
+        "modes": [
+          "READ"
+        ]
+      },
+      {
+        "objectRef": {
+          "objectId": "crm_last_year_sql",
+          "objectType": "DATASET"
+        },
+        "modes": [
+          "READ"
+        ]
+      },
+      {
+        "objectRef": {
+          "objectId": "last_year_join",
+          "objectType": "DATASET"
+        },
+        "modes": [
+          "READ"
+        ]
+      },
+      {
+        "objectRef": {
+          "objectId": "2hfV29H6",
+          "objectType": "SAVED_MODEL"
+        },
+        "modes": [
+          "READ"
+        ]
+      },
+      {
+        "objectRef": {
+          "objectId": "customer_data_clean_python",
+          "objectType": "DATASET"
+        },
+        "modes": [
+          "READ"
+        ]
+      },
+      {
+        "objectRef": {
+          "objectId": "new_customer_data_1_scores",
+          "objectType": "DATASET"
+        },
+        "modes": [
+          "READ"
+        ]
+      },
+      {
+        "objectRef": {
+          "objectId": "new_customer_data_1_scoree",
+          "objectType": "DATASET"
+        },
+        "modes": [
+          "READ"
+        ]
+      },
+      {
+        "objectRef": {
+          "objectId": "crm_last_year_sql_joined",
+          "objectType": "DATASET"
+        },
+        "modes": []
+      },
+      {
+        "objectRef": {
+          "objectId": "new_customer_data_1_scored",
+          "objectType": "DATASET"
+        },
+        "modes": [
+          "READ"
+        ]
+      },
+      {
+        "objectRef": {
+          "objectId": "web_last_year",
+          "objectType": "DATASET"
+        },
+        "modes": []
+      },
+      {
+        "objectRef": {
+          "objectId": "crm_last_year",
+          "objectType": "DATASET"
+        },
+        "modes": []
+      },
+      {
+        "objectRef": {
+          "objectId": "YWRiXw1",
+          "objectType": "WEB_APP"
+        },
+        "modes": [
+          "READ"
+        ]
+      }
+    ]
+  },
+  "exposedObjects": {
+    "objects": [
+      {
+        "type": "DATASET",
+        "localName": "web_last_year_sql",
+        "rules": [
+          {
+            "targetProject": "TEST_COPY_SUBFLOW",
+            "appearOnFlow": true
+          },
+          {
+            "targetProject": "SQL_JOIN_CUSTOMER",
+            "appearOnFlow": true
+          },
+          {
+            "targetProject": "PAT_PROJECT",
+            "appearOnFlow": true
+          },
+          {
+            "targetProject": "CLV_OUTPUT",
+            "appearOnFlow": true
+          },
+          {
+            "targetProject": "CAMILO",
+            "appearOnFlow": true
+          },
+          {
+            "targetProject": "COPYOFCAMILO_CATALINA_ADD",
+            "appearOnFlow": true
+          }
+        ]
+      },
+      {
+        "type": "DATASET",
+        "localName": "crm_last_year_sql",
+        "rules": [
+          {
+            "targetProject": "TEST_COPY_SUBFLOW",
+            "appearOnFlow": true
+          },
+          {
+            "targetProject": "SQL_JOIN_CUSTOMER",
+            "appearOnFlow": true
+          },
+          {
+            "targetProject": "PAT_PROJECT",
+            "appearOnFlow": true
+          },
+          {
+            "targetProject": "CLV_OUTPUT",
+            "appearOnFlow": true
+          },
+          {
+            "targetProject": "CAMILO",
+            "appearOnFlow": true
+          },
+          {
+            "targetProject": "COPYOFCAMILO_CATALINA_ADD",
+            "appearOnFlow": true
+          }
+        ]
+      },
+      {
+        "type": "DATASET",
+        "localName": "customer_data_clean_python",
+        "rules": [
+          {
+            "targetProject": "SALES_DATA_SCORE",
+            "appearOnFlow": true
+          }
+        ]
+      }
+    ]
+  },
+  "projectType": "REGULAR",
+  "projectAppType": "APP_TEMPLATE",
+  "bundleContainerSettings": {
+    "remapping": {
+      "connections": [],
+      "codeEnvs": []
+    },
+    "codeEnvsBehavior": {
+      "envImportSpecificationMode": "SPECIFIED",
+      "importTimeMode": "INSTALL_IF_MISS"
+    }
+  },
+  "bundleExporterSettings": {
+    "exportOptions": {
+      "exportUploads": false,
+      "exportManagedFS": false,
+      "exportAnalysisModels": false,
+      "exportSavedModels": false,
+      "exportManagedFolders": false,
+      "exportModelEvaluationStores": false,
+      "exportAllInputDatasets": false,
+      "exportAllDatasets": false,
+      "exportAllInputManagedFolders": false,
+      "exportGitRepository": false,
+      "exportInsightsData": false,
+      "useManualPluginsInfo": false,
+      "includedDatasetsData": [
+        {
+          "name": "crm_last_year_sql"
+        },
+        {
+          "name": "customer_data_clean_python"
+        },
+        {
+          "name": "customer_data_clean"
+        },
+        {
+          "name": "last_year_join"
+        },
+        {
+          "name": "web_last_year"
+        },
+        {
+          "name": "crm_last_year"
+        }
+      ],
+      "includedSavedModels": [
+        {
+          "id": "2hfV29H6"
+        }
+      ],
+      "includedModelEvaluationStores": [],
+      "includedManagedFolders": [
+        {
+          "id": "U0dK2uPw"
+        }
+      ],
+      "shareAllInputDatasets": false
+    }
+  },
+  "owner": "admin",
+  "permissionsVersion": "V2",
+  "permissions": [],
+  "additionalDashboardUsers": {
+    "users": []
+  },
+  "tutorialProject": false,
+  "settings": {
+    "flowAnchorSourcesAndSinks": false,
+    "flowDisplaySettings": {
+      "zonesGraphRenderingAlgorithm": "DOT_OLDRANK",
+      "zonesGraphConnectZones": true
+    },
+    "gitCommitMode": "AUTO",
+    "disableAutomaticTriggers": false,
+    "integrations": {
+      "integrations": []
+    },
+    "flowBuildSettings": {
+      "mergeSparkPipelines": false,
+      "pruneBeforeSparkPipelines": true,
+      "mergeSqlPipelines": false,
+      "pruneBeforeSqlPipelines": true
+    },
+    "limitsSettings": {
+      "memSampleBytes": {
+        "soft": -1,
+        "hard": -1
+      },
+      "shakerMemTableBytes": {
+        "soft": -1,
+        "hard": -1
+      },
+      "attachmentBytes": {
+        "soft": -1,
+        "hard": -1
+      }
+    },
+    "relocationSettings": {
+      "sqlLikeRecipesInitializationMode": "RESOLVED_TABLE_REFERENCES"
+    },
+    "recipeEnginesPreferences": {
+      "forbiddenEngines": [],
+      "enginesPreferenceOrder": [],
+      "forbiddenByRecipeType": {},
+      "preferenceByRecipeType": {}
+    },
+    "codeEnvs": {
+      "python": {
+        "mode": "INHERIT",
+        "preventOverride": false,
+        "envName": "Python36_VisualML"
+      },
+      "r": {
+        "mode": "INHERIT",
+        "preventOverride": false
+      },
+      "julia": {
+        "mode": "INHERIT",
+        "preventOverride": false
+      }
+    },
+    "container": {
+      "containerMode": "NONE"
+    },
+    "datasetsCreationSettings": {
+      "useGlobal": true,
+      "preferedStorageFormats": "CSV_ESCAPING_NOGZIP_FORHIVE,CSV_EXCEL_GZIP,PARQUET_HIVE",
+      "virtualizable": false,
+      "allowUploadsWithoutConnection": true
+    },
+    "hiveEngineCreationSettings": {
+      "useGlobal": true,
+      "executionEngine": "HIVECLI_LOCAL"
+    },
+    "sparkEngineCreationSettings": {
+      "useGlobal": true,
+      "executionEngine": "SPARK_SUBMIT",
+      "useGlobalMetastore": false
+    },
+    "impalaEngineCreationSettings": {
+      "useGlobal": true,
+      "streamMode": true
+    },
+    "wikiSettings": {
+      "promoted": false
+    },
+    "cluster": {
+      "clusterMode": "INHERIT"
+    },
+    "k8sCluster": {
+      "clusterMode": "EXPLICIT_CLUSTER",
+      "clusterId": ""
+    },
+    "virtualWebAppBackendSettings": {
+      "mode": "INHERIT",
+      "preventOverride": false,
+      "infra": {
+        "containerSelection": {
+          "containerMode": "INHERIT"
+        },
+        "overrideGlobalK8sExposition": false,
+        "exposition": {
+          "type": "local_process",
+          "params": {}
+        },
+        "scaling": {
+          "initialReplicas": 1,
+          "hpa": false,
+          "hpaTargetCPUPercent": 0,
+          "hpaMetrics": [],
+          "hpaMinPods": 0,
+          "hpaMaxPods": 0,
+          "hpaAnnotations": []
+        },
+        "deploymentModifier": {}
+      }
+    },
+    "dkuProperties": []
+  },
+  "name": "Customer Lifetime Value (Baseline)",
+  "imgPattern": 2,
+  "showInitials": false,
+  "metrics": {
+    "probes": [],
+    "engineConfig": {
+      "padRunsWithMetrics": false,
+      "hive": {
+        "active": true,
+        "extraConf": []
+      },
+      "basic": {},
+      "dss": {
+        "active": true,
+        "selection": {
+          "useMemTable": false,
+          "filter": {
+            "distinct": false,
+            "enabled": false
+          },
+          "partitionSelectionMethod": "ALL",
+          "latestPartitionsN": 1,
+          "ordering": {
+            "enabled": false,
+            "rules": []
+          },
+          "samplingMethod": "FULL",
+          "maxRecords": -1,
+          "targetRatio": 0.02,
+          "withinFirstN": -1,
+          "maxReadUncompressedBytes": -1
+        }
+      },
+      "sql": {
+        "active": true
+      },
+      "impala": {
+        "active": true
+      },
+      "spark": {
+        "active": true,
+        "extraConf": []
+      },
+      "python": {}
+    },
+    "displayedState": {
+      "columns": [],
+      "metrics": []
+    }
+  },
+  "metricsChecks": {
+    "runOnBuild": false,
+    "checks": [],
+    "displayedState": {
+      "checks": []
+    }
+  },
+  "versionTag": {
+    "versionNumber": 308,
+    "lastModifiedBy": {
+      "login": "admin"
+    },
+    "lastModifiedOn": 1649771051735
+  },
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "bchisum"
+    },
+    "lastModifiedOn": 1553867149754
+  },
+  "description": "# Introduction\n\nIn this project, we want to predict how much net profit each new customer is going to bring us in total and focus on those who will be high revenue customers.\n\n# Business goals\nThe goal is to build a model to predict how much money a customer will spend, based on his first interactions on our website.\nTo do this, we\u0027ll be using lots of types of data: web traffic data, and historical customer purchases, enriched with open data on countries (GDP).\n\n# How do we do this?\n\nWe have collected several different types of data from our historical customers:\n- Demographic information (age, gender, location)\n- Their actions on our website\n- The marketing campaigns they received\n- Their previous purchases\n\nIn addition, we\u0027re going to use data about their location to enrich our dataset.\n\nUsing a preparation step, we\u0027re going to start by joining the different data sources. Then we\u0027ll enrich that data in order to train the model. Then, we can copy the recipe and apply it to new data, so we can score new users using our model!",
+  "shortDesc": "The goal of this project is to predict customer lifetime value for an online retailer.",
+  "tags": [
+    "retail",
+    "visual recipe",
+    "Data Preparation:Data Cleansing",
+    "Analyst",
+    "Data Scientist",
+    "imported"
+  ],
+  "customFields": {
+    "gdpr_forbid_dataset_export": false,
+    "gdpr_forbid_dataset_sharing": false,
+    "gdpr_forbid_model_creation": false,
+    "gdpr_forbid_uploaded_datasets": false
+  },
+  "checklists": {
+    "checklists": [
+      {
+        "id": "9380cc",
+        "title": "Next Steps",
+        "createdOn": 0,
+        "items": [
+          {
+            "done": true,
+            "text": "Import Datasets",
+            "createdOn": 1554292515189,
+            "createdBy": "tgandhi",
+            "stateChangedOn": 0
+          },
+          {
+            "done": true,
+            "text": "Join Web and Crm data",
+            "createdOn": 1554292525673,
+            "createdBy": "tgandhi",
+            "stateChangedOn": 0
+          },
+          {
+            "done": true,
+            "text": "Clean and prepare data",
+            "createdOn": 1554292535798,
+            "createdBy": "tgandhi",
+            "stateChangedOn": 0
+          },
+          {
+            "done": true,
+            "text": "Determine optimal model",
+            "createdOn": 1554292547142,
+            "createdBy": "tgandhi",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "Score new customers on deployed model",
+            "createdOn": 1554292556541,
+            "createdBy": "tgandhi",
+            "stateChangedOn": 0
+          },
+          {
+            "done": true,
+            "text": "@tgandhi please look at this!",
+            "createdOn": 1563384315287,
+            "createdBy": "kgross",
+            "stateChangedOn": 0
+          },
+          {
+            "done": true,
+            "text": "@bchisum please do X",
+            "createdOn": 1578427881950,
+            "createdBy": "wnowak",
+            "stateChangedOn": 0
+          },
+          {
+            "done": true,
+            "text": "@jbjansen please do this!",
+            "createdOn": 1581099772817,
+            "createdBy": "wnowak",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "@gcase please do this.",
+            "createdOn": 1584556900892,
+            "createdBy": "wnowak",
+            "stateChangedOn": 0
+          },
+          {
+            "done": true,
+            "text": "@jposada please do some work on this",
+            "createdOn": 1590008469044,
+            "createdBy": "amajethia",
+            "stateChangedOn": 0
+          },
+          {
+            "done": true,
+            "text": "@clee check my work",
+            "createdOn": 1595534606342,
+            "createdBy": "rshipchandler",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "@clee can you look at my recipe\n",
+            "createdOn": 1596217269719,
+            "createdBy": "rshipchandler",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "@clee can you build the model\n",
+            "createdOn": 1600274487562,
+            "createdBy": "rshipchandler",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "@sam can you look at my recipe\n",
+            "createdOn": 1601051881141,
+            "createdBy": "rshipchandler",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "@pavan can you look at my flow\n\n",
+            "createdOn": 1601406747019,
+            "createdBy": "rshipchandler",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "@richard hey can you look at my flow",
+            "createdOn": 1602183564966,
+            "createdBy": "rshipchandler",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "@paresh can youlook at flow\n",
+            "createdOn": 1602188166290,
+            "createdBy": "rshipchandler",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "@ross can you at my flow\n",
+            "createdOn": 1602276100197,
+            "createdBy": "rshipchandler",
+            "stateChangedOn": 0
+          }
+        ]
+      }
+    ]
+  }
+}

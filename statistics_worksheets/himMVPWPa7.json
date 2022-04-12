@@ -1,0 +1,308 @@
+{
+  "dataSpec": {
+    "inputDatasetSmartName": "web_last_year_sql",
+    "datasetSelection": {
+      "useMemTable": false,
+      "filter": {
+        "distinct": false,
+        "enabled": false
+      },
+      "partitionSelectionMethod": "ALL",
+      "latestPartitionsN": 1,
+      "ordering": {
+        "enabled": false,
+        "rules": []
+      },
+      "samplingMethod": "HEAD_SEQUENTIAL",
+      "maxRecords": 100000,
+      "targetRatio": 0.02,
+      "withinFirstN": -1,
+      "maxReadUncompressedBytes": -1
+    },
+    "autoRefreshSample": true,
+    "refreshTrigger": 0,
+    "containerSelection": {
+      "containerMode": "INHERIT"
+    }
+  },
+  "rootCard": {
+    "type": "worksheet_root",
+    "confidenceLevel": 0.95,
+    "showConfidenceInterval": false,
+    "highlightFilter": {
+      "type": "anum",
+      "column": "Country",
+      "values": [
+        "United States"
+      ],
+      "name": "Country: United States"
+    },
+    "cards": [
+      {
+        "type": "univariate_header",
+        "showHistogram": true,
+        "showQuantile": true,
+        "showFrequencyTable": true,
+        "showSummary": true,
+        "showBoxPlot": true,
+        "showCumulativeDistributionFunction": false,
+        "xColumns": [
+          {
+            "name": "Country",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "pages_visited",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "GDP_per_cap",
+            "type": "CONTINUOUS"
+          }
+        ],
+        "cards": [
+          {
+            "type": "column_card",
+            "column": {
+              "name": "Country",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "highlightFilter": {
+                  "type": "anum",
+                  "column": "Country",
+                  "values": [
+                    "United States"
+                  ],
+                  "name": "Country: United States"
+                },
+                "column": {
+                  "name": "Country",
+                  "type": "CATEGORICAL"
+                },
+                "id": "Gpr9svI"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "Country",
+                  "type": "CATEGORICAL"
+                },
+                "id": "JPkNaUH"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "Country",
+                  "type": "CATEGORICAL"
+                },
+                "id": "pZkBEEJ"
+              }
+            ],
+            "id": "6IavbV1"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "pages_visited",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "highlightFilter": {
+                  "type": "anum",
+                  "column": "Country",
+                  "values": [
+                    "United States"
+                  ],
+                  "name": "Country: United States"
+                },
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "pages_visited",
+                  "type": "CONTINUOUS"
+                },
+                "id": "btNya0s"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "pages_visited",
+                  "type": "CONTINUOUS"
+                },
+                "id": "dhlzZGO"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "pages_visited",
+                  "type": "CONTINUOUS"
+                },
+                "id": "HF5IU4u"
+              }
+            ],
+            "id": "j1Z3kyE"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "GDP_per_cap",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "highlightFilter": {
+                  "type": "anum",
+                  "column": "Country",
+                  "values": [
+                    "United States"
+                  ],
+                  "name": "Country: United States"
+                },
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "GDP_per_cap",
+                  "type": "CONTINUOUS"
+                },
+                "id": "tNDvbwz"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "GDP_per_cap",
+                  "type": "CONTINUOUS"
+                },
+                "id": "jYvVlHA"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "GDP_per_cap",
+                  "type": "CONTINUOUS"
+                },
+                "id": "XcnjH2x"
+              }
+            ],
+            "id": "dLydMeo"
+          }
+        ],
+        "id": "CM9FrGX"
+      }
+    ],
+    "id": "kX2YF3a"
+  },
+  "name": "Worksheet",
+  "versionTag": {
+    "versionNumber": 5,
+    "lastModifiedBy": {
+      "login": "khoogenakker"
+    },
+    "lastModifiedOn": 1644001319185
+  },
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "nschoene"
+    },
+    "lastModifiedOn": 1589358743300
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}

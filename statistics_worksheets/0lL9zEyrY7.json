@@ -1,0 +1,1746 @@
+{
+    "dataSpec": {
+        "inputDatasetSmartName": "last_year_join",
+        "datasetSelection": {
+            "useMemTable": false,
+            "filter": {
+                "distinct": false,
+                "enabled": false
+            },
+            "partitionSelectionMethod": "ALL",
+            "latestPartitionsN": 1,
+            "ordering": {
+                "enabled": false,
+                "rules": []
+            },
+            "samplingMethod": "HEAD_SEQUENTIAL",
+            "maxRecords": 100000,
+            "targetRatio": 0.02,
+            "withinFirstN": -1,
+            "maxReadUncompressedBytes": -1
+        },
+        "autoRefreshSample": true,
+        "refreshTrigger": 0,
+        "containerSelection": {
+            "containerMode": "INHERIT"
+        }
+    },
+    "rootCard": {
+        "type": "worksheet_root",
+        "confidenceLevel": 0.95,
+        "showConfidenceInterval": true,
+        "cards": [
+            {
+                "type": "univariate_header",
+                "showHistogram": true,
+                "showQuantile": false,
+                "showFrequencyTable": true,
+                "showSummary": true,
+                "showBoxPlot": false,
+                "xColumns": [
+                    {
+                        "name": "Country",
+                        "type": "CATEGORICAL"
+                    },
+                    {
+                        "name": "price_first_item_purchased",
+                        "type": "CATEGORICAL"
+                    },
+                    {
+                        "name": "gender",
+                        "type": "CATEGORICAL"
+                    }
+                ],
+                "cards": [
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "Country",
+                            "type": "CATEGORICAL"
+                        },
+                        "cards": [
+                            {
+                                "type": "categorical_histogram",
+                                "maxValues": 10,
+                                "groupOthers": false,
+                                "column": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "POsBs1z"
+                            },
+                            {
+                                "type": "univariate_summary",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "compute": {
+                                    "totalCount": true,
+                                    "mean": true,
+                                    "sum": false,
+                                    "median": true,
+                                    "std": true,
+                                    "variance": false,
+                                    "skewness": false,
+                                    "kurtosis": false,
+                                    "sem": false,
+                                    "completeCount": true,
+                                    "nbEmpty": true,
+                                    "zeroCount": false,
+                                    "zeroRatio": false,
+                                    "nonZeroRatio": false,
+                                    "iqr": false,
+                                    "distinctCount": true,
+                                    "nbNonEmpty": false,
+                                    "min": true,
+                                    "max": true,
+                                    "range": false,
+                                    "mode": true
+                                },
+                                "column": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "lTObRnB"
+                            },
+                            {
+                                "type": "univariate_frequency_table",
+                                "maxValues": 10,
+                                "column": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "ZLqiyTb"
+                            }
+                        ],
+                        "id": "mNp7tnn"
+                    },
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "price_first_item_purchased",
+                            "type": "CATEGORICAL"
+                        },
+                        "cards": [
+                            {
+                                "type": "categorical_histogram",
+                                "maxValues": 10,
+                                "groupOthers": false,
+                                "column": {
+                                    "name": "price_first_item_purchased",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "b9fAC4L"
+                            },
+                            {
+                                "type": "univariate_summary",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "compute": {
+                                    "totalCount": true,
+                                    "mean": true,
+                                    "sum": false,
+                                    "median": true,
+                                    "std": true,
+                                    "variance": false,
+                                    "skewness": false,
+                                    "kurtosis": false,
+                                    "sem": false,
+                                    "completeCount": true,
+                                    "nbEmpty": true,
+                                    "zeroCount": false,
+                                    "zeroRatio": false,
+                                    "nonZeroRatio": false,
+                                    "iqr": false,
+                                    "distinctCount": true,
+                                    "nbNonEmpty": false,
+                                    "min": true,
+                                    "max": true,
+                                    "range": false,
+                                    "mode": true
+                                },
+                                "column": {
+                                    "name": "price_first_item_purchased",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "1OG2ceA"
+                            },
+                            {
+                                "type": "univariate_frequency_table",
+                                "maxValues": 10,
+                                "column": {
+                                    "name": "price_first_item_purchased",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "kvtJbdo"
+                            }
+                        ],
+                        "id": "QKDpaiu"
+                    },
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "gender",
+                            "type": "CATEGORICAL"
+                        },
+                        "cards": [
+                            {
+                                "type": "categorical_histogram",
+                                "maxValues": 10,
+                                "groupOthers": false,
+                                "column": {
+                                    "name": "gender",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "OKOQiGG"
+                            },
+                            {
+                                "type": "univariate_summary",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "compute": {
+                                    "totalCount": true,
+                                    "mean": true,
+                                    "sum": false,
+                                    "median": true,
+                                    "std": true,
+                                    "variance": false,
+                                    "skewness": false,
+                                    "kurtosis": false,
+                                    "sem": false,
+                                    "completeCount": true,
+                                    "nbEmpty": true,
+                                    "zeroCount": false,
+                                    "zeroRatio": false,
+                                    "nonZeroRatio": false,
+                                    "iqr": false,
+                                    "distinctCount": true,
+                                    "nbNonEmpty": false,
+                                    "min": true,
+                                    "max": true,
+                                    "range": false,
+                                    "mode": true
+                                },
+                                "column": {
+                                    "name": "gender",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "oJHirZQ"
+                            },
+                            {
+                                "type": "univariate_frequency_table",
+                                "maxValues": 10,
+                                "column": {
+                                    "name": "gender",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "7FtpYdS"
+                            }
+                        ],
+                        "id": "8QiESWV"
+                    }
+                ],
+                "id": "XQEgEwE"
+            },
+            {
+                "type": "univariate_header",
+                "showHistogram": true,
+                "showQuantile": true,
+                "showFrequencyTable": true,
+                "showSummary": true,
+                "showBoxPlot": true,
+                "xColumns": [
+                    {
+                        "name": "customer_id",
+                        "type": "CATEGORICAL"
+                    },
+                    {
+                        "name": "Country",
+                        "type": "CATEGORICAL"
+                    },
+                    {
+                        "name": "pages_visited",
+                        "type": "CONTINUOUS"
+                    }
+                ],
+                "cards": [
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "customer_id",
+                            "type": "CATEGORICAL"
+                        },
+                        "cards": [
+                            {
+                                "type": "categorical_histogram",
+                                "maxValues": 10,
+                                "groupOthers": false,
+                                "column": {
+                                    "name": "customer_id",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "7hGzaNr"
+                            },
+                            {
+                                "type": "univariate_summary",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "compute": {
+                                    "totalCount": true,
+                                    "mean": true,
+                                    "sum": false,
+                                    "median": true,
+                                    "std": true,
+                                    "variance": false,
+                                    "skewness": false,
+                                    "kurtosis": false,
+                                    "sem": false,
+                                    "completeCount": true,
+                                    "nbEmpty": true,
+                                    "zeroCount": false,
+                                    "zeroRatio": false,
+                                    "nonZeroRatio": false,
+                                    "iqr": false,
+                                    "distinctCount": true,
+                                    "nbNonEmpty": false,
+                                    "min": true,
+                                    "max": true,
+                                    "range": false,
+                                    "mode": true
+                                },
+                                "column": {
+                                    "name": "customer_id",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "h6enWCH"
+                            },
+                            {
+                                "type": "univariate_frequency_table",
+                                "maxValues": 10,
+                                "column": {
+                                    "name": "customer_id",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "IjEIoTu"
+                            }
+                        ],
+                        "id": "qzQ78RT"
+                    },
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "Country",
+                            "type": "CATEGORICAL"
+                        },
+                        "cards": [
+                            {
+                                "type": "categorical_histogram",
+                                "maxValues": 10,
+                                "groupOthers": false,
+                                "column": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "WfmjG9E"
+                            },
+                            {
+                                "type": "univariate_summary",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "compute": {
+                                    "totalCount": true,
+                                    "mean": true,
+                                    "sum": false,
+                                    "median": true,
+                                    "std": true,
+                                    "variance": false,
+                                    "skewness": false,
+                                    "kurtosis": false,
+                                    "sem": false,
+                                    "completeCount": true,
+                                    "nbEmpty": true,
+                                    "zeroCount": false,
+                                    "zeroRatio": false,
+                                    "nonZeroRatio": false,
+                                    "iqr": false,
+                                    "distinctCount": true,
+                                    "nbNonEmpty": false,
+                                    "min": true,
+                                    "max": true,
+                                    "range": false,
+                                    "mode": true
+                                },
+                                "column": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "mClpP6Z"
+                            },
+                            {
+                                "type": "univariate_frequency_table",
+                                "maxValues": 10,
+                                "column": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "3vtmAcO"
+                            }
+                        ],
+                        "id": "JNNKUDy"
+                    },
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "pages_visited",
+                            "type": "CONTINUOUS"
+                        },
+                        "cards": [
+                            {
+                                "type": "numerical_histogram",
+                                "showBoxPlot": true,
+                                "showHistogram": true,
+                                "binningMode": "AUTO",
+                                "nbBins": 25,
+                                "customBinningBoundaries": [],
+                                "column": {
+                                    "name": "pages_visited",
+                                    "type": "CONTINUOUS"
+                                },
+                                "id": "IRCYRRz"
+                            },
+                            {
+                                "type": "univariate_summary",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "compute": {
+                                    "totalCount": true,
+                                    "mean": true,
+                                    "sum": false,
+                                    "median": true,
+                                    "std": true,
+                                    "variance": false,
+                                    "skewness": false,
+                                    "kurtosis": false,
+                                    "sem": false,
+                                    "completeCount": true,
+                                    "nbEmpty": true,
+                                    "zeroCount": false,
+                                    "zeroRatio": false,
+                                    "nonZeroRatio": false,
+                                    "iqr": false,
+                                    "distinctCount": true,
+                                    "nbNonEmpty": false,
+                                    "min": true,
+                                    "max": true,
+                                    "range": false,
+                                    "mode": true
+                                },
+                                "column": {
+                                    "name": "pages_visited",
+                                    "type": "CONTINUOUS"
+                                },
+                                "id": "5TBwEWl"
+                            },
+                            {
+                                "type": "quantile_table",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "column": {
+                                    "name": "pages_visited",
+                                    "type": "CONTINUOUS"
+                                },
+                                "id": "vcfUYjs"
+                            }
+                        ],
+                        "id": "f46aBqU"
+                    }
+                ],
+                "id": "SMOvLaj"
+            },
+            {
+                "type": "bivariate_header",
+                "yColumn": {
+                    "name": "Country",
+                    "type": "CATEGORICAL"
+                },
+                "showMosaicPlot": true,
+                "showHistogram": true,
+                "showScatterPlot": false,
+                "showFrequencyTable": true,
+                "showBoxPlot": false,
+                "showSummary": false,
+                "xColumns": [
+                    {
+                        "name": "gender",
+                        "type": "CATEGORICAL"
+                    },
+                    {
+                        "name": "revenue",
+                        "type": "CATEGORICAL"
+                    }
+                ],
+                "cards": [
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "gender",
+                            "type": "CATEGORICAL"
+                        },
+                        "cards": [
+                            {
+                                "type": "bivariate_histogram",
+                                "xBinningMode": "AUTO",
+                                "yBinningMode": "AUTO",
+                                "maxValuesX": 5,
+                                "maxValuesY": 5,
+                                "groupWithOthersX": true,
+                                "groupWithOthersY": true,
+                                "xCustomBinningBoundaries": [],
+                                "yCustomBinningBoundaries": [],
+                                "xColumn": {
+                                    "name": "gender",
+                                    "type": "CATEGORICAL"
+                                },
+                                "yColumn": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "thlTMim"
+                            },
+                            {
+                                "type": "mosaic_plot",
+                                "xBinningMode": "AUTO",
+                                "yBinningMode": "AUTO",
+                                "maxValuesX": 5,
+                                "maxValuesY": 5,
+                                "groupWithOthersX": true,
+                                "groupWithOthersY": true,
+                                "xCustomBinningBoundaries": [],
+                                "yCustomBinningBoundaries": [],
+                                "xColumn": {
+                                    "name": "gender",
+                                    "type": "CATEGORICAL"
+                                },
+                                "yColumn": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "1VaB7ZL"
+                            },
+                            {
+                                "type": "bivariate_frequency_table",
+                                "xBinningMode": "AUTO",
+                                "yBinningMode": "AUTO",
+                                "maxValuesX": 5,
+                                "maxValuesY": 5,
+                                "groupWithOthersX": true,
+                                "groupWithOthersY": true,
+                                "xCustomBinningBoundaries": [],
+                                "yCustomBinningBoundaries": [],
+                                "xColumn": {
+                                    "name": "gender",
+                                    "type": "CATEGORICAL"
+                                },
+                                "yColumn": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "okH450Z"
+                            }
+                        ],
+                        "id": "Q1rBrF2"
+                    },
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "revenue",
+                            "type": "CATEGORICAL"
+                        },
+                        "cards": [
+                            {
+                                "type": "bivariate_histogram",
+                                "xBinningMode": "AUTO",
+                                "yBinningMode": "AUTO",
+                                "maxValuesX": 5,
+                                "maxValuesY": 5,
+                                "groupWithOthersX": true,
+                                "groupWithOthersY": true,
+                                "xCustomBinningBoundaries": [],
+                                "yCustomBinningBoundaries": [],
+                                "xColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "yColumn": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "6ZjzPgQ"
+                            },
+                            {
+                                "type": "mosaic_plot",
+                                "xBinningMode": "AUTO",
+                                "yBinningMode": "AUTO",
+                                "maxValuesX": 5,
+                                "maxValuesY": 5,
+                                "groupWithOthersX": true,
+                                "groupWithOthersY": true,
+                                "xCustomBinningBoundaries": [],
+                                "yCustomBinningBoundaries": [],
+                                "xColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "yColumn": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "UHSs19G"
+                            },
+                            {
+                                "type": "bivariate_frequency_table",
+                                "xBinningMode": "AUTO",
+                                "yBinningMode": "AUTO",
+                                "maxValuesX": 5,
+                                "maxValuesY": 5,
+                                "groupWithOthersX": true,
+                                "groupWithOthersY": true,
+                                "xCustomBinningBoundaries": [],
+                                "yCustomBinningBoundaries": [],
+                                "xColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "yColumn": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "T9Ak7Wh"
+                            }
+                        ],
+                        "id": "MDchwXX"
+                    }
+                ],
+                "id": "LK1WKN4"
+            },
+            {
+                "type": "univariate_header",
+                "showHistogram": true,
+                "showQuantile": true,
+                "showFrequencyTable": true,
+                "showSummary": true,
+                "showBoxPlot": true,
+                "xColumns": [
+                    {
+                        "name": "Country",
+                        "type": "CATEGORICAL"
+                    },
+                    {
+                        "name": "GDP_per_cap",
+                        "type": "CONTINUOUS"
+                    },
+                    {
+                        "name": "birth",
+                        "type": "CATEGORICAL"
+                    }
+                ],
+                "cards": [
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "Country",
+                            "type": "CATEGORICAL"
+                        },
+                        "cards": [
+                            {
+                                "type": "categorical_histogram",
+                                "maxValues": 10,
+                                "groupOthers": false,
+                                "column": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "3cxujfW"
+                            },
+                            {
+                                "type": "univariate_summary",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "compute": {
+                                    "totalCount": true,
+                                    "mean": true,
+                                    "sum": false,
+                                    "median": true,
+                                    "std": true,
+                                    "variance": false,
+                                    "skewness": false,
+                                    "kurtosis": false,
+                                    "sem": false,
+                                    "completeCount": true,
+                                    "nbEmpty": true,
+                                    "zeroCount": false,
+                                    "zeroRatio": false,
+                                    "nonZeroRatio": false,
+                                    "iqr": false,
+                                    "distinctCount": true,
+                                    "nbNonEmpty": false,
+                                    "min": true,
+                                    "max": true,
+                                    "range": false,
+                                    "mode": true
+                                },
+                                "column": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "gavxmxi"
+                            },
+                            {
+                                "type": "univariate_frequency_table",
+                                "maxValues": 10,
+                                "column": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "DzVXEkX"
+                            }
+                        ],
+                        "id": "rjnJ1bw"
+                    },
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "GDP_per_cap",
+                            "type": "CONTINUOUS"
+                        },
+                        "cards": [
+                            {
+                                "type": "numerical_histogram",
+                                "showBoxPlot": true,
+                                "showHistogram": true,
+                                "binningMode": "AUTO",
+                                "nbBins": 25,
+                                "customBinningBoundaries": [],
+                                "column": {
+                                    "name": "GDP_per_cap",
+                                    "type": "CONTINUOUS"
+                                },
+                                "id": "MgBa9cf"
+                            },
+                            {
+                                "type": "univariate_summary",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "compute": {
+                                    "totalCount": true,
+                                    "mean": true,
+                                    "sum": false,
+                                    "median": true,
+                                    "std": true,
+                                    "variance": false,
+                                    "skewness": false,
+                                    "kurtosis": false,
+                                    "sem": false,
+                                    "completeCount": true,
+                                    "nbEmpty": true,
+                                    "zeroCount": false,
+                                    "zeroRatio": false,
+                                    "nonZeroRatio": false,
+                                    "iqr": false,
+                                    "distinctCount": true,
+                                    "nbNonEmpty": false,
+                                    "min": true,
+                                    "max": true,
+                                    "range": false,
+                                    "mode": true
+                                },
+                                "column": {
+                                    "name": "GDP_per_cap",
+                                    "type": "CONTINUOUS"
+                                },
+                                "id": "xZejyad"
+                            },
+                            {
+                                "type": "quantile_table",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "column": {
+                                    "name": "GDP_per_cap",
+                                    "type": "CONTINUOUS"
+                                },
+                                "id": "GZueHq9"
+                            }
+                        ],
+                        "id": "NcmvDNk"
+                    },
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "birth",
+                            "type": "CATEGORICAL"
+                        },
+                        "cards": [
+                            {
+                                "type": "categorical_histogram",
+                                "maxValues": 10,
+                                "groupOthers": false,
+                                "column": {
+                                    "name": "birth",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "w2LCtCZ"
+                            },
+                            {
+                                "type": "univariate_summary",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "compute": {
+                                    "totalCount": true,
+                                    "mean": true,
+                                    "sum": false,
+                                    "median": true,
+                                    "std": true,
+                                    "variance": false,
+                                    "skewness": false,
+                                    "kurtosis": false,
+                                    "sem": false,
+                                    "completeCount": true,
+                                    "nbEmpty": true,
+                                    "zeroCount": false,
+                                    "zeroRatio": false,
+                                    "nonZeroRatio": false,
+                                    "iqr": false,
+                                    "distinctCount": true,
+                                    "nbNonEmpty": false,
+                                    "min": true,
+                                    "max": true,
+                                    "range": false,
+                                    "mode": true
+                                },
+                                "column": {
+                                    "name": "birth",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "3Nk4zBl"
+                            },
+                            {
+                                "type": "univariate_frequency_table",
+                                "maxValues": 10,
+                                "column": {
+                                    "name": "birth",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "eBvbAoC"
+                            }
+                        ],
+                        "id": "nr0ScnJ"
+                    }
+                ],
+                "id": "Vzco4kg"
+            },
+            {
+                "type": "univariate_header",
+                "showHistogram": true,
+                "showQuantile": true,
+                "showFrequencyTable": true,
+                "showSummary": true,
+                "showBoxPlot": true,
+                "xColumns": [
+                    {
+                        "name": "Country",
+                        "type": "CATEGORICAL"
+                    },
+                    {
+                        "name": "pages_visited",
+                        "type": "CONTINUOUS"
+                    },
+                    {
+                        "name": "campaign",
+                        "type": "CATEGORICAL"
+                    },
+                    {
+                        "name": "GDP_per_cap",
+                        "type": "CONTINUOUS"
+                    }
+                ],
+                "cards": [
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "Country",
+                            "type": "CATEGORICAL"
+                        },
+                        "cards": [
+                            {
+                                "type": "categorical_histogram",
+                                "maxValues": 10,
+                                "groupOthers": false,
+                                "column": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "Oe6FbCX"
+                            },
+                            {
+                                "type": "univariate_summary",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "compute": {
+                                    "totalCount": true,
+                                    "mean": true,
+                                    "sum": false,
+                                    "median": true,
+                                    "std": true,
+                                    "variance": false,
+                                    "skewness": false,
+                                    "kurtosis": false,
+                                    "sem": false,
+                                    "completeCount": true,
+                                    "nbEmpty": true,
+                                    "zeroCount": false,
+                                    "zeroRatio": false,
+                                    "nonZeroRatio": false,
+                                    "iqr": false,
+                                    "distinctCount": true,
+                                    "nbNonEmpty": false,
+                                    "min": true,
+                                    "max": true,
+                                    "range": false,
+                                    "mode": true
+                                },
+                                "column": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "GtBScoh"
+                            },
+                            {
+                                "type": "univariate_frequency_table",
+                                "maxValues": 10,
+                                "column": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "p0FhsZa"
+                            }
+                        ],
+                        "id": "d14IHOA"
+                    },
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "pages_visited",
+                            "type": "CONTINUOUS"
+                        },
+                        "cards": [
+                            {
+                                "type": "numerical_histogram",
+                                "showBoxPlot": true,
+                                "showHistogram": true,
+                                "binningMode": "AUTO",
+                                "nbBins": 25,
+                                "customBinningBoundaries": [],
+                                "column": {
+                                    "name": "pages_visited",
+                                    "type": "CONTINUOUS"
+                                },
+                                "id": "bmEFrFY"
+                            },
+                            {
+                                "type": "univariate_summary",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "compute": {
+                                    "totalCount": true,
+                                    "mean": true,
+                                    "sum": false,
+                                    "median": true,
+                                    "std": true,
+                                    "variance": false,
+                                    "skewness": false,
+                                    "kurtosis": false,
+                                    "sem": false,
+                                    "completeCount": true,
+                                    "nbEmpty": true,
+                                    "zeroCount": false,
+                                    "zeroRatio": false,
+                                    "nonZeroRatio": false,
+                                    "iqr": false,
+                                    "distinctCount": true,
+                                    "nbNonEmpty": false,
+                                    "min": true,
+                                    "max": true,
+                                    "range": false,
+                                    "mode": true
+                                },
+                                "column": {
+                                    "name": "pages_visited",
+                                    "type": "CONTINUOUS"
+                                },
+                                "id": "uktU3RL"
+                            },
+                            {
+                                "type": "quantile_table",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "column": {
+                                    "name": "pages_visited",
+                                    "type": "CONTINUOUS"
+                                },
+                                "id": "xBEUdDj"
+                            }
+                        ],
+                        "id": "HH8ROty"
+                    },
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "campaign",
+                            "type": "CATEGORICAL"
+                        },
+                        "cards": [
+                            {
+                                "type": "categorical_histogram",
+                                "maxValues": 10,
+                                "groupOthers": false,
+                                "column": {
+                                    "name": "campaign",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "0PmHXFB"
+                            },
+                            {
+                                "type": "univariate_summary",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "compute": {
+                                    "totalCount": true,
+                                    "mean": true,
+                                    "sum": false,
+                                    "median": true,
+                                    "std": true,
+                                    "variance": false,
+                                    "skewness": false,
+                                    "kurtosis": false,
+                                    "sem": false,
+                                    "completeCount": true,
+                                    "nbEmpty": true,
+                                    "zeroCount": false,
+                                    "zeroRatio": false,
+                                    "nonZeroRatio": false,
+                                    "iqr": false,
+                                    "distinctCount": true,
+                                    "nbNonEmpty": false,
+                                    "min": true,
+                                    "max": true,
+                                    "range": false,
+                                    "mode": true
+                                },
+                                "column": {
+                                    "name": "campaign",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "gxcYIGb"
+                            },
+                            {
+                                "type": "univariate_frequency_table",
+                                "maxValues": 10,
+                                "column": {
+                                    "name": "campaign",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "yabl5T5"
+                            }
+                        ],
+                        "id": "dYnMNaL"
+                    },
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "GDP_per_cap",
+                            "type": "CONTINUOUS"
+                        },
+                        "cards": [
+                            {
+                                "type": "numerical_histogram",
+                                "showBoxPlot": true,
+                                "showHistogram": true,
+                                "binningMode": "AUTO",
+                                "nbBins": 25,
+                                "customBinningBoundaries": [],
+                                "column": {
+                                    "name": "GDP_per_cap",
+                                    "type": "CONTINUOUS"
+                                },
+                                "id": "Q1gSZ2g"
+                            },
+                            {
+                                "type": "univariate_summary",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "compute": {
+                                    "totalCount": true,
+                                    "mean": true,
+                                    "sum": false,
+                                    "median": true,
+                                    "std": true,
+                                    "variance": false,
+                                    "skewness": false,
+                                    "kurtosis": false,
+                                    "sem": false,
+                                    "completeCount": true,
+                                    "nbEmpty": true,
+                                    "zeroCount": false,
+                                    "zeroRatio": false,
+                                    "nonZeroRatio": false,
+                                    "iqr": false,
+                                    "distinctCount": true,
+                                    "nbNonEmpty": false,
+                                    "min": true,
+                                    "max": true,
+                                    "range": false,
+                                    "mode": true
+                                },
+                                "column": {
+                                    "name": "GDP_per_cap",
+                                    "type": "CONTINUOUS"
+                                },
+                                "id": "dr7gEfh"
+                            },
+                            {
+                                "type": "quantile_table",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "column": {
+                                    "name": "GDP_per_cap",
+                                    "type": "CONTINUOUS"
+                                },
+                                "id": "5bQtt0P"
+                            }
+                        ],
+                        "id": "0HVGr8u"
+                    }
+                ],
+                "splitBy": {
+                    "groupingColumn": {
+                        "name": "campaign",
+                        "type": "CATEGORICAL"
+                    },
+                    "binningMode": "AUTO",
+                    "maxValues": 5,
+                    "groupWithOthers": true,
+                    "customBinningBoundaries": [],
+                    "groupWithAll": true
+                },
+                "id": "sgEZitg"
+            },
+            {
+                "type": "univariate_header",
+                "showHistogram": true,
+                "showQuantile": true,
+                "showFrequencyTable": true,
+                "showSummary": true,
+                "showBoxPlot": true,
+                "xColumns": [
+                    {
+                        "name": "pages_visited",
+                        "type": "CONTINUOUS"
+                    },
+                    {
+                        "name": "Country",
+                        "type": "CATEGORICAL"
+                    }
+                ],
+                "cards": [
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "pages_visited",
+                            "type": "CONTINUOUS"
+                        },
+                        "cards": [
+                            {
+                                "type": "numerical_histogram",
+                                "showBoxPlot": true,
+                                "showHistogram": true,
+                                "binningMode": "AUTO",
+                                "nbBins": 25,
+                                "customBinningBoundaries": [],
+                                "column": {
+                                    "name": "pages_visited",
+                                    "type": "CONTINUOUS"
+                                },
+                                "id": "ZtSkWjF"
+                            },
+                            {
+                                "type": "univariate_summary",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "compute": {
+                                    "totalCount": true,
+                                    "mean": true,
+                                    "sum": false,
+                                    "median": true,
+                                    "std": true,
+                                    "variance": false,
+                                    "skewness": false,
+                                    "kurtosis": false,
+                                    "sem": false,
+                                    "completeCount": true,
+                                    "nbEmpty": true,
+                                    "zeroCount": false,
+                                    "zeroRatio": false,
+                                    "nonZeroRatio": false,
+                                    "iqr": false,
+                                    "distinctCount": true,
+                                    "nbNonEmpty": false,
+                                    "min": true,
+                                    "max": true,
+                                    "range": false,
+                                    "mode": true
+                                },
+                                "column": {
+                                    "name": "pages_visited",
+                                    "type": "CONTINUOUS"
+                                },
+                                "id": "6gTcqE2"
+                            },
+                            {
+                                "type": "quantile_table",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "column": {
+                                    "name": "pages_visited",
+                                    "type": "CONTINUOUS"
+                                },
+                                "id": "86nohqJ"
+                            }
+                        ],
+                        "id": "w3opM2u"
+                    },
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "Country",
+                            "type": "CATEGORICAL"
+                        },
+                        "cards": [
+                            {
+                                "type": "categorical_histogram",
+                                "maxValues": 10,
+                                "groupOthers": false,
+                                "column": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "auMOyPx"
+                            },
+                            {
+                                "type": "univariate_summary",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "compute": {
+                                    "totalCount": true,
+                                    "mean": true,
+                                    "sum": false,
+                                    "median": true,
+                                    "std": true,
+                                    "variance": false,
+                                    "skewness": false,
+                                    "kurtosis": false,
+                                    "sem": false,
+                                    "completeCount": true,
+                                    "nbEmpty": true,
+                                    "zeroCount": false,
+                                    "zeroRatio": false,
+                                    "nonZeroRatio": false,
+                                    "iqr": false,
+                                    "distinctCount": true,
+                                    "nbNonEmpty": false,
+                                    "min": true,
+                                    "max": true,
+                                    "range": false,
+                                    "mode": true
+                                },
+                                "column": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "A1l0W76"
+                            },
+                            {
+                                "type": "univariate_frequency_table",
+                                "maxValues": 10,
+                                "column": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "HEK4wzR"
+                            }
+                        ],
+                        "id": "eR9uX8e"
+                    }
+                ],
+                "id": "XcNTRKv"
+            },
+            {
+                "type": "bivariate_header",
+                "yColumn": {
+                    "name": "revenue",
+                    "type": "CATEGORICAL"
+                },
+                "showMosaicPlot": true,
+                "showHistogram": true,
+                "showScatterPlot": false,
+                "showFrequencyTable": true,
+                "showBoxPlot": true,
+                "showSummary": true,
+                "xColumns": [
+                    {
+                        "name": "Country",
+                        "type": "CATEGORICAL"
+                    },
+                    {
+                        "name": "pages_visited",
+                        "type": "CONTINUOUS"
+                    },
+                    {
+                        "name": "campaign",
+                        "type": "CATEGORICAL"
+                    },
+                    {
+                        "name": "gender",
+                        "type": "CATEGORICAL"
+                    }
+                ],
+                "cards": [
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "Country",
+                            "type": "CATEGORICAL"
+                        },
+                        "cards": [
+                            {
+                                "type": "bivariate_histogram",
+                                "xBinningMode": "AUTO",
+                                "yBinningMode": "AUTO",
+                                "maxValuesX": 5,
+                                "maxValuesY": 5,
+                                "groupWithOthersX": true,
+                                "groupWithOthersY": true,
+                                "xCustomBinningBoundaries": [],
+                                "yCustomBinningBoundaries": [],
+                                "xColumn": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "yColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "D9306NQ"
+                            },
+                            {
+                                "type": "mosaic_plot",
+                                "xBinningMode": "AUTO",
+                                "yBinningMode": "AUTO",
+                                "maxValuesX": 5,
+                                "maxValuesY": 5,
+                                "groupWithOthersX": true,
+                                "groupWithOthersY": true,
+                                "xCustomBinningBoundaries": [],
+                                "yCustomBinningBoundaries": [],
+                                "xColumn": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "yColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "rsCTHDA"
+                            },
+                            {
+                                "type": "bivariate_summary",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "compute": {
+                                    "spearman": true,
+                                    "pearson": true,
+                                    "totalCount": true,
+                                    "covariance": true,
+                                    "kendallTau": true,
+                                    "mutualInformation": true,
+                                    "completeCount": true,
+                                    "chi2": false,
+                                    "oneWayAnova": false,
+                                    "nSampleMood": false,
+                                    "kolmogorovSmirnov": false
+                                },
+                                "xColumn": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "yColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "E4eJJqa"
+                            },
+                            {
+                                "type": "bivariate_frequency_table",
+                                "xBinningMode": "AUTO",
+                                "yBinningMode": "AUTO",
+                                "maxValuesX": 5,
+                                "maxValuesY": 5,
+                                "groupWithOthersX": true,
+                                "groupWithOthersY": true,
+                                "xCustomBinningBoundaries": [],
+                                "yCustomBinningBoundaries": [],
+                                "xColumn": {
+                                    "name": "Country",
+                                    "type": "CATEGORICAL"
+                                },
+                                "yColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "diXfKph"
+                            }
+                        ],
+                        "id": "GbUsJ7Z"
+                    },
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "pages_visited",
+                            "type": "CONTINUOUS"
+                        },
+                        "cards": [
+                            {
+                                "type": "bivariate_box_plot",
+                                "maxValues": 5,
+                                "groupOthers": true,
+                                "binningMode": "AUTO",
+                                "customBinningBoundaries": [],
+                                "xColumn": {
+                                    "name": "pages_visited",
+                                    "type": "CONTINUOUS"
+                                },
+                                "yColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "MIhwViQ"
+                            },
+                            {
+                                "type": "bivariate_histogram",
+                                "xBinningMode": "AUTO",
+                                "yBinningMode": "AUTO",
+                                "maxValuesX": 5,
+                                "maxValuesY": 5,
+                                "groupWithOthersX": true,
+                                "groupWithOthersY": true,
+                                "xCustomBinningBoundaries": [],
+                                "yCustomBinningBoundaries": [],
+                                "xColumn": {
+                                    "name": "pages_visited",
+                                    "type": "CONTINUOUS"
+                                },
+                                "yColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "KvAfCxz"
+                            },
+                            {
+                                "type": "mosaic_plot",
+                                "xBinningMode": "AUTO",
+                                "yBinningMode": "AUTO",
+                                "maxValuesX": 5,
+                                "maxValuesY": 5,
+                                "groupWithOthersX": true,
+                                "groupWithOthersY": true,
+                                "xCustomBinningBoundaries": [],
+                                "yCustomBinningBoundaries": [],
+                                "xColumn": {
+                                    "name": "pages_visited",
+                                    "type": "CONTINUOUS"
+                                },
+                                "yColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "jgmcF2X"
+                            },
+                            {
+                                "type": "bivariate_summary",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "compute": {
+                                    "spearman": true,
+                                    "pearson": true,
+                                    "totalCount": true,
+                                    "covariance": true,
+                                    "kendallTau": true,
+                                    "mutualInformation": true,
+                                    "completeCount": true,
+                                    "chi2": false,
+                                    "oneWayAnova": false,
+                                    "nSampleMood": false,
+                                    "kolmogorovSmirnov": false
+                                },
+                                "xColumn": {
+                                    "name": "pages_visited",
+                                    "type": "CONTINUOUS"
+                                },
+                                "yColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "eWnonW1"
+                            },
+                            {
+                                "type": "bivariate_frequency_table",
+                                "xBinningMode": "AUTO",
+                                "yBinningMode": "AUTO",
+                                "maxValuesX": 5,
+                                "maxValuesY": 5,
+                                "groupWithOthersX": true,
+                                "groupWithOthersY": true,
+                                "xCustomBinningBoundaries": [],
+                                "yCustomBinningBoundaries": [],
+                                "xColumn": {
+                                    "name": "pages_visited",
+                                    "type": "CONTINUOUS"
+                                },
+                                "yColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "kAU4i14"
+                            }
+                        ],
+                        "id": "KZ3SeNF"
+                    },
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "campaign",
+                            "type": "CATEGORICAL"
+                        },
+                        "cards": [
+                            {
+                                "type": "bivariate_histogram",
+                                "xBinningMode": "AUTO",
+                                "yBinningMode": "AUTO",
+                                "maxValuesX": 5,
+                                "maxValuesY": 5,
+                                "groupWithOthersX": true,
+                                "groupWithOthersY": true,
+                                "xCustomBinningBoundaries": [],
+                                "yCustomBinningBoundaries": [],
+                                "xColumn": {
+                                    "name": "campaign",
+                                    "type": "CATEGORICAL"
+                                },
+                                "yColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "MuUhABq"
+                            },
+                            {
+                                "type": "mosaic_plot",
+                                "xBinningMode": "AUTO",
+                                "yBinningMode": "AUTO",
+                                "maxValuesX": 5,
+                                "maxValuesY": 5,
+                                "groupWithOthersX": true,
+                                "groupWithOthersY": true,
+                                "xCustomBinningBoundaries": [],
+                                "yCustomBinningBoundaries": [],
+                                "xColumn": {
+                                    "name": "campaign",
+                                    "type": "CATEGORICAL"
+                                },
+                                "yColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "HzVCcns"
+                            },
+                            {
+                                "type": "bivariate_summary",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "compute": {
+                                    "spearman": true,
+                                    "pearson": true,
+                                    "totalCount": true,
+                                    "covariance": true,
+                                    "kendallTau": true,
+                                    "mutualInformation": true,
+                                    "completeCount": true,
+                                    "chi2": false,
+                                    "oneWayAnova": false,
+                                    "nSampleMood": false,
+                                    "kolmogorovSmirnov": false
+                                },
+                                "xColumn": {
+                                    "name": "campaign",
+                                    "type": "CATEGORICAL"
+                                },
+                                "yColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "8Wpn4Th"
+                            },
+                            {
+                                "type": "bivariate_frequency_table",
+                                "xBinningMode": "AUTO",
+                                "yBinningMode": "AUTO",
+                                "maxValuesX": 5,
+                                "maxValuesY": 5,
+                                "groupWithOthersX": true,
+                                "groupWithOthersY": true,
+                                "xCustomBinningBoundaries": [],
+                                "yCustomBinningBoundaries": [],
+                                "xColumn": {
+                                    "name": "campaign",
+                                    "type": "CATEGORICAL"
+                                },
+                                "yColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "gV1vuUR"
+                            }
+                        ],
+                        "id": "fvxPUCx"
+                    },
+                    {
+                        "type": "column_card",
+                        "column": {
+                            "name": "gender",
+                            "type": "CATEGORICAL"
+                        },
+                        "cards": [
+                            {
+                                "type": "bivariate_histogram",
+                                "xBinningMode": "AUTO",
+                                "yBinningMode": "AUTO",
+                                "maxValuesX": 5,
+                                "maxValuesY": 5,
+                                "groupWithOthersX": true,
+                                "groupWithOthersY": true,
+                                "xCustomBinningBoundaries": [],
+                                "yCustomBinningBoundaries": [],
+                                "xColumn": {
+                                    "name": "gender",
+                                    "type": "CATEGORICAL"
+                                },
+                                "yColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "jU1Fz2R"
+                            },
+                            {
+                                "type": "mosaic_plot",
+                                "xBinningMode": "AUTO",
+                                "yBinningMode": "AUTO",
+                                "maxValuesX": 5,
+                                "maxValuesY": 5,
+                                "groupWithOthersX": true,
+                                "groupWithOthersY": true,
+                                "xCustomBinningBoundaries": [],
+                                "yCustomBinningBoundaries": [],
+                                "xColumn": {
+                                    "name": "gender",
+                                    "type": "CATEGORICAL"
+                                },
+                                "yColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "OGBbjbQ"
+                            },
+                            {
+                                "type": "bivariate_summary",
+                                "confidenceLevel": 0.95,
+                                "showConfidenceInterval": true,
+                                "compute": {
+                                    "spearman": true,
+                                    "pearson": true,
+                                    "totalCount": true,
+                                    "covariance": true,
+                                    "kendallTau": true,
+                                    "mutualInformation": true,
+                                    "completeCount": true,
+                                    "chi2": false,
+                                    "oneWayAnova": false,
+                                    "nSampleMood": false,
+                                    "kolmogorovSmirnov": false
+                                },
+                                "xColumn": {
+                                    "name": "gender",
+                                    "type": "CATEGORICAL"
+                                },
+                                "yColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "QmG0UoS"
+                            },
+                            {
+                                "type": "bivariate_frequency_table",
+                                "xBinningMode": "AUTO",
+                                "yBinningMode": "AUTO",
+                                "maxValuesX": 5,
+                                "maxValuesY": 5,
+                                "groupWithOthersX": true,
+                                "groupWithOthersY": true,
+                                "xCustomBinningBoundaries": [],
+                                "yCustomBinningBoundaries": [],
+                                "xColumn": {
+                                    "name": "gender",
+                                    "type": "CATEGORICAL"
+                                },
+                                "yColumn": {
+                                    "name": "revenue",
+                                    "type": "CATEGORICAL"
+                                },
+                                "id": "nA5B8Qk"
+                            }
+                        ],
+                        "id": "PM8YdHi"
+                    }
+                ],
+                "id": "Xy4LWyD"
+            }
+        ],
+        "id": "o7iaIxT"
+    },
+    "name": "Worksheet",
+    "versionTag": {
+        "versionNumber": 12,
+        "lastModifiedBy": {
+            "login": "bchisum"
+        },
+        "lastModifiedOn": 1611602172429
+    },
+    "creationTag": {
+        "versionNumber": 0,
+        "lastModifiedBy": {
+            "login": "bchisum"
+        },
+        "lastModifiedOn": 1587744145625
+    },
+    "tags": [],
+    "customFields": {},
+    "checklists": {
+        "checklists": []
+    }
+}

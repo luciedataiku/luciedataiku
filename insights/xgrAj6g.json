@@ -1,0 +1,31 @@
+{
+  "type": "metrics",
+  "params": {
+    "objectSmartId": "last_year_join",
+    "objectType": "DATASET",
+    "metricId": "basic:COUNT_FILES"
+  },
+  "owner": "eirwin",
+  "listed": false,
+  "name": "File count of last_year_join",
+  "dashboardCreationId": "5ECihBX",
+  "versionTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "eirwin"
+    },
+    "lastModifiedOn": 1589384133654
+  },
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "eirwin"
+    },
+    "lastModifiedOn": 1589384133654
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}

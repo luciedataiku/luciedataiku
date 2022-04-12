@@ -1,0 +1,29 @@
+{
+  "type": "saved-model_report",
+  "params": {
+    "savedModelSmartId": "2hfV29H6"
+  },
+  "owner": "andrew.williams",
+  "listed": false,
+  "name": "Full report of model Prediction (XGBOOST_CLASSIFICATION) on customer_data_clean_python",
+  "dashboardCreationId": "6ZEjGHH",
+  "versionTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "andrew.williams"
+    },
+    "lastModifiedOn": 1638972315855
+  },
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "andrew.williams"
+    },
+    "lastModifiedOn": 1638972315855
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}

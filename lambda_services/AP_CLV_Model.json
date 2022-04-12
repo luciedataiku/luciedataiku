@@ -1,0 +1,121 @@
+{
+  "name": "AP_CLV_Model",
+  "endpoints": [
+    {
+      "modelRef": "2hfV29H6",
+      "useJava": false,
+      "outputExplanations": false,
+      "individualExplanationParams": {
+        "method": "ICE",
+        "nbExplanations": 3,
+        "drawInScoredSet": false,
+        "subChunkSize": 5000,
+        "shapleyBackgroundSize": 100
+      },
+      "mlFlowOutputStyle": "RAW",
+      "testQueries": [
+        {
+          "name": "new_customer_data_1 #1",
+          "q": {
+            "features": {
+              "customer_id": "b1d0027f46a",
+              "age": "30",
+              "price_first_item_purchased": "117.0",
+              "gender": "M",
+              "ip": "101.245.239.252",
+              "Country": "China",
+              "pages_visited": "9.0",
+              "campaign": "false",
+              "GDP_per_cap": "9055"
+            }
+          }
+        },
+        {
+          "name": "new_customer_data_1 #2",
+          "q": {
+            "features": {
+              "customer_id": "9a12e3b30da",
+              "age": "67",
+              "price_first_item_purchased": "117.0",
+              "gender": "F",
+              "ip": "139.4.76.62",
+              "Country": "Germany",
+              "pages_visited": "3.0",
+              "campaign": "false",
+              "GDP_per_cap": "38666"
+            }
+          }
+        },
+        {
+          "name": "new_customer_data_1 #3",
+          "q": {
+            "features": {
+              "customer_id": "4808b391c9a",
+              "age": "60",
+              "price_first_item_purchased": "15.5",
+              "gender": "F",
+              "ip": "61.65.153.159",
+              "Country": "Taiwan",
+              "pages_visited": "6.0",
+              "campaign": "false",
+              "GDP_per_cap": "38400"
+            }
+          }
+        },
+        {
+          "name": "new_customer_data_1 #4",
+          "q": {
+            "features": {
+              "customer_id": "7162f5fe2da",
+              "age": "24",
+              "price_first_item_purchased": "22.0",
+              "gender": "F",
+              "ip": "47.31.42.61",
+              "Country": "India",
+              "pages_visited": "6.0",
+              "campaign": "false",
+              "GDP_per_cap": "3843"
+            }
+          }
+        },
+        {
+          "name": "new_customer_data_1 #5",
+          "q": {
+            "features": {
+              "customer_id": "5973f6068ca",
+              "price_first_item_purchased": "15.5",
+              "gender": "F",
+              "ip": "146.101.28.94",
+              "Country": "United Kingdom",
+              "pages_visited": "4.0",
+              "campaign": "false",
+              "GDP_per_cap": "36569"
+            }
+          }
+        }
+      ],
+      "enrichMapping": [],
+      "healthCheckQueries": [],
+      "returnPostEnrichData": false,
+      "auditPostEnrichData": false,
+      "id": "AP_Model_CLV",
+      "type": "STD_PREDICTION"
+    }
+  ],
+  "publicAccess": true,
+  "authRealm": {
+    "queryKeys": []
+  },
+  "versionTag": {
+    "versionNumber": 1,
+    "lastModifiedBy": {
+      "login": "anwilliams"
+    },
+    "lastModifiedOn": 1644937726026
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}

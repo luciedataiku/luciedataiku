@@ -1,0 +1,29 @@
+{
+  "type": "saved-model_report",
+  "params": {
+    "savedModelSmartId": "2hfV29H6"
+  },
+  "owner": "bchisum",
+  "listed": false,
+  "name": "Full report of model Prediction (XGBOOST_CLASSIFICATION) on customer_data_clean_python",
+  "dashboardCreationId": "5ECihBX",
+  "versionTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "bchisum"
+    },
+    "lastModifiedOn": 1608127730367
+  },
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "bchisum"
+    },
+    "lastModifiedOn": 1608127730367
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}

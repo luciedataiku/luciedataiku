@@ -1,0 +1,29 @@
+{
+  "type": "filters",
+  "params": {
+    "datasetSmartName": "new_customer_data_1_scored"
+  },
+  "owner": "andrew.williams",
+  "listed": false,
+  "name": "Filters on new_customer_data_1_scored",
+  "dashboardCreationId": "6ZEjGHH",
+  "versionTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "andrew.williams"
+    },
+    "lastModifiedOn": 1638972494941
+  },
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "andrew.williams"
+    },
+    "lastModifiedOn": 1638972494941
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "type": "chart",
+  "params": {
+    "datasetSmartName": "customer_data_clean",
+    "engineType": "LINO",
+    "refreshableSelection": {
+      "selection": {
+        "useMemTable": false,
+        "filter": {
+          "distinct": false,
+          "enabled": false
+        },
+        "partitionSelectionMethod": "ALL",
+        "latestPartitionsN": 1,
+        "ordering": {
+          "enabled": false,
+          "rules": []
+        },
+        "samplingMethod": "HEAD_SEQUENTIAL",
+        "maxRecords": 100000,
+        "targetRatio": 0.02,
+        "withinFirstN": -1,
+        "maxReadUncompressedBytes": -1
+      },
+      "autoRefreshSample": false,
+      "_refreshTrigger": 0
+    },
+    "def": {
+      "type": "grouped_columns",
+      "variant": "normal",
+      "name": "Avg. of revenue by Country",
+      "userEditedName": false,
+      "genericDimension0": [
+        {
+          "column": "Country",
+          "type": "ALPHANUM",
+          "numParams": {
+            "emptyBinsMode": "ZEROS"
+          },
+          "maxValues": 20,
+          "generateOthersCategory": true,
+          "oneTickPerBin": false,
+          "filters": [],
+          "isA": "dimension",
+          "possibleSorts": [
+            {
+              "type": "NATURAL",
+              "label": "Natural ordering",
+              "sortAscending": true
+            },
+            {
+              "type": "AGGREGATION",
+              "measureIdx": 0,
+              "label": "Average of revenue, descending"
+            },
+            {
+              "type": "AGGREGATION",
+              "measureIdx": 0,
+              "label": "Average of revenue, ascending",
+              "sortAscending": true
+            },
+            {
+              "type": "AGGREGATION",
+              "measureIdx": 1,
+              "label": "Count of records, descending"
+            },
+            {
+              "type": "AGGREGATION",
+              "measureIdx": 1,
+              "label": "Count of records, ascending",
+              "sortAscending": true
+            }
+          ],
+          "sort": {
+            "type": "NATURAL",
+            "label": "Natural ordering",
+            "sortAscending": true
+          }
+        }
+      ],
+      "genericDimension1": [],
+      "facetDimension": [],
+      "animationDimension": [],
+      "genericMeasures": [
+        {
+          "column": "revenue",
+          "function": "AVG",
+          "type": "NUMERICAL",
+          "displayed": true,
+          "isA": "measure",
+          "displayAxis": "axis1",
+          "displayType": "column",
+          "computeMode": "NORMAL",
+          "computeModeDim": 0
+        }
+      ],
+      "xDimension": [],
+      "yDimension": [],
+      "uaXDimension": [],
+      "uaYDimension": [],
+      "uaSize": [],
+      "uaShape": [],
+      "uaColor": [],
+      "uaTooltip": [],
+      "groupDimension": [],
+      "xMeasure": [],
+      "yMeasure": [],
+      "colorMeasure": [],
+      "sizeMeasure": [],
+      "geometry": [],
+      "tooltipMeasures": [
+        {
+          "function": "COUNT",
+          "type": "NUMERICAL",
+          "displayed": true,
+          "isA": "measure",
+          "displayAxis": "axis1",
+          "displayType": "column",
+          "computeModeDim": 0
+        }
+      ],
+      "boxplotBreakdownDim": [],
+      "boxplotValue": [],
+      "filters": [
+        {
+          "filterType": "ALPHANUM_FACET",
+          "column": "Country",
+          "columnType": "ALPHANUM",
+          "isA": "filter",
+          "excludedValues": {
+            "South Africa": true,
+            "Switzerland": true,
+            "Poland": true,
+            "Norway": true,
+            "Argentina": true,
+            "Colombia": true,
+            "Belgium": true,
+            "Turkey": true,
+            "Finland": true,
+            "Austria": true,
+            "Denmark": true,
+            "Ukraine": true,
+            "Egypt": true,
+            "Ireland": true,
+            "Vietnam": true,
+            "Indonesia": true,
+            "Israel": true,
+            "Saudi Arabia": true,
+            "Chile": true,
+            "Portugal": true,
+            "Thailand": true,
+            "Singapore": true,
+            "Venezuela": true,
+            "Iran": true,
+            "Romania": true,
+            "Hungary": true,
+            "Philippines": true,
+            "Greece": true,
+            "Malaysia": true,
+            "___dku_no_value___": true,
+            "Morocco": true,
+            "New Zealand": true,
+            "Bulgaria": true,
+            "Republic of Lithuania": true,
+            "United Arab Emirates": true,
+            "Tunisia": true,
+            "Slovenia": true,
+            "Pakistan": true,
+            "Kuwait": true,
+            "Croatia": true,
+            "Slovakia": true,
+            "Algeria": true,
+            "Kazakhstan": true,
+            "Serbia": true,
+            "Peru": true,
+            "Ecuador": true,
+            "Belarus": true,
+            "Latvia": true,
+            "Uruguay": true,
+            "Hong Kong": true,
+            "Iceland": true,
+            "Panama": true,
+            "Kenya": true,
+            "Nigeria": true,
+            "Republic of Moldova": true,
+            "Libya": true,
+            "Bangladesh": true,
+            "Costa Rica": true,
+            "Dominican Republic": true,
+            "Bosnia and Herzegovina": true,
+            "Seychelles": true,
+            "Namibia": true,
+            "Trinidad and Tobago": true,
+            "Angola": true,
+            "Qatar": true,
+            "Bolivia": true,
+            "Bahrain": true,
+            "Luxembourg": true,
+            "Georgia": true,
+            "Estonia": true,
+            "Ghana": true,
+            "Cyprus": true,
+            "Brunei": true,
+            "Guatemala": true,
+            "Paraguay": true,
+            "Mauritius": true,
+            "Oman": true,
+            "Malta": true,
+            "Honduras": true,
+            "Czechia": true,
+            "Lebanon": true,
+            "Armenia": true,
+            "Albania": true,
+            "El Salvador": true,
+            "Cameroon": true,
+            "Senegal": true,
+            "Tanzania": true,
+            "Jamaica": true,
+            "Syria": true,
+            "Cayman Islands": true,
+            "Mozambique": true,
+            "Uzbekistan": true,
+            "Botswana": true,
+            "Sri Lanka": true,
+            "Nepal": true,
+            "Puerto Rico": true,
+            "Fiji": true,
+            "Hashemite Kingdom of Jordan": true,
+            "Guadeloupe": true,
+            "Réunion": true,
+            "Montenegro": true,
+            "Sudan": true,
+            "Papua New Guinea": true,
+            "Samoa": true,
+            "Liberia": true,
+            "Mali": true,
+            "Martinique": true,
+            "Mauritania": true,
+            "Kyrgyzstan": true,
+            "Suriname": true,
+            "Aruba": true,
+            "Nicaragua": true,
+            "Haiti": true,
+            "Malawi": true,
+            "Benin": true,
+            "U.S. Virgin Islands": true,
+            "Gabon": true,
+            "Isle of Man": true,
+            "Greenland": true,
+            "Palestine": true,
+            "Maldives": true,
+            "Congo": true,
+            "Rwanda": true,
+            "Guyana": true,
+            "Azerbaijan": true,
+            "Cambodia": true,
+            "Ethiopia": true,
+            "Djibouti": true
+          },
+          "explicitExclude": false
+        }
+      ],
+      "axis1LogScale": false,
+      "axis2LogScale": false,
+      "includeZero": true,
+      "smoothing": true,
+      "showLegend": true,
+      "showXAxis": false,
+      "showInChartValues": true,
+      "showInChartLabels": true,
+      "strokeWidth": 1,
+      "fillOpacity": 0.6,
+      "showXAxisLabel": true,
+      "showYAxisLabel": true,
+      "hexbinRadius": 20,
+      "hexbinNumber": 20,
+      "hexbinRadiusMode": "NUM_HEXAGONS",
+      "chartHeight": 200,
+      "singleXAxis": true,
+      "multiTooltips": false,
+      "animationFrameDuration": 3000,
+      "animationRepeat": true,
+      "colorOptions": {
+        "singleColor": "#2678B1",
+        "transparency": 0.75,
+        "colorPalette": "default",
+        "ccScaleMode": "NORMAL",
+        "customPalette": {
+          "id": "__dku_custom__",
+          "name": "Custom Palette",
+          "colors": [],
+          "values": [],
+          "fixedValues": false
+        },
+        "paletteType": "CONTINUOUS",
+        "quantizationMode": "NONE",
+        "numQuantizeSteps": 5,
+        "paletteMiddleValue": 0.0
+      },
+      "bubblesOptions": {
+        "defaultRadius": 5.0,
+        "singleShape": "FILLED_CIRCLE"
+      },
+      "computeMode": "NORMAL",
+      "xAxisMode": "NORMAL",
+      "yAxisMode": "NORMAL",
+      "pieOptions": {
+        "donutHoleSize": 54.0
+      },
+      "scatterOptions": {
+        "equalScales": false,
+        "identityLine": false
+      },
+      "mapOptions": {
+        "tilesLayer": "cartodb-positron",
+        "lockSquareGrid": false
+      },
+      "mapGridOptions": {
+        "gridLonDeg": 0.5,
+        "gridLatDeg": 0.5
+      },
+      "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAAoCAYAAACiu5n/AAABQ0lEQVRoQ+2ZTQ6CMBCFpy49A9EE7+DercFT6AVc6RV04wk8hcSte++AiZEzuLSmkZraUH4zpoHHDlLafu/NDAMI6tkhesZLnQceb+KLNvW+i2YAthXR6oy2cSgkHdW5UoojFVxrt1mr1OG2wPr+IlH0mJek5LGPVhqoLrA53hTFXJsF2IT0AdgVEbk53MRhbmCXk3VD/a/AX1Fuz/k4HJ7VZquGNIDrWpuNh8NKCK4cRkgjh3+jq2GaFt7mRQ4PBE044PLmBLBdtCRRKogCdV0KWrp66SqNh6toeeVwEbAL0tVaAjir0p1yOFifpiod0sPi2guHc8Pe6qU75TCA1dcSOOxR49H2sYSQRkhTgirN+CZR+vKAHDY+xFfppVG0ULRQtBhL1uefWOf/HtoKApg1pjyYHA57YALrFuAwq7weTP4GRTPZVpa77W4AAAAASUVORK5CYII\u003d",
+      "disableSafetyLimits": false,
+      "useLiveProcessingIfAvailable": true,
+      "legendPlacement": "OUTER_RIGHT"
+    },
+    "maxDataBytes": 157286400
+  },
+  "owner": "vdestoecklin",
+  "listed": false,
+  "name": "Avg. of revenue by Country on customer_data_clean",
+  "dashboardCreationId": "6ZEjGHH",
+  "versionTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "vdestoecklin"
+    },
+    "lastModifiedOn": 1557156037652
+  },
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "vdestoecklin"
+    },
+    "lastModifiedOn": 1557156037652
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}

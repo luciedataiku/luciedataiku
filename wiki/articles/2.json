@@ -1,0 +1,47 @@
+{
+  "name": "Customer Lifetime Value",
+  "layout": "WIKI_ARTICLE",
+  "attachments": [
+    {
+      "attachmentType": "FILE",
+      "smartId": "BR7XPofUR05t",
+      "details": {
+        "objectDisplayName": "Customer_Lifetime_Value.jpg",
+        "size": 266282,
+        "mimeType": "image/jpeg"
+      },
+      "attachedBy": "greg.cashman",
+      "attachedOn": 1636743301787
+    },
+    {
+      "attachmentType": "FILE",
+      "smartId": "QwXfc8jWmVQ5",
+      "details": {
+        "objectDisplayName": "Customer_Lifetime_Value.jpg",
+        "size": 266282,
+        "mimeType": "image/jpeg"
+      },
+      "attachedBy": "greg.cashman",
+      "attachedOn": 1636743318981
+    }
+  ],
+  "versionTag": {
+    "versionNumber": 22,
+    "lastModifiedBy": {
+      "login": "anwilliams"
+    },
+    "lastModifiedOn": 1639692893351
+  },
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "greg.cashman"
+    },
+    "lastModifiedOn": 1636743129014
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}

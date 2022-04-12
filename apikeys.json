@@ -1,0 +1,123 @@
+[
+  {
+    "execSQLLike": false,
+    "localDatasets": [
+      {
+        "datasets": [
+          "crm_last_year"
+        ],
+        "privileges": []
+      },
+      {
+        "datasets": [
+          "cust_data_r"
+        ],
+        "privileges": [
+          "READ_DATA",
+          "READ_METADATA",
+          "READ_SCHEMA",
+          "WRITE_METADATA"
+        ]
+      },
+      {
+        "datasets": [
+          "customer_data_clean"
+        ],
+        "privileges": []
+      },
+      {
+        "datasets": [
+          "last_year_join"
+        ],
+        "privileges": []
+      },
+      {
+        "datasets": [
+          "new_customers"
+        ],
+        "privileges": [
+          "READ_DATA",
+          "READ_METADATA",
+          "READ_SCHEMA",
+          "WRITE_METADATA"
+        ]
+      },
+      {
+        "datasets": [
+          "new_customers_live_part"
+        ],
+        "privileges": []
+      },
+      {
+        "datasets": [
+          "new_customers_live_scored"
+        ],
+        "privileges": []
+      },
+      {
+        "datasets": [
+          "new_customers_scored"
+        ],
+        "privileges": []
+      },
+      {
+        "datasets": [
+          "web_last_year"
+        ],
+        "privileges": []
+      }
+    ],
+    "projectPrivileges": {
+      "admin": false,
+      "readProjectContent": false,
+      "writeProjectContent": false,
+      "exportDatasetsData": false,
+      "readDashboards": false,
+      "writeDashboards": false,
+      "moderateDashboards": false,
+      "shareToWorkspaces": false,
+      "runScenarios": false,
+      "manageDashboardAuthorizations": false,
+      "manageExposedElements": false,
+      "manageAdditionalDashboardUsers": false,
+      "executeApp": false
+    },
+    "id": "0o6c9UeTjBQCRdng",
+    "key": "WcQXtmQhIYK5OVCLnk54o98057qfgReH",
+    "label": "Key for Web app Interactive Scoring(Bg1zzPq)",
+    "createdOn": 1557149612906
+  },
+  {
+    "execSQLLike": false,
+    "localDatasets": [
+      {
+        "datasets": [],
+        "privileges": [
+          "READ_DATA",
+          "READ_METADATA",
+          "READ_SCHEMA"
+        ]
+      }
+    ],
+    "projectPrivileges": {
+      "admin": false,
+      "readProjectContent": false,
+      "writeProjectContent": false,
+      "exportDatasetsData": false,
+      "readDashboards": false,
+      "writeDashboards": false,
+      "moderateDashboards": false,
+      "shareToWorkspaces": false,
+      "runScenarios": false,
+      "manageDashboardAuthorizations": false,
+      "manageExposedElements": false,
+      "manageAdditionalDashboardUsers": false,
+      "executeApp": false
+    },
+    "onBehalf": "8yEpcWE",
+    "id": "DwAU3dTjMcoHuAAK",
+    "key": "AtpojijgZCUms91b8Bbno8Fz4hXfWCd1",
+    "label": "Key for Web app jp_clv(8yEpcWE)",
+    "createdOn": 1583957352835
+  }
+]

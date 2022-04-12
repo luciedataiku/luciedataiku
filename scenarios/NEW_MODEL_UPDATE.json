@@ -1,0 +1,195 @@
+{
+  "projectKey": "CLV",
+  "id": "NEW_MODEL_UPDATE",
+  "type": "step_based",
+  "name": "New_Model_Update",
+  "active": false,
+  "versionTag": {
+    "versionNumber": 101,
+    "lastModifiedBy": {
+      "login": "anwilliams"
+    },
+    "lastModifiedOn": 1639677578477
+  },
+  "checklists": {
+    "checklists": []
+  },
+  "delayedTriggersBehavior": {
+    "delayWhileRunning": true,
+    "squashDelayedTriggers": true,
+    "suppressTriggersWhileRunning": true
+  },
+  "tags": [],
+  "triggers": [
+    {
+      "id": "JkjQirRv",
+      "type": "temporal",
+      "name": "Daily",
+      "delay": 5,
+      "active": true,
+      "params": {
+        "repeatFrequency": 1,
+        "frequency": "Daily",
+        "startingFrom": "2021-11-08T05:00:00.000Z",
+        "daysOfWeek": [
+          "Saturday"
+        ],
+        "monthlyRunOn": "ON_THE_DAY",
+        "minute": 1,
+        "hour": 2,
+        "timezone": "SERVER"
+      }
+    }
+  ],
+  "reporters": [],
+  "params": {
+    "steps": [
+      {
+        "id": "build_0_true_d_crm_last_year_d_web_last_year_d_last_year_join_d_customer_data_clean_d_customer_data_clean_python",
+        "type": "build_flowitem",
+        "name": "Build_Datasets",
+        "runConditionType": "RUN_IF_STATUS_MATCH",
+        "runConditionStatuses": [
+          "SUCCESS",
+          "WARNING"
+        ],
+        "runConditionExpression": "",
+        "resetScenarioStatus": false,
+        "delayBetweenRetries": 10,
+        "maxRetriesOnFail": 0,
+        "params": {
+          "builds": [
+            {
+              "type": "DATASET",
+              "itemId": "last_year_join",
+              "partitionsSpec": ""
+            },
+            {
+              "type": "DATASET",
+              "itemId": "customer_data_clean",
+              "partitionsSpec": ""
+            },
+            {
+              "type": "DATASET",
+              "itemId": "customer_data_clean_python",
+              "partitionsSpec": ""
+            }
+          ],
+          "jobType": "RECURSIVE_BUILD",
+          "refreshHiveMetastore": true,
+          "proceedOnFailure": false
+        }
+      },
+      {
+        "id": "build_0_true_m_BewWAbqD_d_new_customers_scored",
+        "type": "build_flowitem",
+        "name": "Build Model",
+        "runConditionType": "RUN_IF_STATUS_MATCH",
+        "runConditionStatuses": [
+          "SUCCESS",
+          "WARNING"
+        ],
+        "runConditionExpression": "",
+        "resetScenarioStatus": false,
+        "delayBetweenRetries": 10,
+        "maxRetriesOnFail": 0,
+        "params": {
+          "builds": [
+            {
+              "type": "SAVED_MODEL",
+              "itemId": "2hfV29H6",
+              "partitionsSpec": ""
+            }
+          ],
+          "jobType": "RECURSIVE_FORCED_BUILD",
+          "refreshHiveMetastore": true,
+          "proceedOnFailure": false
+        }
+      },
+      {
+        "id": "check_false_m_2hfV29H6",
+        "type": "check_dataset",
+        "name": "Run Checks on Model",
+        "runConditionType": "RUN_IF_STATUS_MATCH",
+        "runConditionStatuses": [
+          "SUCCESS",
+          "WARNING"
+        ],
+        "runConditionExpression": "",
+        "resetScenarioStatus": false,
+        "delayBetweenRetries": 10,
+        "maxRetriesOnFail": 0,
+        "params": {
+          "checks": [
+            {
+              "type": "SAVED_MODEL",
+              "itemId": "2hfV29H6",
+              "partitionsSpec": "ACTIVE"
+            }
+          ],
+          "warningsAsErrors": false,
+          "proceedOnFailure": false
+        }
+      },
+      {
+        "id": "check_consistency",
+        "type": "check_consistency",
+        "name": "Step #4",
+        "runConditionType": "RUN_IF_STATUS_MATCH",
+        "runConditionStatuses": [
+          "SUCCESS",
+          "WARNING"
+        ],
+        "runConditionExpression": "",
+        "resetScenarioStatus": false,
+        "delayBetweenRetries": 10,
+        "maxRetriesOnFail": 0,
+        "params": {
+          "warningsAsErrors": false,
+          "proceedOnFailure": true
+        }
+      },
+      {
+        "id": "package BSC_API_1",
+        "type": "prepare_lambda_package",
+        "name": "AP_CLV_Model-on-dssdemo-api-infra",
+        "runConditionType": "RUN_IF_STATUS_MATCH",
+        "runConditionStatuses": [
+          "SUCCESS",
+          "WARNING"
+        ],
+        "runConditionExpression": "",
+        "resetScenarioStatus": false,
+        "delayBetweenRetries": 10,
+        "maxRetriesOnFail": 0,
+        "params": {
+          "serviceId": "AP_CLV_Model",
+          "packageId": "Auto_Run_",
+          "transmogrify": true,
+          "targetVariable": "api_version",
+          "publishToAPIDeployer": true
+        }
+      },
+      {
+        "id": "deploy BSC_API_1",
+        "type": "update_apideployer_deployment",
+        "name": "AP_CLV_Model",
+        "runConditionType": "RUN_IF_STATUS_MATCH",
+        "runConditionStatuses": [
+          "SUCCESS",
+          "WARNING"
+        ],
+        "runConditionExpression": "",
+        "resetScenarioStatus": false,
+        "delayBetweenRetries": 10,
+        "maxRetriesOnFail": 0,
+        "params": {
+          "deploymentId": "AP_CLV_Model-on-dssdemo-api-infra",
+          "newVersionId": "${api_version}"
+        }
+      }
+    ]
+  },
+  "automationLocal": false,
+  "customFields": {}
+}

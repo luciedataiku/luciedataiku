@@ -1,0 +1,28 @@
+{
+  "type": "saved-model_report",
+  "params": {
+    "savedModelSmartId": "2hfV29H6"
+  },
+  "owner": "arjun.ramsunder",
+  "listed": false,
+  "name": "Prediction (XGBOOST_CLASSIFICATION) on customer_data_clean_python table",
+  "versionTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "arjun.ramsunder"
+    },
+    "lastModifiedOn": 1636749569351
+  },
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "arjun.ramsunder"
+    },
+    "lastModifiedOn": 1636749569351
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}

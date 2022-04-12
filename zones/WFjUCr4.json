@@ -1,0 +1,36 @@
+{
+  "name": "Data Preparation",
+  "color": "#C82423",
+  "items": [
+    {
+      "objectId": "compute_last_year_join",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "last_year_join",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "customer_data_clean",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "compute_customer_data_clean_python",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "compute_customer_data_stacked_prepared",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "customer_data_clean_python",
+      "objectType": "DATASET"
+    }
+  ],
+  "shared": [],
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}

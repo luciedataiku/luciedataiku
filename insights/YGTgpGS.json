@@ -1,0 +1,29 @@
+{
+  "type": "filters",
+  "params": {
+    "datasetSmartName": "customer_data_clean"
+  },
+  "owner": "andrew.williams",
+  "listed": false,
+  "name": "Filters on customer_data_clean",
+  "dashboardCreationId": "6ZEjGHH",
+  "versionTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "andrew.williams"
+    },
+    "lastModifiedOn": 1638810374231
+  },
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "andrew.williams"
+    },
+    "lastModifiedOn": 1638810374231
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}

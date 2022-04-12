@@ -1,0 +1,64 @@
+{
+  "name": "Train Evaluate \u0026 Monitor Models",
+  "color": "#F9BE40",
+  "items": [
+    {
+      "objectId": "train_Prediction__XGBOOST_CLASSIFICATION__on_customer_data_clean_python",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "2hfV29H6",
+      "objectType": "SAVED_MODEL"
+    },
+    {
+      "objectId": "compute_evaluation_data_prepared",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "evaluation_data_prepared",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "evaluate_on_evaluation_data_prepared",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "F5lDhVmk",
+      "objectType": "MODEL_EVALUATION_STORE"
+    },
+    {
+      "objectId": "7Z1ITqvo",
+      "objectType": "MANAGED_FOLDER"
+    },
+    {
+      "objectId": "new_customer_data_1",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "score_new_customer_data_1_1",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "new_customer_data_1_scored",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "evaluation_data_csv",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "compute_evaluation_data",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "evaluation_data",
+      "objectType": "DATASET"
+    }
+  ],
+  "shared": [],
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}

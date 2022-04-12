@@ -1,0 +1,40 @@
+{
+  "projectExportManifest": {
+    "exportUploads": false,
+    "exportAllInputDatasets": false,
+    "exportAllDatasets": false,
+    "exportManagedFS": false,
+    "exportAnalysisModels": false,
+    "exportSavedModels": false,
+    "exportManagedFolders": false,
+    "exportAllInputManagedFolders": false,
+    "exportInsightsData": false,
+    "includedDatasetsData": [],
+    "includedSavedModels": [],
+    "includedManagedFolders": [],
+    "exportGitRepository": false
+  },
+  "instanceFeatures": {
+    "showFlowNavLink": false,
+    "showLabNavLink": false,
+    "showCodeNavLink": false,
+    "showVersionControlFeatures": false
+  },
+  "useAppHomepage": true,
+  "homepageSections": [
+    {
+      "sectionTitle": "Add Dashboard",
+      "tiles": [
+        {
+          "dashboardId": "6ZEjGHH",
+          "type": "DASHBOARD_LINK",
+          "prompt": "Click to refresh the dashboard"
+        }
+      ]
+    }
+  ],
+  "label": "Online Customer Lifetime Value",
+  "shortDesc": "The template *Online Customer Lifetime Value* was created by Aashish Majethia on Nov 10th 2020",
+  "tags": [],
+  "instantiationPermission": "USE_APP_MASTER_PERMISSIONS"
+}

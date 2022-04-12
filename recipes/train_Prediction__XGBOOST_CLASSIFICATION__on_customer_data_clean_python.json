@@ -1,0 +1,59 @@
+{
+  "type": "prediction_training",
+  "neverRecomputeExistingPartitions": false,
+  "optionalDependencies": false,
+  "params": {
+    "containerSelection": {
+      "containerMode": "INHERIT"
+    }
+  },
+  "customMeta": {
+    "kv": {}
+  },
+  "redispatchPartitioning": false,
+  "maxRunningActivities": 0,
+  "variables": {},
+  "dkuProperties": [],
+  "inputs": {
+    "main": {
+      "items": [
+        {
+          "ref": "customer_data_clean_python",
+          "deps": []
+        }
+      ]
+    }
+  },
+  "outputs": {
+    "main": {
+      "items": [
+        {
+          "ref": "2hfV29H6",
+          "appendMode": false
+        }
+      ]
+    }
+  },
+  "labels": [],
+  "versionTag": {
+    "versionNumber": 28,
+    "lastModifiedBy": {
+      "login": "anwilliams"
+    },
+    "lastModifiedOn": 1639677515369
+  },
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "bchisum"
+    },
+    "lastModifiedOn": 1570112162180
+  },
+  "tags": [
+    "Model Train"
+  ],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}

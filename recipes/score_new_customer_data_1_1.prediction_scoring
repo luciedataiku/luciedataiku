@@ -1,0 +1,48 @@
+{
+  "envSelection": {
+    "envMode": "INHERIT"
+  },
+  "perGPUMemoryFraction": 0.5,
+  "backendType": "PY_MEMORY",
+  "filterInputColumns": true,
+  "useGPU": false,
+  "keptInputColumns": [
+    "customer_id",
+    "age",
+    "price_first_item_purchased",
+    "gender",
+    "Country",
+    "pages_visited",
+    "campaign",
+    "GDP_per_cap"
+  ],
+  "pythonBatchSize": 100000,
+  "gpuAllowGrowth": false,
+  "outputProbaPercentiles": true,
+  "outputProbabilities": true,
+  "forceOriginalEngine": true,
+  "individualExplanationParams": {
+    "drawInScoredSet": true,
+    "subChunkSize": 5000,
+    "method": "ICE",
+    "shapleyBackgroundSize": 100,
+    "nbExplanations": 3
+  },
+  "batchSize": 100,
+  "forcedClassifierThreshold": 0,
+  "overrideModelSpecifiedThreshold": false,
+  "gpuList": [
+    0
+  ],
+  "sparkParams": {
+    "pipelineAllowMerge": true,
+    "sparkPreparedDFStorageLevel": "MEMORY_AND_DISK",
+    "pipelineAllowStart": true,
+    "sparkExecutionEngine": "SPARK_SUBMIT",
+    "sparkConf": {
+      "conf": []
+    },
+    "sparkRepartitionNonHDFS": 1,
+    "sparkUseGlobalMetastore": false
+  }
+}

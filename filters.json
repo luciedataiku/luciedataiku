@@ -1,0 +1,65 @@
+{
+  "filters": [
+    {
+      "isAdvanced": false,
+      "scope": "SHARED",
+      "isDirty": false,
+      "creatorLogin": "clee",
+      "id": "35266df8dea8f9e15eb7fbf80ef8792cde2c924f51c5576be33642e784ca712ae012576ebf0d8cc848d48a58e92e2774c7b91f425284343714c02227c1b6bd22",
+      "name": "Scoring",
+      "creationDate": 1596119800042,
+      "structuredFlowObjectFilter": {
+        "tags": [
+          "Model Score"
+        ],
+        "types": [],
+        "creator": [],
+        "customCreationDateRange": {
+          "from": 0,
+          "to": 0
+        },
+        "customModificationDateRange": {
+          "from": 0,
+          "to": 0
+        },
+        "downstreamPredecessorsIds": [],
+        "datasetTypes": [],
+        "recipeTypes": []
+      },
+      "advancedFilter": "",
+      "removeFadedElements": false,
+      "query": "tag:\"Model Score\""
+    },
+    {
+      "isAdvanced": false,
+      "scope": "SHARED",
+      "isDirty": false,
+      "creatorLogin": "clee",
+      "id": "1398b18117774ed86e124eee2a9afc30e7e4c1e7a73f1722d243aba931e670d31b8137fe35d35e7539cd5ca93c29e2e8e80bc081727b8e8b8e02969676efdd88",
+      "name": "Training",
+      "creationDate": 1596119817182,
+      "derivedFromFilterId": "dc98ea030a2cdf72e69e06281bfe2206cbf1b20d819b7f8c4f6f1c54899225fdbdb5a39606987eeccebbad02517f0a697c8a0ef3abee824e7e0dc687bdc25f7c",
+      "structuredFlowObjectFilter": {
+        "tags": [
+          "Model Train"
+        ],
+        "types": [],
+        "creator": [],
+        "customCreationDateRange": {
+          "from": 0,
+          "to": 0
+        },
+        "customModificationDateRange": {
+          "from": 0,
+          "to": 0
+        },
+        "downstreamPredecessorsIds": [],
+        "datasetTypes": [],
+        "recipeTypes": []
+      },
+      "advancedFilter": "",
+      "removeFadedElements": false,
+      "query": "tag:\"Model Train\""
+    }
+  ]
+}

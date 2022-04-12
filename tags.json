@@ -1,0 +1,56 @@
+{
+  "tags": {
+    "dataanalyst": {
+      "color": "#d66b9b"
+    },
+    "Data Prep": {},
+    "visual recipe": {
+      "color": "#FFD83D"
+    },
+    "recipe-editor": {
+      "color": "#1ac2ab"
+    },
+    "Model Score": {
+      "color": "#0d3b82"
+    },
+    "retail": {
+      "color": "#28aadd"
+    },
+    "origin:hive_import:dataiku_design": {
+      "color": "#123883"
+    },
+    "duplicated": {
+      "color": "#3A85AD"
+    },
+    "in-progrress": {
+      "color": "#28aadd"
+    },
+    "Analyst": {},
+    "CERTIFIED": {
+      "color": "#94be8e"
+    },
+    "deleted-recipe-editor": {
+      "color": "#90a8b7"
+    },
+    "Model Train": {
+      "color": "#0fd900"
+    },
+    "Data Scientist": {},
+    "imported": {
+      "color": "#263238"
+    },
+    "Data Preparation:Data Cleansing": {
+      "color": "#0f6d82"
+    },
+    "hadoop": {
+      "color": "#a088bd"
+    },
+    "Code Language:Python": {},
+    "datascientist": {
+      "color": "#FFD83D"
+    },
+    "creator_admin": {
+      "color": "#1ac2ab"
+    }
+  }
+}

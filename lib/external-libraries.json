@@ -1,0 +1,17 @@
+{
+  "gitReferences": {
+    "python": {
+      "remote": "https://github.com/dataiku/dss-code-samples",
+      "checkout": "master",
+      "remotePath": "",
+      "lastHash": "a339a5b4567314600b50d10b798dd9467d41ed04"
+    }
+  },
+  "pythonPath": [
+    "python"
+  ],
+  "rsrcPath": [
+    "R"
+  ],
+  "importLibrariesFromProjects": []
+}
