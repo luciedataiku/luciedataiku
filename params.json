@@ -234,7 +234,8 @@
       "includedModelEvaluationStores": [],
       "includedManagedFolders": [
         {
-          "id": "U0dK2uPw"
+          "id": "7Z1ITqvo",
+          "name": "Test"
         }
       ],
       "shareAllInputDatasets": false
@@ -418,11 +419,11 @@
     }
   },
   "versionTag": {
-    "versionNumber": 308,
+    "versionNumber": 309,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649771051735
+    "lastModifiedOn": 1649779480845
   },
   "creationTag": {
     "versionNumber": 0,
