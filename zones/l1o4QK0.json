@@ -65,6 +65,10 @@
     {
       "objectId": "oiAbV4mG",
       "objectType": "MANAGED_FOLDER"
+    },
+    {
+      "objectId": "compute_oiAbV4mG",
+      "objectType": "RECIPE"
     }
   ],
   "shared": [],
