@@ -61,11 +61,11 @@
     "dimensions": []
   },
   "versionTag": {
-    "versionNumber": 0,
+    "versionNumber": 1,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649772004754
+    "lastModifiedOn": 1649772008801
   },
   "creationTag": {
     "versionNumber": 0,
@@ -91,7 +91,13 @@
     }
   },
   "schema": {
-    "columns": [],
+    "columns": [
+      {"name":"customer_id","type":"string"},
+      {"name":"birth","type":"string"},
+      {"name":"price_first_item_purchased","type":"string"},
+      {"name":"gender","type":"string"},
+      {"name":"revenue","type":"string"}
+    ],
     "userModified": true
   },
   "dkuProperties": [],
