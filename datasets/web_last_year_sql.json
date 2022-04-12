@@ -1,5 +1,5 @@
 {
-  "type": "PostgreSQL",
+  "type": "Snowflake",
   "managed": true,
   "checklists": {
     "checklists": []
@@ -28,11 +28,11 @@
     "dimensions": []
   },
   "versionTag": {
-    "versionNumber": 4,
+    "versionNumber": 5,
     "lastModifiedBy": {
-      "login": "jbishop"
+      "login": "admin"
     },
-    "lastModifiedOn": 1578517366215
+    "lastModifiedOn": 1649771950118
   },
   "creationTag": {
     "versionNumber": 0,
@@ -45,13 +45,14 @@
     "Model Train"
   ],
   "params": {
-    "writeWithCopyBadDataBehavior": "NOVERIFY_ERROR",
-    "connection": "Postgres-AWS",
+    "connection": "Snowflake-AWS",
     "notReadyIfEmpty": false,
     "mode": "table",
     "partitioningType": "custom",
     "normalizeDoubles": true,
-    "table": "${projectKey}_web_last_year_sql",
+    "catalog": "SEDEMO",
+    "table": "${projectKey}_WEB_LAST_YEAR_SQL",
+    "schema": "MIKEW",
     "tableCreationMode": "auto",
     "writeInsertBatchSize": 10000,
     "writeJDBCBadDataBehavior": "DISCARD_ROW",
@@ -60,9 +61,9 @@
   },
   "schema": {
     "columns": [
-      {"name":"customer_id","type":"string"},
-      {"name":"ip","type":"string"},
-      {"name":"Country","type":"string"},
+      {"name":"customer_id","type":"string","maxLength":4194304},
+      {"name":"ip","type":"string","maxLength":4194304},
+      {"name":"Country","type":"string","maxLength":4194304},
       {"name":"pages_visited","type":"double"},
       {"name":"campaign","type":"boolean"},
       {"name":"GDP_per_cap","type":"bigint"}

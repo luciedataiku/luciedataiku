@@ -1,5 +1,5 @@
 {
-  "type": "PostgreSQL",
+  "type": "Snowflake",
   "managed": true,
   "formatType": "csv",
   "checklists": {
@@ -59,11 +59,11 @@
     "dimensions": []
   },
   "versionTag": {
-    "versionNumber": 18,
+    "versionNumber": 19,
     "lastModifiedBy": {
-      "login": "bchisum"
+      "login": "admin"
     },
-    "lastModifiedOn": 1604586275881
+    "lastModifiedOn": 1649771950122
   },
   "creationTag": {
     "versionNumber": 0,
@@ -76,13 +76,14 @@
     "Model Train"
   ],
   "params": {
-    "writeWithCopyBadDataBehavior": "NOVERIFY_ERROR",
-    "connection": "Postgres-AWS",
+    "connection": "Snowflake-AWS",
     "notReadyIfEmpty": false,
     "mode": "table",
     "partitioningType": "custom",
     "normalizeDoubles": true,
-    "table": "${projectKey}_last_year_join",
+    "catalog": "SEDEMO",
+    "table": "${projectKey}_LAST_YEAR_JOIN",
+    "schema": "MIKEW",
     "tableCreationMode": "auto",
     "writeInsertBatchSize": 10000,
     "writeJDBCBadDataBehavior": "DISCARD_ROW",
@@ -91,16 +92,16 @@
   },
   "schema": {
     "columns": [
-      {"name":"customer_id","type":"string"},
-      {"name":"ip","type":"string"},
-      {"name":"Country","type":"string"},
+      {"name":"customer_id","type":"string","maxLength":4194304},
+      {"name":"ip","type":"string","maxLength":4194304},
+      {"name":"Country","type":"string","maxLength":4194304},
       {"name":"pages_visited","type":"double"},
       {"name":"campaign","type":"boolean"},
       {"name":"GDP_per_cap","type":"bigint"},
-      {"name":"birth","type":"string"},
-      {"name":"price_first_item_purchased","type":"string"},
-      {"name":"gender","type":"string"},
-      {"name":"revenue","type":"string","meaning":"LongMeaning"}
+      {"name":"birth","type":"string","maxLength":4194304},
+      {"name":"price_first_item_purchased","type":"string","maxLength":4194304},
+      {"name":"gender","type":"string","maxLength":4194304},
+      {"name":"revenue","type":"string","meaning":"LongMeaning","maxLength":4194304}
     ],
     "userModified": true
   },

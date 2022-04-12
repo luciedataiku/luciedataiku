@@ -1,5 +1,5 @@
 {
-  "type": "PostgreSQL",
+  "type": "Snowflake",
   "managed": true,
   "checklists": {
     "checklists": []
@@ -28,11 +28,11 @@
     "dimensions": []
   },
   "versionTag": {
-    "versionNumber": 16,
+    "versionNumber": 17,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649146216727
+    "lastModifiedOn": 1649771950110
   },
   "creationTag": {
     "versionNumber": 0,
@@ -45,13 +45,14 @@
     "Model Train"
   ],
   "params": {
-    "writeWithCopyBadDataBehavior": "NOVERIFY_ERROR",
-    "connection": "Postgres-AWS",
+    "connection": "Snowflake-AWS",
     "notReadyIfEmpty": false,
     "mode": "table",
     "partitioningType": "custom",
     "normalizeDoubles": true,
-    "table": "${projectKey}_crm_last_year_sql",
+    "catalog": "SEDEMO",
+    "table": "${projectKey}_CRM_LAST_YEAR_SQL",
+    "schema": "MIKEW",
     "tableCreationMode": "auto",
     "writeInsertBatchSize": 10000,
     "writeJDBCBadDataBehavior": "DISCARD_ROW",
@@ -60,11 +61,11 @@
   },
   "schema": {
     "columns": [
-      {"name":"customer_id","type":"string"},
-      {"name":"birth","type":"string"},
-      {"name":"price_first_item_purchased","type":"string"},
-      {"name":"gender","type":"string"},
-      {"name":"revenue","type":"string","meaning":"LongMeaning"}
+      {"name":"customer_id","type":"string","maxLength":4194304},
+      {"name":"birth","type":"string","maxLength":4194304},
+      {"name":"price_first_item_purchased","type":"string","maxLength":4194304},
+      {"name":"gender","type":"string","maxLength":4194304},
+      {"name":"revenue","type":"string","meaning":"LongMeaning","maxLength":4194304}
     ],
     "userModified": true
   },

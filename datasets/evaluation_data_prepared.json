@@ -1,5 +1,5 @@
 {
-  "type": "PostgreSQL",
+  "type": "Snowflake",
   "managed": true,
   "checklists": {
     "checklists": []
@@ -28,11 +28,11 @@
     "dimensions": []
   },
   "versionTag": {
-    "versionNumber": 5,
+    "versionNumber": 6,
     "lastModifiedBy": {
-      "login": "andrew.williams"
+      "login": "admin"
     },
-    "lastModifiedOn": 1636745242745
+    "lastModifiedOn": 1649771950134
   },
   "creationTag": {
     "versionNumber": 0,
@@ -43,14 +43,14 @@
   },
   "tags": [],
   "params": {
-    "writeWithCopyBadDataBehavior": "NOVERIFY_ERROR",
-    "connection": "Postgres-AWS",
+    "connection": "Snowflake-AWS",
     "notReadyIfEmpty": false,
     "mode": "table",
     "partitioningType": "custom",
     "normalizeDoubles": true,
-    "table": "${projectKey}_evaluation_data_prepared",
-    "schema": "public",
+    "catalog": "SEDEMO",
+    "table": "${projectKey}_EVALUATION_DATA_PREPARED",
+    "schema": "MIKEW",
     "tableCreationMode": "auto",
     "writeInsertBatchSize": 10000,
     "writeJDBCBadDataBehavior": "DISCARD_ROW",
@@ -59,17 +59,17 @@
   },
   "schema": {
     "columns": [
-      {"name":"customer_id","type":"string"},
-      {"name":"ip","type":"string"},
-      {"name":"ip_geopoint","type":"string"},
-      {"name":"Country","type":"string"},
+      {"name":"customer_id","type":"string","maxLength":4194304},
+      {"name":"ip","type":"string","maxLength":4194304},
+      {"name":"ip_geopoint","type":"string","maxLength":4194304},
+      {"name":"Country","type":"string","maxLength":4194304},
       {"name":"pages_visited","type":"double"},
       {"name":"campaign","type":"boolean"},
       {"name":"GDP_per_cap","type":"bigint"},
       {"name":"price_first_item_purchased","type":"double"},
-      {"name":"gender","type":"string"},
+      {"name":"gender","type":"string","maxLength":4194304},
       {"name":"revenue","type":"bigint"},
-      {"name":"Tier_Rev","type":"string"},
+      {"name":"Tier_Rev","type":"string","maxLength":4194304},
       {"name":"High_Revenue","type":"boolean"},
       {"name":"age","type":"bigint"}
     ],

@@ -1,5 +1,5 @@
 {
-  "type": "PostgreSQL",
+  "type": "Snowflake",
   "managed": true,
   "shortDesc": "Here\u0027s what i\u0027m doing",
   "formatType": "csv",
@@ -60,11 +60,11 @@
     "dimensions": []
   },
   "versionTag": {
-    "versionNumber": 24,
+    "versionNumber": 25,
     "lastModifiedBy": {
-      "login": "pmasiphelps"
+      "login": "admin"
     },
-    "lastModifiedOn": 1614714756901
+    "lastModifiedOn": 1649771950129
   },
   "creationTag": {
     "versionNumber": 0,
@@ -78,13 +78,14 @@
     "Model Train"
   ],
   "params": {
-    "writeWithCopyBadDataBehavior": "NOVERIFY_ERROR",
-    "connection": "Postgres-AWS",
+    "connection": "Snowflake-AWS",
     "notReadyIfEmpty": false,
     "mode": "table",
     "partitioningType": "custom",
     "normalizeDoubles": true,
-    "table": "${projectKey}_customer_data_clean_python",
+    "catalog": "SEDEMO",
+    "table": "${projectKey}_CUSTOMER_DATA_CLEAN_PYTHON",
+    "schema": "MIKEW",
     "tableCreationMode": "auto",
     "writeInsertBatchSize": 10000,
     "writeJDBCBadDataBehavior": "DISCARD_ROW",
@@ -93,21 +94,21 @@
   },
   "schema": {
     "columns": [
-      {"name":"customer_id","type":"string"},
-      {"name":"ip","type":"string"},
-      {"name":"ip_geopoint","type":"string"},
-      {"name":"Country","type":"string"},
+      {"name":"customer_id","type":"string","maxLength":4194304},
+      {"name":"ip","type":"string","maxLength":4194304},
+      {"name":"ip_geopoint","type":"string","maxLength":4194304},
+      {"name":"Country","type":"string","maxLength":4194304},
       {"name":"pages_visited","type":"double"},
       {"name":"campaign","type":"boolean"},
       {"name":"GDP_per_cap","type":"bigint"},
       {"name":"age","type":"bigint"},
       {"name":"price_first_item_purchased","type":"double"},
-      {"name":"gender","type":"string"},
+      {"name":"gender","type":"string","maxLength":4194304},
       {"name":"revenue","type":"bigint"},
-      {"name":"Tier_Rev","type":"string"},
+      {"name":"Tier_Rev","type":"string","maxLength":4194304},
       {"name":"High_Revenue","type":"boolean"}
     ],
-    "userModified": false
+    "userModified": true
   },
   "dkuProperties": [],
   "metrics": {
