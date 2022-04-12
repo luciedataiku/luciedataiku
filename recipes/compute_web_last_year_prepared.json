@@ -68,7 +68,7 @@
     "scriptDeps": {
       "items": [
         {
-          "ref": "country_gdp",
+          "ref": "country_gdp_sqlk",
           "deps": []
         }
       ]
@@ -86,11 +86,11 @@
   },
   "labels": [],
   "versionTag": {
-    "versionNumber": 7,
+    "versionNumber": 8,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649772667786
+    "lastModifiedOn": 1649772773391
   },
   "creationTag": {
     "versionNumber": 0,

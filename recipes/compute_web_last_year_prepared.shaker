@@ -87,7 +87,7 @@
         "maxLevenshtein": 1,
         "clearStopWords": false,
         "fuzzy": true,
-        "rightInput": "country_gdp",
+        "rightInput": "country_gdp_sqlk",
         "stem": false
       },
       "alwaysShowComment": false
