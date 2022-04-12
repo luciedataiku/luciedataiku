@@ -61,11 +61,11 @@
     "dimensions": []
   },
   "versionTag": {
-    "versionNumber": 1,
+    "versionNumber": 2,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649772634539
+    "lastModifiedOn": 1649778971188
   },
   "creationTag": {
     "versionNumber": 0,
@@ -74,7 +74,9 @@
     },
     "lastModifiedOn": 1649772634536
   },
-  "tags": [],
+  "tags": [
+    "Data Prep"
+  ],
   "params": {
     "bucket": "se-sandbox-eu",
     "metastoreSynchronizationEnabled": true,

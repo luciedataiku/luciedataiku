@@ -28,11 +28,11 @@
     "dimensions": []
   },
   "versionTag": {
-    "versionNumber": 1,
+    "versionNumber": 2,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649772715331
+    "lastModifiedOn": 1649778971191
   },
   "creationTag": {
     "versionNumber": 0,
@@ -41,7 +41,9 @@
     },
     "lastModifiedOn": 1649772715328
   },
-  "tags": [],
+  "tags": [
+    "Data Prep"
+  ],
   "params": {
     "connection": "Snowflake-AWS",
     "notReadyIfEmpty": false,
