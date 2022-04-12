@@ -69,7 +69,7 @@
     "main": {
       "items": [
         {
-          "ref": "crm_last_year_sql",
+          "ref": "crm_last_year_s3",
           "appendMode": false
         }
       ]
@@ -77,11 +77,11 @@
   },
   "labels": [],
   "versionTag": {
-    "versionNumber": 2,
+    "versionNumber": 3,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649150632860
+    "lastModifiedOn": 1649772010114
   },
   "creationTag": {
     "versionNumber": 0,
