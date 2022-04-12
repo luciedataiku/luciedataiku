@@ -1,21 +1,85 @@
 {
   "displayName": "Compare 6 evaluations",
   "predictionType": "BINARY_CLASSIFICATION",
-  "comparedModels": [],
+  "comparedModels": [
+    {
+      "smartId": "ME-*-F5lDhVmk-LJWjidqmbZxw",
+      "isSelected": true,
+      "color": "#1f77b4",
+      "isChampion": true
+    },
+    {
+      "smartId": "ME-*-F5lDhVmk-py8ubfEki1eA",
+      "isSelected": true,
+      "color": "#ff7f0e",
+      "isChampion": false
+    },
+    {
+      "smartId": "ME-*-F5lDhVmk-W5AnkQtQ4BCC",
+      "isSelected": true,
+      "color": "#2ca02c",
+      "isChampion": false
+    },
+    {
+      "smartId": "ME-*-F5lDhVmk-b8ynJEkmnqi4",
+      "isSelected": true,
+      "color": "#d62728",
+      "isChampion": false
+    },
+    {
+      "smartId": "ME-*-F5lDhVmk-0tuQqfmPJhXe",
+      "isSelected": true,
+      "color": "#9467bd",
+      "isChampion": false
+    },
+    {
+      "smartId": "ME-*-F5lDhVmk-DbYMw7TI980b",
+      "isSelected": true,
+      "color": "#8c564b",
+      "isChampion": false
+    }
+  ],
   "displayParams": {
-    "pinnedMetrics": [],
-    "yLabels": [],
+    "displayedMetrics": [
+      "ACCURACY",
+      "PRECISION",
+      "RECALL",
+      "F1",
+      "COST_MATRIX",
+      "LOG_LOSS",
+      "ROC_AUC",
+      "CALIBRATION_LOSS",
+      "CUMULATIVE_LIFT",
+      "DATA_DRIFT"
+    ],
+    "predictionType": "BINARY_CLASSIFICATION",
+    "pinnedMetrics": [
+      "ROC_AUC"
+    ],
+    "xLabel": "model:date",
+    "yLabels": [
+      "model:algorithm",
+      "evaluation:date",
+      "evaluationDataset:dataset-name"
+    ],
     "alsoDisplayedLabels": [],
+    "barLabels": [
+      "evaluation:date",
+      "model:name",
+      "evaluationDataset:dataset-name"
+    ],
+    "graphStyle": "BAR",
+    "sortColumn": "",
     "sortDescending": false,
     "showConfidenceIntervals": true,
     "disabledMERunIds": []
   },
   "versionTag": {
-    "versionNumber": 0,
+    "versionNumber": 4,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649778694979
+    "lastModifiedOn": 1649778701901
   },
   "creationTag": {
     "versionNumber": 0,
