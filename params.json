@@ -208,6 +208,14 @@
       "useManualPluginsInfo": false,
       "includedDatasetsData": [
         {
+          "name": "evaluation_data_csv",
+          "type": "UploadedFiles"
+        },
+        {
+          "name": "country_gdp",
+          "type": "UploadedFiles"
+        },
+        {
           "name": "crm_last_year_sql"
         },
         {
@@ -419,11 +427,11 @@
     }
   },
   "versionTag": {
-    "versionNumber": 309,
+    "versionNumber": 310,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649779480845
+    "lastModifiedOn": 1649785827495
   },
   "creationTag": {
     "versionNumber": 0,
