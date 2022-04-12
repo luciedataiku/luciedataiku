@@ -59,11 +59,11 @@
     "dimensions": []
   },
   "versionTag": {
-    "versionNumber": 6,
+    "versionNumber": 7,
     "lastModifiedBy": {
-      "login": "andrew.williams"
+      "login": "admin"
     },
-    "lastModifiedOn": 1638973030005
+    "lastModifiedOn": 1649777877443
   },
   "creationTag": {
     "versionNumber": 0,
@@ -88,54 +88,17 @@
   },
   "schema": {
     "columns": [
-      {
-        "name": "customer_id",
-        "type": "string"
-      },
-      {
-        "name": "age",
-        "type": "bigint"
-      },
-      {
-        "name": "price_first_item_purchased",
-        "type": "double"
-      },
-      {
-        "name": "gender",
-        "type": "string"
-      },
-      {
-        "name": "Country",
-        "type": "string"
-      },
-      {
-        "name": "pages_visited",
-        "type": "double"
-      },
-      {
-        "name": "campaign",
-        "type": "boolean"
-      },
-      {
-        "name": "GDP_per_cap",
-        "type": "bigint"
-      },
-      {
-        "name": "proba_false",
-        "type": "double"
-      },
-      {
-        "name": "proba_true",
-        "type": "double"
-      },
-      {
-        "name": "proba_percentile",
-        "type": "tinyint"
-      },
-      {
-        "name": "prediction",
-        "type": "string"
-      }
+      {"name":"customer_id","type":"string"},
+      {"name":"age","type":"bigint"},
+      {"name":"price_first_item_purchased","type":"double"},
+      {"name":"gender","type":"string"},
+      {"name":"Country","type":"string"},
+      {"name":"pages_visited","type":"double"},
+      {"name":"campaign","type":"boolean"},
+      {"name":"GDP_per_cap","type":"bigint"},
+      {"name":"proba_false","type":"double"},
+      {"name":"proba_true","type":"double"},
+      {"name":"prediction","type":"string"}
     ],
     "userModified": true
   },
