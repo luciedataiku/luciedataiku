@@ -11,6 +11,9 @@
           "map": {
             "evaluation_data": {
               "repartition": 10
+            },
+            "evaluation_data_s3": {
+              "repartition": 10
             }
           }
         },
@@ -72,11 +75,11 @@
   },
   "labels": [],
   "versionTag": {
-    "versionNumber": 14,
+    "versionNumber": 15,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649772190775
+    "lastModifiedOn": 1649772195773
   },
   "creationTag": {
     "versionNumber": 0,
