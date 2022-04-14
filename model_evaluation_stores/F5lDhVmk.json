@@ -47,22 +47,31 @@
       "partition": "NP",
       "columns": [],
       "metrics": [
-        "reporting:BUILD_DURATION",
-        "model_perf:DATA_DRIFT",
-        "model_perf:CALIBRATIONLOSS",
-        "model_perf:F1",
-        "model_perf:LIFT",
-        "model_perf:LOGLOSS",
-        "model_perf:PRECISION",
-        "model_perf:RECALL",
-        "model_perf:ACCURACY",
-        "model_perf:AUC"
+        "reporting:BUILD_DURATION"
       ]
     }
   },
   "metricsChecks": {
     "runOnBuild": false,
-    "checks": [],
+    "checks": [
+      {
+        "metricId": "model_perf:DATA_DRIFT",
+        "minimum": 0.0,
+        "maximum": 0.5,
+        "softMinimum": 0.0,
+        "softMaximum": 0.5,
+        "minimumEnabled": false,
+        "maximumEnabled": true,
+        "softMinimumEnabled": false,
+        "softMaximumEnabled": true,
+        "type": "numericRange",
+        "meta": {
+          "name": "Value in range",
+          "label": "Drift \u003c .5"
+        },
+        "computeOnBuildMode": "PARTITION"
+      }
+    ],
     "displayedState": {
       "partition": "NP",
       "checks": []
@@ -106,7 +115,7 @@
       "model:name",
       "evaluationDataset:dataset-name"
     ],
-    "graphStyle": "BAR",
+    "graphStyle": "LINE",
     "sortColumn": "refStr",
     "sortDescending": false,
     "showConfidenceIntervals": true,
@@ -114,11 +123,11 @@
   },
   "governSyncOptOut": false,
   "versionTag": {
-    "versionNumber": 87,
+    "versionNumber": 88,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649969200330
+    "lastModifiedOn": 1649969243726
   },
   "creationTag": {
     "versionNumber": 0,
