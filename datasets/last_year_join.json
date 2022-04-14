@@ -59,11 +59,11 @@
     "dimensions": []
   },
   "versionTag": {
-    "versionNumber": 21,
+    "versionNumber": 22,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649948382423
+    "lastModifiedOn": 1649948387733
   },
   "creationTag": {
     "versionNumber": 0,
@@ -314,7 +314,10 @@
     ],
     "displayedState": {
       "partition": "NP",
-      "checks": []
+      "checks": [
+        "Columns \u003d 10",
+        "Records \u003e 0"
+      ]
     }
   },
   "customFields": {
