@@ -37,6 +37,10 @@
     {
       "objectId": "r_output",
       "objectType": "DATASET"
+    },
+    {
+      "objectId": "compute_r_output",
+      "objectType": "RECIPE"
     }
   ],
   "shared": [],
