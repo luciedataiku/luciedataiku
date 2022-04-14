@@ -8,7 +8,8 @@
       "envName": "B_Python_3"
     },
     "containerSelection": {
-      "containerMode": "EXPLICIT_CONTAINER"
+      "containerMode": "INHERIT",
+      "containerConf": "eks-default"
     },
     "skipPrerunValidate": true
   },
@@ -41,11 +42,11 @@
   },
   "labels": [],
   "versionTag": {
-    "versionNumber": 481,
+    "versionNumber": 482,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649947712977
+    "lastModifiedOn": 1649947872460
   },
   "creationTag": {
     "versionNumber": 0,
