@@ -3,10 +3,6 @@
   "color": "#C82423",
   "items": [
     {
-      "objectId": "last_year_join",
-      "objectType": "DATASET"
-    },
-    {
       "objectId": "customer_data_clean",
       "objectType": "DATASET"
     },
@@ -20,6 +16,30 @@
     },
     {
       "objectId": "customer_data_clean_python",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "crm_last_year_sql",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "web_last_year_sql",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "compute_last_year_join",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "compute_crm_last_year_sql",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "compute_web_last_year_prepared",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "last_year_join",
       "objectType": "DATASET"
     }
   ],
