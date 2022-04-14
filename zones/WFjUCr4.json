@@ -33,6 +33,10 @@
     {
       "objectId": "last_year_join",
       "objectType": "DATASET"
+    },
+    {
+      "objectId": "r_output",
+      "objectType": "DATASET"
     }
   ],
   "shared": [],
