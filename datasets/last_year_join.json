@@ -59,11 +59,11 @@
     "dimensions": []
   },
   "versionTag": {
-    "versionNumber": 20,
+    "versionNumber": 21,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649948314599
+    "lastModifiedOn": 1649948382423
   },
   "creationTag": {
     "versionNumber": 0,
@@ -278,18 +278,36 @@
     "runOnBuild": false,
     "checks": [
       {
-        "metricId": "col_stats:MAX:pages_visited",
+        "metricId": "records:COUNT_RECORDS",
         "minimum": 0.0,
         "maximum": 0.0,
         "softMinimum": 0.0,
         "softMaximum": 0.0,
-        "minimumEnabled": false,
+        "minimumEnabled": true,
         "maximumEnabled": false,
         "softMinimumEnabled": false,
-        "softMaximumEnabled": true,
+        "softMaximumEnabled": false,
         "type": "numericRange",
         "meta": {
-          "name": "Value in range"
+          "name": "Value in range",
+          "label": "Records \u003e 0"
+        },
+        "computeOnBuildMode": "PARTITION"
+      },
+      {
+        "metricId": "basic:COUNT_COLUMNS",
+        "minimum": 10.0,
+        "maximum": 10.0,
+        "softMinimum": 0.0,
+        "softMaximum": 0.0,
+        "minimumEnabled": true,
+        "maximumEnabled": true,
+        "softMinimumEnabled": false,
+        "softMaximumEnabled": false,
+        "type": "numericRange",
+        "meta": {
+          "name": "Value in range",
+          "label": "Columns \u003d 10"
         },
         "computeOnBuildMode": "PARTITION"
       }
