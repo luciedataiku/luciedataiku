@@ -140,36 +140,6 @@
       },
       {
         "type": "DATASET",
-        "localName": "crm_last_year_sql",
-        "rules": [
-          {
-            "targetProject": "TEST_COPY_SUBFLOW",
-            "appearOnFlow": true
-          },
-          {
-            "targetProject": "SQL_JOIN_CUSTOMER",
-            "appearOnFlow": true
-          },
-          {
-            "targetProject": "PAT_PROJECT",
-            "appearOnFlow": true
-          },
-          {
-            "targetProject": "CLV_OUTPUT",
-            "appearOnFlow": true
-          },
-          {
-            "targetProject": "CAMILO",
-            "appearOnFlow": true
-          },
-          {
-            "targetProject": "COPYOFCAMILO_CATALINA_ADD",
-            "appearOnFlow": true
-          }
-        ]
-      },
-      {
-        "type": "DATASET",
         "localName": "customer_data_clean_python",
         "rules": [
           {
@@ -427,11 +397,11 @@
     }
   },
   "versionTag": {
-    "versionNumber": 313,
+    "versionNumber": 314,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649785880823
+    "lastModifiedOn": 1649943628702
   },
   "creationTag": {
     "versionNumber": 0,
