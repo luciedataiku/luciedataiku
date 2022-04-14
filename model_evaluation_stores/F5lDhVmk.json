@@ -74,9 +74,7 @@
     ],
     "displayedState": {
       "partition": "NP",
-      "checks": [
-        "Drift \u003c .5"
-      ]
+      "checks": []
     }
   },
   "flowOptions": {
@@ -117,7 +115,7 @@
       "model:name",
       "evaluationDataset:dataset-name"
     ],
-    "graphStyle": "LINE",
+    "graphStyle": "BAR",
     "sortColumn": "refStr",
     "sortDescending": false,
     "showConfidenceIntervals": true,
@@ -125,11 +123,11 @@
   },
   "governSyncOptOut": false,
   "versionTag": {
-    "versionNumber": 90,
+    "versionNumber": 91,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649969251290
+    "lastModifiedOn": 1649969261003
   },
   "creationTag": {
     "versionNumber": 0,
