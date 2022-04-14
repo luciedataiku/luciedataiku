@@ -3,10 +3,6 @@
   "color": "#C82423",
   "items": [
     {
-      "objectId": "compute_last_year_join",
-      "objectType": "RECIPE"
-    },
-    {
       "objectId": "last_year_join",
       "objectType": "DATASET"
     },
