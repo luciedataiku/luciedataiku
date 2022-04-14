@@ -59,11 +59,11 @@
     "dimensions": []
   },
   "versionTag": {
-    "versionNumber": 19,
+    "versionNumber": 20,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649771950122
+    "lastModifiedOn": 1649948314599
   },
   "creationTag": {
     "versionNumber": 0,
@@ -264,7 +264,6 @@
       "columns": [],
       "metrics": [
         "basic:COUNT_COLUMNS",
-        "basic:COUNT_FILES",
         "records:COUNT_RECORDS",
         "col_stats:MEAN:pages_visited",
         "reporting:BUILD_START_DATE",
