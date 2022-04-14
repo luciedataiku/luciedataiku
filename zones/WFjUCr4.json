@@ -19,19 +19,11 @@
       "objectType": "DATASET"
     },
     {
-      "objectId": "crm_last_year_sql",
-      "objectType": "DATASET"
-    },
-    {
       "objectId": "web_last_year_sql",
       "objectType": "DATASET"
     },
     {
       "objectId": "compute_last_year_join",
-      "objectType": "RECIPE"
-    },
-    {
-      "objectId": "compute_crm_last_year_sql",
       "objectType": "RECIPE"
     },
     {
