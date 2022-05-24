@@ -46,7 +46,7 @@
         "maxReadUncompressedBytes": -1
       },
       "autoRefreshSample": false,
-      "_refreshTrigger": 8
+      "_refreshTrigger": 1653408504755
     },
     "vizSampling": {
       "selection": {
