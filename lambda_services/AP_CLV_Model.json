@@ -18,15 +18,15 @@
           "name": "new_customer_data_1 #1",
           "q": {
             "features": {
-              "customer_id": "b1d0027f46a",
+              "Country": "China",
+              "GDP_per_cap": "9055",
               "age": "30",
-              "price_first_item_purchased": "117.0",
+              "campaign": "false",
+              "customer_id": "b1d0027f46a",
               "gender": "M",
               "ip": "101.245.239.252",
-              "Country": "China",
               "pages_visited": "9.0",
-              "campaign": "false",
-              "GDP_per_cap": "9055"
+              "price_first_item_purchased": "117.0"
             }
           }
         },
@@ -34,15 +34,15 @@
           "name": "new_customer_data_1 #2",
           "q": {
             "features": {
-              "customer_id": "9a12e3b30da",
+              "Country": "Germany",
+              "GDP_per_cap": "38666",
               "age": "67",
-              "price_first_item_purchased": "117.0",
+              "campaign": "false",
+              "customer_id": "9a12e3b30da",
               "gender": "F",
               "ip": "139.4.76.62",
-              "Country": "Germany",
               "pages_visited": "3.0",
-              "campaign": "false",
-              "GDP_per_cap": "38666"
+              "price_first_item_purchased": "117.0"
             }
           }
         },
@@ -50,15 +50,15 @@
           "name": "new_customer_data_1 #3",
           "q": {
             "features": {
-              "customer_id": "4808b391c9a",
+              "Country": "Taiwan",
+              "GDP_per_cap": "38400",
               "age": "60",
-              "price_first_item_purchased": "15.5",
+              "campaign": "false",
+              "customer_id": "4808b391c9a",
               "gender": "F",
               "ip": "61.65.153.159",
-              "Country": "Taiwan",
               "pages_visited": "6.0",
-              "campaign": "false",
-              "GDP_per_cap": "38400"
+              "price_first_item_purchased": "15.5"
             }
           }
         },
@@ -66,15 +66,15 @@
           "name": "new_customer_data_1 #4",
           "q": {
             "features": {
-              "customer_id": "7162f5fe2da",
+              "Country": "India",
+              "GDP_per_cap": "3843",
               "age": "24",
-              "price_first_item_purchased": "22.0",
+              "campaign": "false",
+              "customer_id": "7162f5fe2da",
               "gender": "F",
               "ip": "47.31.42.61",
-              "Country": "India",
               "pages_visited": "6.0",
-              "campaign": "false",
-              "GDP_per_cap": "3843"
+              "price_first_item_purchased": "22.0"
             }
           }
         },
@@ -82,14 +82,14 @@
           "name": "new_customer_data_1 #5",
           "q": {
             "features": {
+              "Country": "United Kingdom",
+              "GDP_per_cap": "36569",
+              "campaign": "false",
               "customer_id": "5973f6068ca",
-              "price_first_item_purchased": "15.5",
               "gender": "F",
               "ip": "146.101.28.94",
-              "Country": "United Kingdom",
               "pages_visited": "4.0",
-              "campaign": "false",
-              "GDP_per_cap": "36569"
+              "price_first_item_purchased": "15.5"
             }
           }
         }
@@ -102,16 +102,16 @@
       "type": "STD_PREDICTION"
     }
   ],
-  "publicAccess": true,
+  "authMethod": "PUBLIC",
   "authRealm": {
     "queryKeys": []
   },
   "versionTag": {
-    "versionNumber": 3,
+    "versionNumber": 4,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649968855088
+    "lastModifiedOn": 1666355104708
   },
   "tags": [],
   "customFields": {},
