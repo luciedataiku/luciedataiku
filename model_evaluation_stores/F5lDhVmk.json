@@ -46,18 +46,7 @@
     "displayedState": {
       "partition": "NP",
       "columns": [],
-      "metrics": [
-        "model_perf:DATA_DRIFT",
-        "check:CHECK:Drift \u003c .5",
-        "model_perf:AUC",
-        "model_perf:ACCURACY",
-        "reporting:BUILD_START_DATE",
-        "model_perf:F1",
-        "model_perf:LIFT",
-        "model_perf:LOGLOSS",
-        "model_perf:PRECISION",
-        "model_perf:RECALL"
-      ]
+      "metrics": []
     }
   },
   "metricsChecks": {
@@ -134,11 +123,11 @@
   },
   "governSyncOptOut": false,
   "versionTag": {
-    "versionNumber": 100,
+    "versionNumber": 101,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1670352153003
+    "lastModifiedOn": 1670352169547
   },
   "creationTag": {
     "versionNumber": 0,
