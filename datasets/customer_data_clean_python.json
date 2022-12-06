@@ -61,11 +61,11 @@
     "dimensions": []
   },
   "versionTag": {
-    "versionNumber": 28,
+    "versionNumber": 29,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1670351661742
+    "lastModifiedOn": 1670351669843
   },
   "creationTag": {
     "versionNumber": 0,
@@ -231,8 +231,6 @@
       "columns": [],
       "metrics": [
         "basic:COUNT_COLUMNS",
-        "basic:COUNT_FILES",
-        "basic:SIZE",
         "records:COUNT_RECORDS",
         "check:CHECK:12 Column Count"
       ]
