@@ -3,11 +3,11 @@
   "name": "New_Model_Update",
   "active": false,
   "versionTag": {
-    "versionNumber": 103,
+    "versionNumber": 104,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1670352498418
+    "lastModifiedOn": 1670352627594
   },
   "checklists": {
     "checklists": []
@@ -123,11 +123,6 @@
               "type": "SAVED_MODEL",
               "itemId": "2hfV29H6",
               "partitionsSpec": "ACTIVE"
-            },
-            {
-              "type": "MODEL_EVALUATION_STORE",
-              "itemId": "F5lDhVmk",
-              "partitionsSpec": ""
             }
           ],
           "warningsAsErrors": false,
@@ -190,6 +185,57 @@
         "params": {
           "deploymentId": "AP_CLV_Model-on-dssdemo-api-infra",
           "newVersionId": "${api_version}"
+        }
+      },
+      {
+        "id": "build_0_true_e_F5lDhVmk",
+        "type": "build_flowitem",
+        "name": "Eval Store",
+        "runConditionType": "RUN_IF_STATUS_MATCH",
+        "runConditionStatuses": [
+          "SUCCESS",
+          "WARNING"
+        ],
+        "runConditionExpression": "",
+        "resetScenarioStatus": false,
+        "delayBetweenRetries": 10,
+        "maxRetriesOnFail": 0,
+        "params": {
+          "builds": [
+            {
+              "type": "MODEL_EVALUATION_STORE",
+              "itemId": "F5lDhVmk",
+              "partitionsSpec": ""
+            }
+          ],
+          "jobType": "RECURSIVE_BUILD",
+          "refreshHiveMetastore": true,
+          "proceedOnFailure": false
+        }
+      },
+      {
+        "id": "check_false_e_F5lDhVmk",
+        "type": "check_dataset",
+        "name": "Eval Store",
+        "runConditionType": "RUN_IF_STATUS_MATCH",
+        "runConditionStatuses": [
+          "SUCCESS",
+          "WARNING"
+        ],
+        "runConditionExpression": "",
+        "resetScenarioStatus": false,
+        "delayBetweenRetries": 10,
+        "maxRetriesOnFail": 0,
+        "params": {
+          "checks": [
+            {
+              "type": "MODEL_EVALUATION_STORE",
+              "itemId": "F5lDhVmk",
+              "partitionsSpec": ""
+            }
+          ],
+          "warningsAsErrors": false,
+          "proceedOnFailure": false
         }
       }
     ]
