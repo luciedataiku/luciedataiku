@@ -46,17 +46,7 @@
     "displayedState": {
       "partition": "NP",
       "columns": [],
-      "metrics": [
-        "reporting:BUILD_DURATION",
-        "model_perf:AUC",
-        "model_perf:ACCURACY",
-        "model_perf:DATA_DRIFT",
-        "model_perf:F1",
-        "model_perf:LIFT",
-        "model_perf:LOGLOSS",
-        "model_perf:PRECISION",
-        "model_perf:RECALL"
-      ]
+      "metrics": []
     }
   },
   "metricsChecks": {
@@ -125,7 +115,7 @@
       "model:name",
       "evaluationDataset:dataset-name"
     ],
-    "graphStyle": "LINE",
+    "graphStyle": "BAR",
     "sortColumn": "refStr",
     "sortDescending": false,
     "showConfidenceIntervals": true,
@@ -133,11 +123,11 @@
   },
   "governSyncOptOut": false,
   "versionTag": {
-    "versionNumber": 94,
+    "versionNumber": 99,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649973607749
+    "lastModifiedOn": 1670352126624
   },
   "creationTag": {
     "versionNumber": 0,
