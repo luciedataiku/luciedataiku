@@ -111,6 +111,7 @@
       {
         "type": "DATASET",
         "localName": "web_last_year_sql",
+        "quickSharingEnabled": false,
         "rules": [
           {
             "targetProject": "TEST_COPY_SUBFLOW",
@@ -141,6 +142,7 @@
       {
         "type": "DATASET",
         "localName": "customer_data_clean_python",
+        "quickSharingEnabled": true,
         "rules": [
           {
             "targetProject": "SALES_DATA_SCORE",
@@ -152,6 +154,7 @@
   },
   "projectType": "REGULAR",
   "projectAppType": "APP_TEMPLATE",
+  "hasSetupSection": false,
   "bundleContainerSettings": {
     "remapping": {
       "connections": [],
@@ -170,6 +173,8 @@
       "exportSavedModels": false,
       "exportManagedFolders": false,
       "exportModelEvaluationStores": false,
+      "exportProjectResources": true,
+      "exportLabelingTasks": false,
       "exportAllInputDatasets": false,
       "exportAllDatasets": false,
       "exportAllInputManagedFolders": false,
@@ -216,7 +221,10 @@
           "name": "Test"
         }
       ],
-      "shareAllInputDatasets": false
+      "includedCodeStudios": [],
+      "includedLabelingTasks": [],
+      "shareAllInputDatasets": false,
+      "exportForeignObjectsReferences": true
     }
   },
   "owner": "admin",
@@ -243,6 +251,9 @@
       "mergeSqlPipelines": false,
       "pruneBeforeSqlPipelines": true
     },
+    "sharingRequestsEnabled": "INHERIT",
+    "limitedVisibilityEnabled": "INHERIT",
+    "accessRequestsEnabled": "INHERIT",
     "limitsSettings": {
       "memSampleBytes": {
         "soft": -1,
@@ -397,11 +408,11 @@
     }
   },
   "versionTag": {
-    "versionNumber": 314,
+    "versionNumber": 315,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649943628702
+    "lastModifiedOn": 1670358790274
   },
   "creationTag": {
     "versionNumber": 0,
