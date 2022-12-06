@@ -61,11 +61,11 @@
     "dimensions": []
   },
   "versionTag": {
-    "versionNumber": 30,
+    "versionNumber": 31,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1670351997923
+    "lastModifiedOn": 1670352280045
   },
   "creationTag": {
     "versionNumber": 0,
@@ -111,7 +111,7 @@
       {"name":"Tier_Rev","type":"string","maxLength":4194304},
       {"name":"High_Revenue","type":"boolean"}
     ],
-    "userModified": true
+    "userModified": false
   },
   "dkuProperties": [],
   "metrics": {
