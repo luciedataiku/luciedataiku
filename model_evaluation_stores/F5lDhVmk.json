@@ -127,19 +127,21 @@
       "model:name",
       "evaluationDataset:dataset-name"
     ],
-    "graphStyle": "BAR",
+    "graphStyle": "LINE",
     "sortColumn": "refStr",
     "sortDescending": false,
     "showConfidenceIntervals": true,
-    "disabledMERunIds": []
+    "disabledMERunIds": [
+      "H6MSuM6SVtDA"
+    ]
   },
   "governSyncOptOut": false,
   "versionTag": {
-    "versionNumber": 104,
+    "versionNumber": 109,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1670352561875
+    "lastModifiedOn": 1670352818983
   },
   "creationTag": {
     "versionNumber": 0,
