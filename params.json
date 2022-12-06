@@ -142,7 +142,7 @@
       {
         "type": "DATASET",
         "localName": "customer_data_clean_python",
-        "quickSharingEnabled": true,
+        "quickSharingEnabled": false,
         "rules": [
           {
             "targetProject": "SALES_DATA_SCORE",
@@ -408,11 +408,11 @@
     }
   },
   "versionTag": {
-    "versionNumber": 315,
+    "versionNumber": 316,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1670358790274
+    "lastModifiedOn": 1670358823765
   },
   "creationTag": {
     "versionNumber": 0,
