@@ -1,6 +1,7 @@
 {
   "type": "Snowflake",
   "managed": true,
+  "featureGroup": false,
   "shortDesc": "Here\u0027s what i\u0027m doing",
   "formatType": "csv",
   "checklists": {
@@ -60,11 +61,11 @@
     "dimensions": []
   },
   "versionTag": {
-    "versionNumber": 26,
+    "versionNumber": 27,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649772466850
+    "lastModifiedOn": 1670351637429
   },
   "creationTag": {
     "versionNumber": 0,
@@ -90,7 +91,9 @@
     "writeInsertBatchSize": 10000,
     "writeJDBCBadDataBehavior": "DISCARD_ROW",
     "readColsWithUnknownTzAsDates": false,
-    "readSQLDateColsAsDSSDates": true
+    "readSQLDateColsAsDSSDates": true,
+    "sparkJdbcAccess": "NONE",
+    "numPartitions": -1
   },
   "schema": {
     "columns": [
@@ -108,7 +111,7 @@
       {"name":"Tier_Rev","type":"string","maxLength":4194304},
       {"name":"High_Revenue","type":"boolean"}
     ],
-    "userModified": false
+    "userModified": true
   },
   "dkuProperties": [],
   "metrics": {
@@ -230,7 +233,8 @@
         "basic:COUNT_COLUMNS",
         "basic:COUNT_FILES",
         "basic:SIZE",
-        "records:COUNT_RECORDS"
+        "records:COUNT_RECORDS",
+        "check:CHECK:12 Column Count"
       ]
     }
   },
