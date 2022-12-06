@@ -1,15 +1,13 @@
 {
-  "projectKey": "CLV",
-  "id": "NEW_MODEL_UPDATE",
   "type": "step_based",
   "name": "New_Model_Update",
   "active": false,
   "versionTag": {
-    "versionNumber": 101,
+    "versionNumber": 102,
     "lastModifiedBy": {
-      "login": "anwilliams"
+      "login": "admin"
     },
-    "lastModifiedOn": 1639677578477
+    "lastModifiedOn": 1670352234552
   },
   "checklists": {
     "checklists": []
@@ -125,6 +123,11 @@
               "type": "SAVED_MODEL",
               "itemId": "2hfV29H6",
               "partitionsSpec": "ACTIVE"
+            },
+            {
+              "type": "MODEL_EVALUATION_STORE",
+              "itemId": "F5lDhVmk",
+              "partitionsSpec": ""
             }
           ],
           "warningsAsErrors": false,
@@ -167,7 +170,8 @@
           "packageId": "Auto_Run_",
           "transmogrify": true,
           "targetVariable": "api_version",
-          "publishToAPIDeployer": true
+          "publishToAPIDeployer": true,
+          "publishedServiceId": "AP_CLV_Model"
         }
       },
       {
