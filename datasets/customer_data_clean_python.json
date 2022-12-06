@@ -61,11 +61,11 @@
     "dimensions": []
   },
   "versionTag": {
-    "versionNumber": 29,
+    "versionNumber": 30,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1670351669843
+    "lastModifiedOn": 1670351997923
   },
   "creationTag": {
     "versionNumber": 0,
@@ -230,9 +230,12 @@
       "partition": "NP",
       "columns": [],
       "metrics": [
+        "reporting:BUILD_SUCCESS",
+        "reporting:BUILD_START_DATE",
+        "reporting:BUILD_DURATION",
+        "check:CHECK:12 Column Count",
         "basic:COUNT_COLUMNS",
-        "records:COUNT_RECORDS",
-        "check:CHECK:12 Column Count"
+        "records:COUNT_RECORDS"
       ]
     }
   },
