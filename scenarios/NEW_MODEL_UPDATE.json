@@ -3,11 +3,11 @@
   "name": "New_Model_Update",
   "active": false,
   "versionTag": {
-    "versionNumber": 102,
+    "versionNumber": 103,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1670352234552
+    "lastModifiedOn": 1670352498418
   },
   "checklists": {
     "checklists": []
@@ -178,7 +178,7 @@
         "id": "deploy BSC_API_1",
         "type": "update_apideployer_deployment",
         "name": "AP_CLV_Model",
-        "runConditionType": "RUN_IF_STATUS_MATCH",
+        "runConditionType": "DISABLED",
         "runConditionStatuses": [
           "SUCCESS",
           "WARNING"
