@@ -111,7 +111,7 @@
       {
         "type": "DATASET",
         "localName": "web_last_year_sql",
-        "quickSharingEnabled": true,
+        "quickSharingEnabled": false,
         "rules": [
           {
             "targetProject": "TEST_COPY_SUBFLOW",
@@ -408,11 +408,11 @@
     }
   },
   "versionTag": {
-    "versionNumber": 318,
+    "versionNumber": 319,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1670359452491
+    "lastModifiedOn": 1670359454442
   },
   "creationTag": {
     "versionNumber": 0,
