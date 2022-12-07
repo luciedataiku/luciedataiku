@@ -118,8 +118,7 @@
     ],
     "xLabel": "evaluation:date",
     "yLabels": [
-      "evaluationDataset:dataset-name",
-      "model:name"
+      "evaluationDataset:dataset-name"
     ],
     "alsoDisplayedLabels": [],
     "barLabels": [
@@ -127,7 +126,7 @@
       "model:name",
       "evaluationDataset:dataset-name"
     ],
-    "graphStyle": "BAR",
+    "graphStyle": "LINE",
     "sortColumn": "refStr",
     "sortDescending": false,
     "showConfidenceIntervals": true,
@@ -137,11 +136,11 @@
   },
   "governSyncOptOut": false,
   "versionTag": {
-    "versionNumber": 111,
+    "versionNumber": 115,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1670419746619
+    "lastModifiedOn": 1670419838900
   },
   "creationTag": {
     "versionNumber": 0,
