@@ -61,11 +61,11 @@
     "dimensions": []
   },
   "versionTag": {
-    "versionNumber": 33,
+    "versionNumber": 34,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1670417137608
+    "lastModifiedOn": 1670417149140
   },
   "creationTag": {
     "versionNumber": 0,
@@ -233,8 +233,8 @@
         "reporting:BUILD_SUCCESS",
         "reporting:BUILD_START_DATE",
         "reporting:BUILD_DURATION",
-        "check:CHECK:12 Column Count",
         "basic:COUNT_COLUMNS",
+        "check:CHECK:13 Column Count",
         "records:COUNT_RECORDS"
       ]
     }
