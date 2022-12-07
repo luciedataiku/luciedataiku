@@ -61,11 +61,11 @@
     "dimensions": []
   },
   "versionTag": {
-    "versionNumber": 32,
+    "versionNumber": 33,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1670359466458
+    "lastModifiedOn": 1670417137608
   },
   "creationTag": {
     "versionNumber": 0,
@@ -244,7 +244,7 @@
     "checks": [
       {
         "metricId": "basic:COUNT_COLUMNS",
-        "minimum": 12.0,
+        "minimum": 13.0,
         "maximum": 0.0,
         "softMinimum": 13.0,
         "softMaximum": 0.0,
@@ -255,7 +255,7 @@
         "type": "numericRange",
         "meta": {
           "name": "Value in range",
-          "label": "12 Column Count"
+          "label": "13 Column Count"
         },
         "computeOnBuildMode": "PARTITION"
       }
@@ -263,7 +263,7 @@
     "displayedState": {
       "partition": "NP",
       "checks": [
-        "12 Column Count"
+        "13 Column Count"
       ]
     }
   },
