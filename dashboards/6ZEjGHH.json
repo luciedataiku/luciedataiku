@@ -8,8 +8,8 @@
             "tileType": "INSIGHT",
             "box": {
               "top": 0,
-              "left": 7,
-              "width": 5,
+              "left": 3,
+              "width": 8,
               "height": 4
             },
             "clickAction": "OPEN_INSIGHT",
@@ -23,29 +23,6 @@
             "autoLoad": true,
             "showTitle": "YES",
             "insightId": "o2MiRDs",
-            "insightType": "chart",
-            "displayMode": "INSIGHT",
-            "resizeImageMode": "FIT_SIZE"
-          },
-          {
-            "tileType": "INSIGHT",
-            "box": {
-              "top": 0,
-              "left": 3,
-              "width": 4,
-              "height": 4
-            },
-            "clickAction": "OPEN_INSIGHT",
-            "tileParams": {
-              "showXAxis": true,
-              "showYAxis": true,
-              "showLegend": false,
-              "showTooltips": true,
-              "autoPlayAnimation": true
-            },
-            "autoLoad": true,
-            "showTitle": "YES",
-            "insightId": "3TiXCJ4",
             "insightType": "chart",
             "displayMode": "INSIGHT",
             "resizeImageMode": "FIT_SIZE"
@@ -72,6 +49,7 @@
                     "M": true
                   },
                   "isAGlobalFilter": true,
+                  "active": true,
                   "explicitExclude": false
                 },
                 {
@@ -83,6 +61,7 @@
                   "isA": "filter",
                   "excludedValues": {},
                   "isAGlobalFilter": true,
+                  "active": true,
                   "explicitExclude": false
                 },
                 {
@@ -96,6 +75,7 @@
                     "true": true
                   },
                   "isAGlobalFilter": true,
+                  "active": true,
                   "explicitExclude": false
                 }
               ],
@@ -121,8 +101,7 @@
                 },
                 "autoRefreshSample": false,
                 "_refreshTrigger": 0
-              },
-              "copySelectionFromScript": true
+              }
             },
             "autoLoad": true,
             "showTitle": "YES",
@@ -150,6 +129,7 @@
             },
             "clickAction": "OPEN_INSIGHT",
             "tileParams": {
+              "viewKind": "EXPLORE",
               "showName": true,
               "showDescription": true,
               "showCustomFields": true,
@@ -177,15 +157,124 @@
               "filters": [
                 {
                   "filterType": "ALPHANUM_FACET",
-                  "column": "prediction",
+                  "column": "gender",
                   "columnType": "ALPHANUM",
                   "isA": "filter",
                   "excludedValues": {},
                   "selectedValues": {
-                    "true": true,
-                    "false": true
+                    "F": true,
+                    "M": true
                   },
                   "isAGlobalFilter": true,
+                  "active": true,
+                  "explicitExclude": false
+                },
+                {
+                  "filterType": "ALPHANUM_FACET",
+                  "column": "Country",
+                  "columnType": "ALPHANUM",
+                  "isA": "filter",
+                  "excludedValues": {},
+                  "selectedValues": {
+                    "United States": true,
+                    "China": true,
+                    "Japan": true,
+                    "Germany": true,
+                    "United Kingdom": true,
+                    "South Korea": true,
+                    "France": true,
+                    "Netherlands": true,
+                    "Brazil": true,
+                    "Canada": true,
+                    "Italy": true,
+                    "Australia": true,
+                    "India": true,
+                    "Russia": true,
+                    "Switzerland": true,
+                    "Spain": true,
+                    "Sweden": true,
+                    "Taiwan": true,
+                    "South Africa": true,
+                    "Mexico": true,
+                    "Norway": true,
+                    "Argentina": true,
+                    "Singapore": true,
+                    "Finland": true,
+                    "Turkey": true,
+                    "Austria": true,
+                    "Ireland": true,
+                    "Poland": true,
+                    "Denmark": true,
+                    "Venezuela": true,
+                    "Egypt": true,
+                    "Belgium": true,
+                    "Indonesia": true,
+                    "Vietnam": true,
+                    "Ukraine": true,
+                    "Colombia": true,
+                    "Chile": true,
+                    "Luxembourg": true,
+                    "Iran": true,
+                    "Slovakia": true,
+                    "Portugal": true,
+                    "Ecuador": true,
+                    "Romania": true,
+                    "Saudi Arabia": true,
+                    "Israel": true,
+                    "New Zealand": true,
+                    "Peru": true,
+                    "Hungary": true,
+                    "Greece": true,
+                    "Bulgaria": true,
+                    "Pakistan": true,
+                    "Malaysia": true,
+                    "Philippines": true,
+                    "United Arab Emirates": true,
+                    "Serbia": true,
+                    "Belarus": true,
+                    "Tunisia": true,
+                    "Algeria": true,
+                    "Thailand": true,
+                    "Republic of Moldova": true,
+                    "Iceland": true,
+                    "Georgia": true,
+                    "Trinidad and Tobago": true,
+                    "Kenya": true,
+                    "Hong Kong": true,
+                    "Bangladesh": true,
+                    "Panama": true,
+                    "Iraq": true,
+                    "Angola": true,
+                    "Latvia": true,
+                    "Slovenia": true,
+                    "Uruguay": true,
+                    "Morocco": true,
+                    "Barbados": true,
+                    "Costa Rica": true,
+                    "Libya": true,
+                    "Czechia": true,
+                    "Bahrain": true,
+                    "Zambia": true,
+                    "Kazakhstan": true,
+                    "Croatia": true,
+                    "Qatar": true,
+                    "Malta": true,
+                    "El Salvador": true,
+                    "Sri Lanka": true,
+                    "Ethiopia": true,
+                    "Republic of Lithuania": true,
+                    "Dominican Republic": true,
+                    "Puerto Rico": true,
+                    "Mozambique": true,
+                    "Hashemite Kingdom of Jordan": true,
+                    "Sierra Leone": true,
+                    "Nepal": true,
+                    "Mauritius": true,
+                    "Kuwait": true,
+                    "Zimbabwe": true
+                  },
+                  "isAGlobalFilter": true,
+                  "active": true,
                   "explicitExclude": false
                 },
                 {
@@ -199,17 +288,7 @@
                     "true": true
                   },
                   "isAGlobalFilter": true,
-                  "explicitExclude": false
-                },
-                {
-                  "filterType": "NUMERICAL_FACET",
-                  "column": "proba_true",
-                  "columnType": "NUMERICAL",
-                  "minValue": 0.03759353609011383,
-                  "maxValue": 0.9637117589380926,
-                  "isA": "filter",
-                  "excludedValues": {},
-                  "isAGlobalFilter": true,
+                  "active": true,
                   "explicitExclude": false
                 }
               ],
@@ -235,12 +314,11 @@
                 },
                 "autoRefreshSample": false,
                 "_refreshTrigger": 0
-              },
-              "copySelectionFromScript": true
+              }
             },
             "autoLoad": true,
             "showTitle": "YES",
-            "insightId": "xJL4o3C",
+            "insightId": "tepeIE8",
             "insightType": "filters",
             "displayMode": "INSIGHT",
             "resizeImageMode": "FIT_SIZE"
@@ -284,11 +362,11 @@
   "name": "Customer Insights",
   "showGrid": true,
   "versionTag": {
-    "versionNumber": 72,
+    "versionNumber": 73,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649163789978
+    "lastModifiedOn": 1671474996777
   },
   "creationTag": {
     "versionNumber": 0,
