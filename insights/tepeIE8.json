@@ -8,11 +8,11 @@
   "name": "Filters on new_customer_data_1_scored",
   "dashboardCreationId": "6ZEjGHH",
   "versionTag": {
-    "versionNumber": 0,
+    "versionNumber": 1,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1671474983319
+    "lastModifiedOn": 1671474996815
   },
   "creationTag": {
     "versionNumber": 0,
