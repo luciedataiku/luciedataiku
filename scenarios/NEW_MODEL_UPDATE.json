@@ -3,11 +3,11 @@
   "name": "New_Model_Update",
   "active": false,
   "versionTag": {
-    "versionNumber": 104,
+    "versionNumber": 105,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1670352627594
+    "lastModifiedOn": 1673546580088
   },
   "checklists": {
     "checklists": []
@@ -18,27 +18,7 @@
     "suppressTriggersWhileRunning": true
   },
   "tags": [],
-  "triggers": [
-    {
-      "id": "JkjQirRv",
-      "type": "temporal",
-      "name": "Daily",
-      "delay": 5,
-      "active": true,
-      "params": {
-        "repeatFrequency": 1,
-        "frequency": "Daily",
-        "startingFrom": "2021-11-08T05:00:00.000Z",
-        "daysOfWeek": [
-          "Saturday"
-        ],
-        "monthlyRunOn": "ON_THE_DAY",
-        "minute": 1,
-        "hour": 2,
-        "timezone": "SERVER"
-      }
-    }
-  ],
+  "triggers": [],
   "reporters": [],
   "params": {
     "steps": [
@@ -75,6 +55,7 @@
           ],
           "jobType": "RECURSIVE_BUILD",
           "refreshHiveMetastore": true,
+          "handleWarningsAs": "WARNING",
           "proceedOnFailure": false
         }
       },
@@ -101,6 +82,7 @@
           ],
           "jobType": "RECURSIVE_FORCED_BUILD",
           "refreshHiveMetastore": true,
+          "handleWarningsAs": "WARNING",
           "proceedOnFailure": false
         }
       },
@@ -125,7 +107,7 @@
               "partitionsSpec": "ACTIVE"
             }
           ],
-          "warningsAsErrors": false,
+          "handleWarningsAs": "WARNING",
           "proceedOnFailure": false
         }
       },
@@ -143,7 +125,7 @@
         "delayBetweenRetries": 10,
         "maxRetriesOnFail": 0,
         "params": {
-          "warningsAsErrors": false,
+          "handleWarningsAs": "WARNING",
           "proceedOnFailure": true
         }
       },
@@ -210,6 +192,7 @@
           ],
           "jobType": "RECURSIVE_BUILD",
           "refreshHiveMetastore": true,
+          "handleWarningsAs": "WARNING",
           "proceedOnFailure": false
         }
       },
@@ -234,7 +217,7 @@
               "partitionsSpec": ""
             }
           ],
-          "warningsAsErrors": false,
+          "handleWarningsAs": "WARNING",
           "proceedOnFailure": false
         }
       }
