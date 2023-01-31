@@ -370,8 +370,8 @@
           {
             "tileType": "INSIGHT",
             "box": {
-              "top": -1,
-              "left": -1,
+              "top": 0,
+              "left": 0,
               "width": 8,
               "height": 4
             },
@@ -397,11 +397,11 @@
   "name": "Customer Insights",
   "showGrid": true,
   "versionTag": {
-    "versionNumber": 75,
+    "versionNumber": 76,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1675192787269
+    "lastModifiedOn": 1675192787903
   },
   "creationTag": {
     "versionNumber": 0,
