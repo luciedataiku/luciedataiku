@@ -362,46 +362,6 @@
       },
       "title": "Interactive Modeling",
       "showTitle": false
-    },
-    {
-      "id": "4suNW7r",
-      "grid": {
-        "tiles": [
-          {
-            "tileType": "INSIGHT",
-            "box": {
-              "top": 0,
-              "left": 0,
-              "width": 9,
-              "height": 5
-            },
-            "clickAction": "DO_NOTHING",
-            "tileParams": {
-              "displayMode": "bc_confusion",
-              "advancedOptions": {
-                "interactiveScoring": {
-                  "featuresOrder": [
-                    "Country",
-                    "campaign",
-                    "price_first_item_purchased",
-                    "GDP_per_cap",
-                    "age",
-                    "gender",
-                    "pages_visited"
-                  ]
-                }
-              }
-            },
-            "autoLoad": true,
-            "showTitle": "YES",
-            "insightId": "mGnUtF5",
-            "insightType": "saved-model_report",
-            "displayMode": "INSIGHT",
-            "resizeImageMode": "FIT_SIZE"
-          }
-        ]
-      },
-      "showTitle": false
     }
   ],
   "owner": "bchisum",
@@ -409,11 +369,11 @@
   "name": "Customer Insights",
   "showGrid": true,
   "versionTag": {
-    "versionNumber": 77,
+    "versionNumber": 78,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1675192867720
+    "lastModifiedOn": 1675193320581
   },
   "creationTag": {
     "versionNumber": 0,
