@@ -372,13 +372,25 @@
             "box": {
               "top": 0,
               "left": 0,
-              "width": 8,
-              "height": 4
+              "width": 9,
+              "height": 5
             },
             "clickAction": "DO_NOTHING",
             "tileParams": {
               "displayMode": "bc_confusion",
-              "advancedOptions": {}
+              "advancedOptions": {
+                "interactiveScoring": {
+                  "featuresOrder": [
+                    "Country",
+                    "campaign",
+                    "price_first_item_purchased",
+                    "GDP_per_cap",
+                    "age",
+                    "gender",
+                    "pages_visited"
+                  ]
+                }
+              }
             },
             "autoLoad": true,
             "showTitle": "YES",
@@ -397,11 +409,11 @@
   "name": "Customer Insights",
   "showGrid": true,
   "versionTag": {
-    "versionNumber": 76,
+    "versionNumber": 77,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1675192787903
+    "lastModifiedOn": 1675192867720
   },
   "creationTag": {
     "versionNumber": 0,
