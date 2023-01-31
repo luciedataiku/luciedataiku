@@ -181,6 +181,7 @@
       "exportGitRepository": false,
       "exportInsightsData": false,
       "useManualPluginsInfo": false,
+      "exportNotebooksWithOutputs": true,
       "includedDatasetsData": [
         {
           "name": "evaluation_data_csv",
@@ -338,6 +339,7 @@
         },
         "scaling": {
           "initialReplicas": 1,
+          "progressDeadlineSeconds": 600,
           "hpa": false,
           "hpaTargetCPUPercent": 0,
           "hpaMetrics": [],
@@ -345,7 +347,9 @@
           "hpaMaxPods": 0,
           "hpaAnnotations": []
         },
-        "deploymentModifier": {}
+        "deploymentModifier": {
+          "config": {}
+        }
       }
     },
     "dkuProperties": []
@@ -408,11 +412,11 @@
     }
   },
   "versionTag": {
-    "versionNumber": 319,
+    "versionNumber": 320,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1670359454442
+    "lastModifiedOn": 1675192787205
   },
   "creationTag": {
     "versionNumber": 0,
