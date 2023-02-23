@@ -19,7 +19,7 @@ customer_data_clean = dataiku.Dataset("customer_data_clean")
 df = customer_data_clean.get_dataframe()
 
 # -------------------------------------------------------------------------------- NOTEBOOK-CELL: CODE
-df.head()
+#df.head()
 
 # -------------------------------------------------------------------------------- NOTEBOOK-CELL: MARKDOWN
 # ## Drop duplicates
