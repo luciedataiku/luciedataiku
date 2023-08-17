@@ -147,6 +147,10 @@
           {
             "targetProject": "SALES_DATA_SCORE",
             "appearOnFlow": true
+          },
+          {
+            "targetProject": "CLVTEST",
+            "appearOnFlow": true
           }
         ]
       }
@@ -181,6 +185,7 @@
       "exportGitRepository": false,
       "exportInsightsData": false,
       "useManualPluginsInfo": false,
+      "exportSavedModelsRequiredVersions": false,
       "exportNotebooksWithOutputs": true,
       "includedDatasetsData": [
         {
@@ -239,7 +244,8 @@
     "flowAnchorSourcesAndSinks": false,
     "flowDisplaySettings": {
       "zonesGraphRenderingAlgorithm": "DOT_OLDRANK",
-      "zonesGraphConnectZones": true
+      "zonesGraphConnectZones": true,
+      "zonesGraphForJobs": true
     },
     "gitCommitMode": "AUTO",
     "disableAutomaticTriggers": false,
@@ -325,6 +331,11 @@
       "clusterMode": "EXPLICIT_CLUSTER",
       "clusterId": ""
     },
+    "llmSettings": {
+      "offerDolly7B": true,
+      "offerFalcon7BInstruct": true,
+      "additionalHuggingFaceModels": []
+    },
     "virtualWebAppBackendSettings": {
       "mode": "INHERIT",
       "preventOverride": false,
@@ -383,6 +394,7 @@
           "samplingMethod": "FULL",
           "maxRecords": -1,
           "targetRatio": 0.02,
+          "ascending": true,
           "withinFirstN": -1,
           "maxReadUncompressedBytes": -1
         }
@@ -412,18 +424,20 @@
     }
   },
   "versionTag": {
-    "versionNumber": 320,
+    "versionNumber": 321,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1675192787205
+    "lastModifiedOn": 1692297850836,
+    "extendedProperties": {}
   },
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
       "login": "bchisum"
     },
-    "lastModifiedOn": 1553867149754
+    "lastModifiedOn": 1553867149754,
+    "extendedProperties": {}
   },
   "description": "# Introduction\n\nIn this project, we want to predict how much net profit each new customer is going to bring us in total and focus on those who will be high revenue customers.\n\n# Business goals\nThe goal is to build a model to predict how much money a customer will spend, based on his first interactions on our website.\nTo do this, we\u0027ll be using lots of types of data: web traffic data, and historical customer purchases, enriched with open data on countries (GDP).\n\n# How do we do this?\n\nWe have collected several different types of data from our historical customers:\n- Demographic information (age, gender, location)\n- Their actions on our website\n- The marketing campaigns they received\n- Their previous purchases\n\nIn addition, we\u0027re going to use data about their location to enrich our dataset.\n\nUsing a preparation step, we\u0027re going to start by joining the different data sources. Then we\u0027ll enrich that data in order to train the model. Then, we can copy the recipe and apply it to new data, so we can score new users using our model!",
   "shortDesc": "The goal of this project is to predict customer lifetime value for an online retailer.",
