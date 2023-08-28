@@ -153,17 +153,6 @@
             "appearOnFlow": true
           }
         ]
-      },
-      {
-        "type": "DATASET",
-        "localName": "evaluation_data_csv",
-        "quickSharingEnabled": false,
-        "rules": [
-          {
-            "targetProject": "STANDALONEEVAL",
-            "appearOnFlow": true
-          }
-        ]
       }
     ]
   },
@@ -435,11 +424,11 @@
     }
   },
   "versionTag": {
-    "versionNumber": 322,
+    "versionNumber": 323,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1693238787375,
+    "lastModifiedOn": 1693240309785,
     "extendedProperties": {}
   },
   "creationTag": {
