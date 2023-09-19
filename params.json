@@ -151,6 +151,10 @@
           {
             "targetProject": "CLVTEST",
             "appearOnFlow": true
+          },
+          {
+            "targetProject": "MIKEWSANDBOX",
+            "appearOnFlow": true
           }
         ]
       }
@@ -331,11 +335,6 @@
       "clusterMode": "EXPLICIT_CLUSTER",
       "clusterId": ""
     },
-    "llmSettings": {
-      "offerDolly7B": true,
-      "offerFalcon7BInstruct": true,
-      "additionalHuggingFaceModels": []
-    },
     "virtualWebAppBackendSettings": {
       "mode": "INHERIT",
       "preventOverride": false,
@@ -424,11 +423,11 @@
     }
   },
   "versionTag": {
-    "versionNumber": 323,
+    "versionNumber": 324,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1693240309785,
+    "lastModifiedOn": 1695129580726,
     "extendedProperties": {}
   },
   "creationTag": {
