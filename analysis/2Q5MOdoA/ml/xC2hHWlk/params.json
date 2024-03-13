@@ -1,4 +1,6 @@
 {
+  "taskType": "PREDICTION",
+  "predictionType": "BINARY_CLASSIFICATION",
   "weight": {
     "weightMethod": "CLASS_WEIGHT"
   },
@@ -475,6 +477,9 @@
   "assertionsParams": {
     "assertions": []
   },
+  "overridesParams": {
+    "overrides": []
+  },
   "guessPolicy": "DEFAULT",
   "partitionedModel": {
     "enabled": false,
@@ -493,6 +498,7 @@
       "samplingMethod": "FULL",
       "maxRecords": -1,
       "targetRatio": 0.02,
+      "ascending": true,
       "withinFirstN": -1,
       "maxReadUncompressedBytes": -1
     }
@@ -1660,6 +1666,7 @@
       "subsample": 0.9,
       "subsample_freq": 1,
       "use_bagging": false,
+      "allow_sparse_matrices": false,
       "enabled": false
     },
     "lightgbm_classification": {
@@ -1832,6 +1839,7 @@
       "subsample": 0.9,
       "subsample_freq": 1,
       "use_bagging": false,
+      "allow_sparse_matrices": false,
       "enabled": false
     },
     "xgboost": {
@@ -2036,15 +2044,14 @@
       "base_score": 0.5,
       "impute_missing": false,
       "missing": 0.0,
-      "cpu_tree_method": "auto",
-      "gpu_tree_method": "gpu_exact",
-      "enable_cuda": false,
+      "tree_method": "auto",
       "seed": 1337,
       "enable_early_stopping": true,
       "early_stopping_rounds": 4,
+      "allow_sparse_matrices": false,
       "enabled": true
     },
-    "multi_layer_perceptron_regression": {
+    "deep_neural_network_regression": {
       "learning_rate": {
         "gridMode": "EXPLICIT",
         "randomMode": "RANGE",
@@ -2053,13 +2060,13 @@
           "max": 1.0
         },
         "values": [
-          0.2
+          0.001
         ],
         "range": {
-          "min": 0.1,
-          "max": 1.0,
+          "min": 1.0E-5,
+          "max": 0.1,
           "nbValues": 3,
-          "scaling": "LINEAR"
+          "scaling": "LOGARITHMIC"
         }
       },
       "hidden_layers": {
@@ -2069,18 +2076,42 @@
           "min": 1
         },
         "values": [
-          5
+          1
         ],
         "range": {
           "min": 1,
-          "max": 1024,
+          "max": 10,
           "nbValues": 3,
           "scaling": "LINEAR"
         }
       },
+      "units": {
+        "gridMode": "EXPLICIT",
+        "randomMode": "RANGE",
+        "limit": {
+          "min": 1
+        },
+        "values": [
+          32
+        ],
+        "range": {
+          "min": 1,
+          "max": 256,
+          "nbValues": 3,
+          "scaling": "LINEAR"
+        }
+      },
+      "batch_size": 32,
+      "max_epochs": 50,
+      "early_stopping_enabled": true,
+      "early_stopping_patience": 5,
+      "early_stopping_threshold": 1.0E-4,
+      "dropout": 0.0,
+      "reg_l2": 0.0,
+      "reg_l1": 0.0,
       "enabled": false
     },
-    "multi_layer_perceptron_classification": {
+    "deep_neural_network_classification": {
       "learning_rate": {
         "gridMode": "EXPLICIT",
         "randomMode": "RANGE",
@@ -2089,13 +2120,13 @@
           "max": 1.0
         },
         "values": [
-          0.2
+          0.001
         ],
         "range": {
-          "min": 0.1,
-          "max": 1.0,
+          "min": 1.0E-5,
+          "max": 0.1,
           "nbValues": 3,
-          "scaling": "LINEAR"
+          "scaling": "LOGARITHMIC"
         }
       },
       "hidden_layers": {
@@ -2105,15 +2136,39 @@
           "min": 1
         },
         "values": [
-          5
+          1
         ],
         "range": {
           "min": 1,
-          "max": 1024,
+          "max": 10,
           "nbValues": 3,
           "scaling": "LINEAR"
         }
       },
+      "units": {
+        "gridMode": "EXPLICIT",
+        "randomMode": "RANGE",
+        "limit": {
+          "min": 1
+        },
+        "values": [
+          32
+        ],
+        "range": {
+          "min": 1,
+          "max": 256,
+          "nbValues": 3,
+          "scaling": "LINEAR"
+        }
+      },
+      "batch_size": 32,
+      "max_epochs": 50,
+      "early_stopping_enabled": true,
+      "early_stopping_patience": 5,
+      "early_stopping_threshold": 1.0E-4,
+      "dropout": 0.0,
+      "reg_l2": 0.0,
+      "reg_l1": 0.0,
       "enabled": false
     },
     "deep_learning_sparkling": {
@@ -2434,63 +2489,6 @@
     },
     "custom_python": [],
     "plugin_python": {
-      "CustomPyPredAlgo_model-lightgbm_model-lightgbm_classification": {
-        "pluginId": "model-lightgbm",
-        "pluginVersion": "1.0.0",
-        "elementId": "model-lightgbm_classification",
-        "name": "LightGBM Classification",
-        "params": {
-          "boosting_type": [
-            "gbdt"
-          ],
-          "num_leaves": [
-            50,
-            100
-          ],
-          "max_depth": [
-            50,
-            100
-          ],
-          "learning_rate": [
-            0.2
-          ],
-          "n_estimators": [
-            50,
-            100
-          ],
-          "early_stopping": false,
-          "early_stopping_rounds": 4,
-          "min_split_gain": [
-            0
-          ],
-          "min_child_weight": [
-            0.001
-          ],
-          "min_child_samples": [
-            20
-          ],
-          "subsample": [
-            1
-          ],
-          "subsample_freq": [
-            0
-          ],
-          "colsample_bytree": [
-            1
-          ],
-          "reg_alpha": [
-            0
-          ],
-          "reg_lambda": [
-            0
-          ],
-          "random_state": 1337,
-          "n_jobs": 4
-        },
-        "supportsSampleWeights": false,
-        "acceptsSparseMatrix": false,
-        "enabled": false
-      },
       "CustomPyPredAlgo_generalized-linear-models_generalized-linear-models_binary-classification": {
         "pluginId": "generalized-linear-models",
         "pluginVersion": "1.0.1",
@@ -2525,16 +2523,10 @@
       "stepsPerEpoch": 100,
       "shuffleData": true,
       "cachePreprocessedData": true,
-      "perGPUMemoryFraction": 0.5,
-      "gpuAllowGrowth": false,
       "advancedFitMode": false,
       "enabled": false,
       "kerasInputs": [
         "main"
-      ],
-      "useGPU": false,
-      "gpuList": [
-        0
       ]
     },
     "trivial_identity_timeseries": {
@@ -2658,6 +2650,7 @@
       "max_Q": 2,
       "max_order": 5,
       "stationary": false,
+      "maxiter": 50,
       "enabled": false
     },
     "seasonal_loess_timeseries": {
@@ -2807,6 +2800,77 @@
       "auto_low_pass": true,
       "enabled": false
     },
+    "prophet_timeseries": {
+      "changepoint_prior_scale": {
+        "gridMode": "EXPLICIT",
+        "randomMode": "RANGE",
+        "limit": {
+          "min": 1.0E-23
+        },
+        "values": [
+          0.005,
+          0.05
+        ],
+        "range": {
+          "min": 0.001,
+          "max": 0.05,
+          "nbValues": 3,
+          "scaling": "LOGARITHMIC"
+        }
+      },
+      "seasonality_prior_scale": {
+        "gridMode": "EXPLICIT",
+        "randomMode": "RANGE",
+        "limit": {
+          "min": 1.0E-23
+        },
+        "values": [
+          10.0
+        ],
+        "range": {
+          "min": 0.01,
+          "max": 10.0,
+          "nbValues": 3,
+          "scaling": "LOGARITHMIC"
+        }
+      },
+      "seasonality_mode": {
+        "values": {
+          "additive": {
+            "enabled": true
+          },
+          "multiplicative": {
+            "enabled": false
+          }
+        }
+      },
+      "holidays_prior_scale": {
+        "gridMode": "EXPLICIT",
+        "randomMode": "RANGE",
+        "limit": {
+          "min": 1.0E-23
+        },
+        "values": [
+          10.0
+        ],
+        "range": {
+          "min": 0.01,
+          "max": 10.0,
+          "nbValues": 3,
+          "scaling": "LOGARITHMIC"
+        }
+      },
+      "growth": "linear",
+      "floor": 0.0,
+      "n_changepoints": 25,
+      "changepoint_range": 0.8,
+      "yearly_seasonality": "auto",
+      "weekly_seasonality": "auto",
+      "daily_seasonality": "auto",
+      "seed": 1337,
+      "_use_external_features": false,
+      "enabled": false
+    },
     "gluonts_npts_timeseries": {
       "context_length": {
         "gridMode": "EXPLICIT",
@@ -2920,6 +2984,23 @@
           "true": {
             "enabled": true
           }
+        }
+      },
+      "learning_rate": {
+        "gridMode": "EXPLICIT",
+        "randomMode": "RANGE",
+        "limit": {
+          "min": 1.0E-23
+        },
+        "values": [
+          0.001,
+          0.01
+        ],
+        "range": {
+          "min": 1.0E-4,
+          "max": 0.1,
+          "nbValues": 3,
+          "scaling": "LOGARITHMIC"
         }
       },
       "num_hidden_dimensions": [
@@ -3074,7 +3155,24 @@
           }
         }
       },
+      "learning_rate": {
+        "gridMode": "EXPLICIT",
+        "randomMode": "RANGE",
+        "limit": {
+          "min": 1.0E-23
+        },
+        "values": [
+          0.001
+        ],
+        "range": {
+          "min": 1.0E-4,
+          "max": 0.1,
+          "nbValues": 3,
+          "scaling": "LOGARITHMIC"
+        }
+      },
       "full_context": true,
+      "use_timeseries_identifiers_as_features": false,
       "scaling": true,
       "num_parallel_samples": 100,
       "minimum_scale": 1.0E-10,
@@ -3180,7 +3278,24 @@
           }
         }
       },
+      "learning_rate": {
+        "gridMode": "EXPLICIT",
+        "randomMode": "RANGE",
+        "limit": {
+          "min": 1.0E-23
+        },
+        "values": [
+          0.001
+        ],
+        "range": {
+          "min": 1.0E-4,
+          "max": 0.1,
+          "nbValues": 3,
+          "scaling": "LOGARITHMIC"
+        }
+      },
       "full_context": true,
+      "use_timeseries_identifiers_as_features": false,
       "num_parallel_samples": 100,
       "batch_size": 32,
       "epochs": 10,
@@ -3206,8 +3321,24 @@
           "scaling": "LINEAR"
         }
       },
+      "learning_rate": {
+        "gridMode": "EXPLICIT",
+        "randomMode": "RANGE",
+        "limit": {
+          "min": 1.0E-23
+        },
+        "values": [
+          0.001
+        ],
+        "range": {
+          "min": 1.0E-4,
+          "max": 0.1,
+          "nbValues": 3,
+          "scaling": "LOGARITHMIC"
+        }
+      },
       "full_context": true,
-      "seed": 1337,
+      "use_timeseries_identifiers_as_features": false,
       "decoder_mlp_dim_seq": [
         30
       ],
@@ -3231,13 +3362,111 @@
       "epochs": 10,
       "auto_num_batches_per_epoch": true,
       "num_batches_per_epoch": 50,
+      "seed": 1337,
       "enabled": false
     },
-    "gluonts_gpu_params": {
-      "useGPU": false,
-      "gpuList": [
-        0
-      ]
+    "causal_forest": {
+      "n_estimators": {
+        "gridMode": "EXPLICIT",
+        "randomMode": "RANGE",
+        "limit": {
+          "min": 1
+        },
+        "values": [
+          30,
+          100
+        ],
+        "range": {
+          "min": 10,
+          "max": 100,
+          "nbValues": 3,
+          "scaling": "LINEAR"
+        }
+      },
+      "criterion": {
+        "values": {
+          "het": {
+            "enabled": false
+          },
+          "mse": {
+            "enabled": true
+          }
+        }
+      },
+      "max_depth": {
+        "gridMode": "EXPLICIT",
+        "randomMode": "RANGE",
+        "limit": {
+          "min": 1
+        },
+        "values": [
+          3
+        ],
+        "range": {
+          "min": 3,
+          "max": 8,
+          "nbValues": 3,
+          "scaling": "LINEAR"
+        }
+      },
+      "min_samples_leaf": {
+        "gridMode": "EXPLICIT",
+        "randomMode": "RANGE",
+        "limit": {
+          "min": 1
+        },
+        "values": [
+          5
+        ],
+        "range": {
+          "min": 2,
+          "max": 20,
+          "nbValues": 3,
+          "scaling": "LINEAR"
+        }
+      },
+      "selection_mode": "auto",
+      "max_features": {
+        "gridMode": "EXPLICIT",
+        "randomMode": "RANGE",
+        "limit": {
+          "min": 1
+        },
+        "values": [
+          10
+        ],
+        "range": {
+          "min": 5,
+          "max": 20,
+          "nbValues": 3,
+          "scaling": "LINEAR"
+        }
+      },
+      "max_feature_prop": {
+        "gridMode": "EXPLICIT",
+        "randomMode": "RANGE",
+        "limit": {
+          "min": 1.0E-23,
+          "max": 1.0
+        },
+        "values": [
+          0.3
+        ],
+        "range": {
+          "min": 0.1,
+          "max": 0.7,
+          "nbValues": 3,
+          "scaling": "LINEAR"
+        }
+      },
+      "honest": true,
+      "n_jobs": 4,
+      "enabled": false
+    },
+    "propensityModeling": {
+      "enabled": true,
+      "calibrateProbabilities": false,
+      "calibrationDataRatio": 0.1
     },
     "grid_search": true,
     "gridSearchParams": {
@@ -3247,6 +3476,7 @@
       "nFolds": 3,
       "cvSeed": 1337,
       "stratified": true,
+      "grouped": false,
       "strategy": "GRID",
       "bayesianOptimizer": "SCIKIT_OPTIMIZE",
       "randomized": true,
@@ -3262,8 +3492,6 @@
     "metrics": {
       "customMetrics": [],
       "evaluationMetric": "ROC_AUC",
-      "customEvaluationMetricGIB": true,
-      "customEvaluationMetricNeedsProba": false,
       "thresholdOptimizationMetric": "F1",
       "costMatrixWeights": {
         "tpGain": 1.0,
@@ -3272,13 +3500,12 @@
         "fnGain": 0.0
       },
       "liftPoint": 0.4,
-      "unitaryTreatmentCost": 0.0,
-      "unitaryConversionBenefit": 0.0
+      "netUpliftPoint": 0.5,
+      "causalWeighting": "NO_WEIGHTING"
     },
     "custom_mllib": [],
     "max_ensemble_nodes_serialized": 6000
   },
-  "predictionType": "BINARY_CLASSIFICATION",
   "targetVariable": "High_Revenue",
   "splitParams": {
     "ttPolicy": "SPLIT_SINGLE_DATASET",
@@ -3299,11 +3526,13 @@
       "samplingMethod": "HEAD_SEQUENTIAL",
       "maxRecords": 100000,
       "targetRatio": 0.02,
+      "ascending": true,
       "withinFirstN": -1,
       "maxReadUncompressedBytes": -1
     },
     "ssdTrainingRatio": 0.8,
     "ssdStratified": false,
+    "ssdGrouped": false,
     "ssdSeed": 1337,
     "testOnLargerValues": true,
     "streamAll": false,
@@ -3351,10 +3580,20 @@
       }
     ]
   },
-  "taskType": "PREDICTION",
   "name": "Predict High_Revenue",
   "backendType": "PY_MEMORY",
   "maxConcurrentModelTraining": 2,
+  "gpuConfig": {
+    "params": {
+      "useGpu": false,
+      "gpuList": [
+        0
+      ],
+      "perGPUMemoryFraction": 0.5,
+      "gpuAllowGrowth": false
+    },
+    "disabledCapabilities": []
+  },
   "envSelection": {
     "envMode": "USE_BUILTIN_MODE"
   },
@@ -3385,6 +3624,7 @@
     "coloring": {
       "scheme": "MEANING_AND_STATUS",
       "individualColumns": [],
+      "individualColumnsRules": [],
       "valueColoringMode": "HASH"
     },
     "sorting": [],
@@ -3407,6 +3647,7 @@
         "samplingMethod": "HEAD_SEQUENTIAL",
         "maxRecords": 10000,
         "targetRatio": 0.02,
+        "ascending": true,
         "withinFirstN": -1,
         "maxReadUncompressedBytes": -1
       },
@@ -3429,6 +3670,7 @@
         "samplingMethod": "FULL",
         "maxRecords": -1,
         "targetRatio": 0.02,
+        "ascending": true,
         "withinFirstN": -1,
         "maxReadUncompressedBytes": -1
       },
@@ -3441,5 +3683,6 @@
     "previewMode": "ALL_ROWS"
   },
   "predictionDisplayCharts": [],
+  "customMeasures": [],
   "labels": []
 }
