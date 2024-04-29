@@ -20,6 +20,9 @@
             },
             "country_gdp_sqlk": {
               "repartition": 10
+            },
+            "DATALOADS.country_gdp_sql": {
+              "repartition": 10
             }
           }
         },
