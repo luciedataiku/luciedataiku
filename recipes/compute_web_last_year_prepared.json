@@ -72,7 +72,12 @@
       ]
     },
     "scriptDeps": {
-      "items": []
+      "items": [
+        {
+          "ref": "DATALOADS.country_gdp_sql",
+          "deps": []
+        }
+      ]
     }
   },
   "outputs": {
