@@ -191,6 +191,8 @@
       "useManualPluginsInfo": false,
       "exportSavedModelsRequiredVersions": false,
       "exportNotebooksWithOutputs": true,
+      "exportForNewBranch": false,
+      "exportKnowledgeBanks": false,
       "includedDatasetsData": [
         {
           "name": "evaluation_data_csv",
@@ -232,6 +234,7 @@
         }
       ],
       "includedCodeStudios": [],
+      "includedKnowledgeBanks": [],
       "includedLabelingTasks": [],
       "shareAllInputDatasets": false,
       "exportForeignObjectsReferences": true
@@ -305,6 +308,9 @@
     },
     "container": {
       "containerMode": "NONE"
+    },
+    "containerForVisualRecipesWorkloads": {
+      "containerMode": "INHERIT"
     },
     "datasetsCreationSettings": {
       "useGlobal": true,
@@ -421,14 +427,6 @@
     "displayedState": {
       "checks": []
     }
-  },
-  "versionTag": {
-    "versionNumber": 324,
-    "lastModifiedBy": {
-      "login": "admin"
-    },
-    "lastModifiedOn": 1695129580726,
-    "extendedProperties": {}
   },
   "creationTag": {
     "versionNumber": 0,
