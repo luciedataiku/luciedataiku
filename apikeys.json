@@ -121,39 +121,5 @@
     "key": "AtpojijgZCUms91b8Bbno8Fz4hXfWCd1",
     "label": "Key for Web app jp_clv(8yEpcWE)",
     "createdOn": 1583957352835
-  },
-  {
-    "execSQLLike": false,
-    "localDatasets": [
-      {
-        "datasets": [],
-        "privileges": [
-          "READ_DATA",
-          "READ_METADATA",
-          "READ_SCHEMA"
-        ]
-      }
-    ],
-    "projectPrivileges": {
-      "admin": false,
-      "readProjectContent": true,
-      "writeProjectContent": false,
-      "exportDatasetsData": false,
-      "readDashboards": false,
-      "writeDashboards": false,
-      "moderateDashboards": false,
-      "publishToDataCollections": false,
-      "shareToWorkspaces": false,
-      "runScenarios": false,
-      "manageDashboardAuthorizations": false,
-      "manageExposedElements": false,
-      "manageAdditionalDashboardUsers": false,
-      "executeApp": false
-    },
-    "onBehalf": "mmbX9T5",
-    "id": "CFB4LiQDsLP4A781",
-    "key": "eh440F1gLtjOPBukq0vU7SDQisOGmmU5",
-    "label": "Key for Web app Plugin skin(mmbX9T5)",
-    "createdOn": 1714397091592
   }
 ]
