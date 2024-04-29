@@ -5,10 +5,6 @@
   "explorationSampling": {
     "_refreshTrigger": 0,
     "selection": {
-      "filter": {
-        "distinct": false,
-        "enabled": false
-      },
       "latestPartitionsN": 1,
       "maxRecords": 10000,
       "maxRecordsForDisplay": -1,
@@ -17,16 +13,22 @@
         "enabled": false
       },
       "withinFirstN": -1,
-      "partitionSelectionMethod": "ALL",
       "maxStoredBytes": 104857600,
+      "ascending": true,
+      "timeout": -1,
+      "filter": {
+        "distinct": false,
+        "enabled": false
+      },
+      "partitionSelectionMethod": "ALL",
       "targetRatio": 0.02,
       "maxReadUncompressedBytes": -1,
-      "samplingMethod": "HEAD_SEQUENTIAL",
-      "timeout": -1
+      "samplingMethod": "HEAD_SEQUENTIAL"
     },
     "autoRefreshSample": false
   },
   "explorationFilters": [],
+  "columnUseScientificNotationByName": {},
   "origin": "PREPARE_RECIPE",
   "exploreUIParams": {
     "autoRefresh": true
@@ -67,49 +69,6 @@
         ]
       },
       "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": false,
-      "type": "MemoryEquiJoinerFuzzy",
-      "params": {
-        "rightCol": "Country",
-        "forceRawLevenshteinEngine": true,
-        "copyPrefix": "",
-        "sortAlphabetically": false,
-        "language": "english_2021",
-        "leftCol": "Country",
-        "copyColumns": [
-          "GDP_cap"
-        ],
-        "normalize": true,
-        "maxLevenshtein": 1,
-        "clearStopWords": false,
-        "fuzzy": true,
-        "rightInput": "country_gdp_sqlk",
-        "stem": false
-      },
-      "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": false,
-      "type": "ColumnRenamer",
-      "params": {
-        "renamings": [
-          {
-            "from": "GDP_cap",
-            "to": "GDP_per_cap"
-          },
-          {
-            "from": "campain",
-            "to": "campaign"
-          }
-        ]
-      },
-      "alwaysShowComment": false
     }
   ],
   "maxProcessedMemTableBytes": -1,
@@ -132,7 +91,8 @@
       "partitionSelectionMethod": "ALL",
       "targetRatio": 0.02,
       "maxReadUncompressedBytes": -1,
-      "samplingMethod": "FULL"
+      "samplingMethod": "FULL",
+      "ascending": true
     },
     "autoRefreshSample": false
   },
@@ -155,6 +115,7 @@
   "coloring": {
     "scheme": "MEANING_AND_STATUS",
     "individualColumns": [],
-    "valueColoringMode": "HASH"
+    "valueColoringMode": "HASH",
+    "individualColumnsRules": []
   }
 }

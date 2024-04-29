@@ -49,7 +49,10 @@
         "pipelineAllowStart": true,
         "pipelineAllowMerge": true
       },
-      "maxThreads": 8
+      "maxThreads": 8,
+      "containerSelection": {
+        "containerMode": "INHERIT"
+      }
     }
   },
   "customMeta": {
@@ -69,12 +72,7 @@
       ]
     },
     "scriptDeps": {
-      "items": [
-        {
-          "ref": "country_gdp_sqlk",
-          "deps": []
-        }
-      ]
+      "items": []
     }
   },
   "outputs": {
@@ -88,19 +86,13 @@
     }
   },
   "labels": [],
-  "versionTag": {
-    "versionNumber": 10,
-    "lastModifiedBy": {
-      "login": "admin"
-    },
-    "lastModifiedOn": 1649781582705
-  },
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
       "login": "admin"
     },
-    "lastModifiedOn": 1649150000674
+    "lastModifiedOn": 1649150000674,
+    "extendedProperties": {}
   },
   "tags": [
     "Data Prep"
