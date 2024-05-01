@@ -37,6 +37,10 @@
     {
       "objectId": "test123",
       "objectType": "DATASET"
+    },
+    {
+      "objectId": "compute_test123",
+      "objectType": "RECIPE"
     }
   ],
   "shared": [],
