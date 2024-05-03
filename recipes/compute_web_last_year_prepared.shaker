@@ -71,7 +71,7 @@
       "alwaysShowComment": false
     },
     {
-      "preview": true,
+      "preview": false,
       "metaType": "PROCESSOR",
       "disabled": false,
       "type": "MemoryEquiJoinerFuzzy",
@@ -91,6 +91,25 @@
         "fuzzy": true,
         "rightInput": "DATALOADS.country_gdp_sql",
         "stem": false
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "ColumnRenamer",
+      "params": {
+        "renamings": [
+          {
+            "from": "campain",
+            "to": "campaign"
+          },
+          {
+            "from": "join_GDP_cap",
+            "to": "GDP_per_cap"
+          }
+        ]
       },
       "alwaysShowComment": false
     }
