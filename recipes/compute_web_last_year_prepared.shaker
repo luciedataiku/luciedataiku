@@ -69,6 +69,30 @@
         ]
       },
       "alwaysShowComment": false
+    },
+    {
+      "preview": true,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "MemoryEquiJoinerFuzzy",
+      "params": {
+        "rightCol": "Country",
+        "forceRawLevenshteinEngine": false,
+        "copyPrefix": "join_",
+        "sortAlphabetically": false,
+        "language": "english_2021",
+        "leftCol": "Country",
+        "copyColumns": [
+          "GDP_cap"
+        ],
+        "normalize": true,
+        "maxLevenshtein": 1,
+        "clearStopWords": false,
+        "fuzzy": true,
+        "rightInput": "DATALOADS.country_gdp_sql",
+        "stem": false
+      },
+      "alwaysShowComment": false
     }
   ],
   "maxProcessedMemTableBytes": -1,
