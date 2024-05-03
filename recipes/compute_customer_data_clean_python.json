@@ -41,19 +41,13 @@
     }
   },
   "labels": [],
-  "versionTag": {
-    "versionNumber": 497,
-    "lastModifiedBy": {
-      "login": "admin"
-    },
-    "lastModifiedOn": 1677169403793
-  },
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
       "login": "bchisum"
     },
-    "lastModifiedOn": 1558477579845
+    "lastModifiedOn": 1558477579845,
+    "extendedProperties": {}
   },
   "description": "# ## Write recipe output dataset\n# Use the `dataiku` API to write the resulting pandas dataframe to the Dataiku-managed data connection.",
   "shortDesc": "Code recipe to remove duplicates",
