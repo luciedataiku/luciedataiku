@@ -3,7 +3,9 @@
     "dataanalyst": {
       "color": "#d66b9b"
     },
-    "Data Prep": {},
+    "Data Prep": {
+      "color": "#de1ea5"
+    },
     "visual recipe": {
       "color": "#FFD83D"
     },
@@ -25,7 +27,9 @@
     "in-progrress": {
       "color": "#28aadd"
     },
-    "Analyst": {},
+    "Analyst": {
+      "color": "#123883"
+    },
     "CERTIFIED": {
       "color": "#94be8e"
     },
@@ -35,7 +39,9 @@
     "Model Train": {
       "color": "#0fd900"
     },
-    "Data Scientist": {},
+    "Data Scientist": {
+      "color": "#123883"
+    },
     "imported": {
       "color": "#263238"
     },
@@ -45,7 +51,9 @@
     "hadoop": {
       "color": "#a088bd"
     },
-    "Code Language:Python": {},
+    "Code Language:Python": {
+      "color": "#94be8e"
+    },
     "datascientist": {
       "color": "#FFD83D"
     },
