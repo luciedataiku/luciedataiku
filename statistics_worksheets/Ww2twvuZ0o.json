@@ -16,6 +16,7 @@
       "samplingMethod": "HEAD_SEQUENTIAL",
       "maxRecords": 100000,
       "targetRatio": 0.02,
+      "ascending": true,
       "withinFirstN": -1,
       "maxReadUncompressedBytes": -1
     },
@@ -1532,19 +1533,13 @@
     "id": "b0LId9O"
   },
   "name": "Worksheet",
-  "versionTag": {
-    "versionNumber": 21,
-    "lastModifiedBy": {
-      "login": "admin"
-    },
-    "lastModifiedOn": 1671541412214
-  },
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
       "login": "clee"
     },
-    "lastModifiedOn": 1584103214089
+    "lastModifiedOn": 1584103214089,
+    "extendedProperties": {}
   },
   "tags": [],
   "customFields": {},
