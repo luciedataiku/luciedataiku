@@ -60,19 +60,13 @@
     "considerMissingRequestedPartitionsAsEmpty": false,
     "dimensions": []
   },
-  "versionTag": {
-    "versionNumber": 35,
-    "lastModifiedBy": {
-      "login": "admin"
-    },
-    "lastModifiedOn": 1673013700140
-  },
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
       "login": "bchisum"
     },
-    "lastModifiedOn": 1558477576215
+    "lastModifiedOn": 1558477576215,
+    "extendedProperties": {}
   },
   "tags": [
     "CERTIFIED",
@@ -111,7 +105,7 @@
       {"name":"Tier_Rev","type":"string","maxLength":4194304},
       {"name":"High_Revenue","type":"boolean"}
     ],
-    "userModified": false
+    "userModified": true
   },
   "dkuProperties": [],
   "metrics": {
@@ -210,6 +204,7 @@
           "samplingMethod": "FULL",
           "maxRecords": -1,
           "targetRatio": 0.02,
+          "ascending": true,
           "withinFirstN": -1,
           "maxReadUncompressedBytes": -1
         }
@@ -240,10 +235,10 @@
     }
   },
   "metricsChecks": {
-    "runOnBuild": false,
+    "monitor": true,
     "checks": [
       {
-        "metricId": "basic:COUNT_COLUMNS",
+        "type": "numericRange",
         "minimum": 13.0,
         "maximum": 0.0,
         "softMinimum": 13.0,
@@ -252,12 +247,33 @@
         "maximumEnabled": false,
         "softMinimumEnabled": false,
         "softMaximumEnabled": false,
-        "type": "numericRange",
+        "metricId": "basic:COUNT_COLUMNS",
+        "autoComputeMetric": false,
         "meta": {
           "name": "Value in range",
           "label": "13 Column Count"
         },
-        "computeOnBuildMode": "PARTITION"
+        "id": "13 Column Count",
+        "displayName": "13 Column Count",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": false,
+        "enabled": true
+      },
+      {
+        "type": "RecordCountInRangeRule",
+        "minimum": 0.0,
+        "minimumEnabled": true,
+        "maximum": 0.0,
+        "maximumEnabled": false,
+        "softMinimum": 1.0,
+        "softMinimumEnabled": true,
+        "softMaximum": 0.0,
+        "softMaximumEnabled": false,
+        "id": "HbIomKxg",
+        "displayName": "Record count is above 0",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": true,
+        "enabled": true
       }
     ],
     "displayedState": {
