@@ -310,7 +310,7 @@
       "containerMode": "NONE"
     },
     "containerForVisualRecipesWorkloads": {
-      "containerMode": "INHERIT"
+      "containerMode": "NONE"
     },
     "datasetsCreationSettings": {
       "useGlobal": true,
@@ -335,7 +335,7 @@
       "promoted": false
     },
     "cluster": {
-      "clusterMode": "INHERIT"
+      "clusterMode": "EXPLICIT_CLUSTER"
     },
     "k8sCluster": {
       "clusterMode": "EXPLICIT_CLUSTER",
