@@ -285,5 +285,6 @@
   },
   "customFields": {
     "gdpr_contains_personal_data": "UNSURE"
-  }
+  },
+  "dataSteward": "mike"
 }
