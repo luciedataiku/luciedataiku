@@ -63,7 +63,8 @@
       {"name":"ip","type":"string","maxLength":4194304},
       {"name":"Country","type":"string","maxLength":4194304},
       {"name":"pages_visited","type":"string","maxLength":4194304},
-      {"name":"campain","type":"string","maxLength":4194304}
+      {"name":"campaign","type":"boolean"},
+      {"name":"GDP_per_cap","type":"bigint"}
     ],
     "userModified": true
   },
