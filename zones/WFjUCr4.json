@@ -25,6 +25,14 @@
     {
       "objectId": "last_year_join",
       "objectType": "DATASET"
+    },
+    {
+      "objectId": "compute_customer_data_clean_python_univariate_analysis",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "customer_data_clean_python_univariate_analysis",
+      "objectType": "DATASET"
     }
   ],
   "shared": [],
