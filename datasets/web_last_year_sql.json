@@ -1,6 +1,7 @@
 {
   "type": "Snowflake",
   "managed": true,
+  "featureGroup": false,
   "checklists": {
     "checklists": []
   },
@@ -27,19 +28,13 @@
     "considerMissingRequestedPartitionsAsEmpty": false,
     "dimensions": []
   },
-  "versionTag": {
-    "versionNumber": 6,
-    "lastModifiedBy": {
-      "login": "admin"
-    },
-    "lastModifiedOn": 1649942773500
-  },
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
       "login": "kgross"
     },
-    "lastModifiedOn": 1563388771498
+    "lastModifiedOn": 1563388771498,
+    "extendedProperties": {}
   },
   "tags": [
     "Model Train",
@@ -58,16 +53,16 @@
     "writeInsertBatchSize": 10000,
     "writeJDBCBadDataBehavior": "DISCARD_ROW",
     "readColsWithUnknownTzAsDates": false,
-    "readSQLDateColsAsDSSDates": true
+    "readSQLDateColsAsDSSDates": true,
+    "sparkJdbcAccess": "NONE",
+    "numPartitions": -1
   },
   "schema": {
     "columns": [
       {"name":"customer_id","type":"string","maxLength":4194304},
       {"name":"ip","type":"string","maxLength":4194304},
-      {"name":"Country","type":"string","maxLength":4194304},
-      {"name":"pages_visited","type":"double"},
-      {"name":"campaign","type":"boolean"},
-      {"name":"GDP_per_cap","type":"bigint"}
+      {"name":"pages_visited","type":"string","maxLength":4194304},
+      {"name":"campain","type":"string","maxLength":4194304}
     ],
     "userModified": true
   },
@@ -119,6 +114,7 @@
           "samplingMethod": "FULL",
           "maxRecords": -1,
           "targetRatio": 0.02,
+          "ascending": true,
           "withinFirstN": -1,
           "maxReadUncompressedBytes": -1
         }
@@ -144,7 +140,7 @@
     }
   },
   "metricsChecks": {
-    "runOnBuild": false,
+    "monitor": false,
     "checks": [],
     "displayedState": {
       "checks": []
