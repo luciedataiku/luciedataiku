@@ -69,6 +69,49 @@
         ]
       },
       "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "MemoryEquiJoinerFuzzy",
+      "params": {
+        "rightCol": "Country",
+        "forceRawLevenshteinEngine": false,
+        "copyPrefix": "join_",
+        "sortAlphabetically": false,
+        "language": "english_2021",
+        "leftCol": "Country",
+        "copyColumns": [
+          "GDP_cap"
+        ],
+        "normalize": true,
+        "maxLevenshtein": 1,
+        "clearStopWords": false,
+        "fuzzy": true,
+        "rightInput": "DATALOADS.country_gdp_sql",
+        "stem": false
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "ColumnRenamer",
+      "params": {
+        "renamings": [
+          {
+            "from": "campain",
+            "to": "campaign"
+          },
+          {
+            "from": "join_GDP_cap",
+            "to": "GDP_per_cap"
+          }
+        ]
+      },
+      "alwaysShowComment": false
     }
   ],
   "maxProcessedMemTableBytes": -1,
@@ -98,18 +141,23 @@
   },
   "analysisColumnData": {},
   "columnWidthsByName": {
-    "pages_visited": 134,
     "ip_region": 169,
     "ip_country_code": 128,
-    "ip_city": 169,
     "campain": 100,
     "ip": 120,
     "ip_country": 127,
+    "GDP_per_cap": 100,
+    "pages_visited": 134,
+    "ip_city": 169,
+    "join_GDP_cap": 105,
     "Country": 127,
+    "campaign": 100,
     "customer_id": 127,
+    "join_": 100,
     "ip_geopoint": 190,
     "ip_region_hierarchy": 190,
-    "ip_region_code": 120
+    "ip_region_code": 120,
+    "join_Country": 105
   },
   "sorting": [],
   "globalSearchQuery": "",
