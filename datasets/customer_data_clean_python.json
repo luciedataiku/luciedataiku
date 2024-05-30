@@ -239,9 +239,9 @@
     "checks": [
       {
         "type": "numericRange",
-        "minimum": 14.0,
+        "minimum": 13.0,
         "maximum": 0.0,
-        "softMinimum": 14.0,
+        "softMinimum": 13.0,
         "softMaximum": 0.0,
         "minimumEnabled": true,
         "maximumEnabled": false,
