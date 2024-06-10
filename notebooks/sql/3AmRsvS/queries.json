@@ -27,10 +27,10 @@
         "mode": "SQL",
         "id": "jjsC6Twdp7hb",
         "runOn": 1718052143357,
-        "runIn": 1024,
+        "runIn": 721,
         "runBy": "admin",
         "connection": "Snowflake-AWS",
-        "state": "RUNNING",
+        "state": "DONE",
         "futureId": "4iKAeDfJ",
         "hash": "e051ad56cff21fa1501a0a94f663fcc2",
         "querySettings": {
