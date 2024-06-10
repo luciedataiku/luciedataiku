@@ -2,22 +2,7 @@
   "analyzedDataset": "last_year_join",
   "connection": "Snowflake-AWS",
   "name": "admin\u0027s sql notebook on last_year_join",
-  "cells": [
-    {
-      "id": "5tf84pf2l9u",
-      "type": "QUERY",
-      "code": "select * from \"SEDEMO\".\"MIKEW\".\"CLV_CRM_LAST_YEAR_SQL\"\nwhere \"revenue\" \u003e 500",
-      "querySettings": {
-        "addLimitToStatement": true,
-        "statementsOutOfTransaction": false,
-        "inheritConf": "default",
-        "extraConf": [],
-        "addDkuUdf": false,
-        "statementsParseMode": "SPLIT",
-        "statementsExecutionMode": "PREPARED"
-      }
-    }
-  ],
+  "cells": [],
   "automationLocal": false,
   "creationTag": {
     "versionNumber": 0,
