@@ -44,6 +44,28 @@
         },
         "sql": "select * from \"SEDEMO\".\"MIKEW\".\"CLV_CRM_LAST_YEAR_SQL\"\nwhere \"revenue\" \u003e 1000",
         "expandedSql": "select * from \"SEDEMO\".\"MIKEW\".\"CLV_CRM_LAST_YEAR_SQL\"\nwhere \"revenue\" \u003e 1000"
+      },
+      {
+        "mode": "SQL",
+        "id": "ojMWcUGKUPaY",
+        "runOn": 1718052152217,
+        "runIn": 721,
+        "runBy": "admin",
+        "connection": "Snowflake-AWS",
+        "state": "RUNNING",
+        "futureId": "OwECYcCe",
+        "hash": "3d71147d3d86f588991fd4fd5f140af1",
+        "querySettings": {
+          "addLimitToStatement": true,
+          "statementsOutOfTransaction": false,
+          "inheritConf": "default",
+          "extraConf": [],
+          "addDkuUdf": false,
+          "statementsParseMode": "SPLIT",
+          "statementsExecutionMode": "PREPARED"
+        },
+        "sql": "select * from \"SEDEMO\".\"MIKEW\".\"CLV_CRM_LAST_YEAR_SQL\"\nwhere \"revenue\" \u003e 200",
+        "expandedSql": "select * from \"SEDEMO\".\"MIKEW\".\"CLV_CRM_LAST_YEAR_SQL\"\nwhere \"revenue\" \u003e 200"
       }
     ]
   }
