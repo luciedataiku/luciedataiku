@@ -6,6 +6,7 @@
     {
       "id": "aldiaug8mrl",
       "type": "QUERY",
+      "code": "SELECT * FROM \"SEDEMO\".\"MIKEW\".\"CLV_LAST_YEAR_JOIN\"",
       "querySettings": {
         "addLimitToStatement": true,
         "statementsOutOfTransaction": false,
