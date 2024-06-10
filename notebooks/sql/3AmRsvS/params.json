@@ -6,6 +6,7 @@
     {
       "id": "5tf84pf2l9u",
       "type": "QUERY",
+      "code": "select * from ",
       "querySettings": {
         "addLimitToStatement": true,
         "statementsOutOfTransaction": false,
