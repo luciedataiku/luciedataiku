@@ -1,0 +1,20 @@
+{
+  "analyzedDataset": "last_year_join",
+  "connection": "Snowflake-AWS",
+  "name": "admin\u0027s sql notebook on last_year_join",
+  "cells": [],
+  "automationLocal": false,
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "admin"
+    },
+    "lastModifiedOn": 1718052081931,
+    "extendedProperties": {}
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
