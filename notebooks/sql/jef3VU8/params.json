@@ -2,7 +2,21 @@
   "analyzedDataset": "last_year_join",
   "connection": "Snowflake-AWS",
   "name": "admin\u0027s sql notebook on last_year_join",
-  "cells": [],
+  "cells": [
+    {
+      "id": "aldiaug8mrl",
+      "type": "QUERY",
+      "querySettings": {
+        "addLimitToStatement": true,
+        "statementsOutOfTransaction": false,
+        "inheritConf": "default",
+        "extraConf": [],
+        "addDkuUdf": false,
+        "statementsParseMode": "SPLIT",
+        "statementsExecutionMode": "PREPARED"
+      }
+    }
+  ],
   "automationLocal": false,
   "creationTag": {
     "versionNumber": 0,
