@@ -20,6 +20,7 @@
     {
       "id": "7m4xvkmcumk",
       "type": "MARKDOWN",
+      "code": "### get list of high-value customers",
       "querySettings": {
         "addLimitToStatement": true,
         "statementsOutOfTransaction": false,
