@@ -1,0 +1,28 @@
+{
+  "queries": {
+    "5tf84pf2l9u": [
+      {
+        "mode": "SQL",
+        "id": "7mqG668ocOE7",
+        "runOn": 1718052123882,
+        "runIn": -1,
+        "runBy": "admin",
+        "connection": "Snowflake-AWS",
+        "state": "RUNNING",
+        "futureId": "ntZCfzEC",
+        "hash": "c56908803e9ca3fe49ab252e72971dac",
+        "querySettings": {
+          "addLimitToStatement": true,
+          "statementsOutOfTransaction": false,
+          "inheritConf": "default",
+          "extraConf": [],
+          "addDkuUdf": false,
+          "statementsParseMode": "SPLIT",
+          "statementsExecutionMode": "PREPARED"
+        },
+        "sql": "select * from \"SEDEMO\".\"MIKEW\".\"CLV_CRM_LAST_YEAR_SQL\"\nwhere \"gender\" \u003c\u003e \u0027\u0027",
+        "expandedSql": "select * from \"SEDEMO\".\"MIKEW\".\"CLV_CRM_LAST_YEAR_SQL\"\nwhere \"gender\" \u003c\u003e \u0027\u0027"
+      }
+    ]
+  }
+}
