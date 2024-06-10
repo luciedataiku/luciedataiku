@@ -6,7 +6,7 @@
     {
       "id": "5tf84pf2l9u",
       "type": "QUERY",
-      "code": "select * from ",
+      "code": "select * from \"SEDEMO\".\"MIKEW\".\"CLV_CRM_LAST_YEAR_SQL\"",
       "querySettings": {
         "addLimitToStatement": true,
         "statementsOutOfTransaction": false,
