@@ -1,0 +1,28 @@
+{
+  "queries": {
+    "aldiaug8mrl": [
+      {
+        "mode": "SQL",
+        "id": "cRRXS7xmgD7V",
+        "runOn": 1718052284401,
+        "runIn": -1,
+        "runBy": "admin",
+        "connection": "Snowflake-AWS",
+        "state": "RUNNING",
+        "futureId": "MymzRQgY",
+        "hash": "5eb238b1438b4ac1376a32b2cea84375",
+        "querySettings": {
+          "addLimitToStatement": true,
+          "statementsOutOfTransaction": false,
+          "inheritConf": "default",
+          "extraConf": [],
+          "addDkuUdf": false,
+          "statementsParseMode": "SPLIT",
+          "statementsExecutionMode": "PREPARED"
+        },
+        "sql": "SELECT * FROM \"SEDEMO\".\"MIKEW\".\"CLV_LAST_YEAR_JOIN\"\nwhere \"revenue\" \u003e 500",
+        "expandedSql": "SELECT * FROM \"SEDEMO\".\"MIKEW\".\"CLV_LAST_YEAR_JOIN\"\nwhere \"revenue\" \u003e 500"
+      }
+    ]
+  }
+}
