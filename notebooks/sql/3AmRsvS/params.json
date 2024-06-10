@@ -6,7 +6,7 @@
     {
       "id": "5tf84pf2l9u",
       "type": "QUERY",
-      "code": "select * from \"SEDEMO\".\"MIKEW\".\"CLV_CRM_LAST_YEAR_SQL\"\nwhere \"gender\" \u003c\u003e \u0027\u0027",
+      "code": "select * from \"SEDEMO\".\"MIKEW\".\"CLV_CRM_LAST_YEAR_SQL\"\nwhere ",
       "querySettings": {
         "addLimitToStatement": true,
         "statementsOutOfTransaction": false,
