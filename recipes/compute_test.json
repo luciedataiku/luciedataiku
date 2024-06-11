@@ -9,6 +9,7 @@
       "pipelineAllowStart": true,
       "pipelineAllowMerge": true
     },
+    "sqlNotebookId": "CRaJHJP",
     "skipPrerunValidate": false
   },
   "customMeta": {
