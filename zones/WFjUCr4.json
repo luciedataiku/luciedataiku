@@ -25,6 +25,10 @@
     {
       "objectId": "last_year_join",
       "objectType": "DATASET"
+    },
+    {
+      "objectId": "test",
+      "objectType": "DATASET"
     }
   ],
   "shared": [],
