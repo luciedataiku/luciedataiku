@@ -27,6 +27,7 @@
           "samplingMethod": "FULL",
           "maxRecords": -1,
           "targetRatio": 0.02,
+          "ascending": true,
           "withinFirstN": -1,
           "maxReadUncompressedBytes": -1
         }
@@ -46,14 +47,17 @@
     "displayedState": {
       "partition": "NP",
       "columns": [],
-      "metrics": []
+      "metrics": [
+        "check:CHECK:Drift \u003c .5",
+        "model_perf:DATA_DRIFT"
+      ]
     }
   },
   "metricsChecks": {
     "runOnBuild": false,
     "checks": [
       {
-        "metricId": "model_perf:DATA_DRIFT",
+        "type": "numericRange",
         "minimum": 0.0,
         "maximum": 0.5,
         "softMinimum": 0.0,
@@ -62,12 +66,16 @@
         "maximumEnabled": true,
         "softMinimumEnabled": false,
         "softMaximumEnabled": true,
-        "type": "numericRange",
+        "metricId": "model_perf:DATA_DRIFT",
+        "autoComputeMetric": false,
         "meta": {
           "name": "Value in range",
           "label": "Drift \u003c .5"
         },
-        "computeOnBuildMode": "PARTITION"
+        "displayName": "",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": true,
+        "enabled": true
       }
     ],
     "displayedState": {
@@ -123,19 +131,13 @@
     ]
   },
   "governSyncOptOut": false,
-  "versionTag": {
-    "versionNumber": 131,
-    "lastModifiedBy": {
-      "login": "admin"
-    },
-    "lastModifiedOn": 1679922773704
-  },
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
       "login": "andrew.williams"
     },
-    "lastModifiedOn": 1636747351434
+    "lastModifiedOn": 1636747351434,
+    "extendedProperties": {}
   },
   "tags": [],
   "customFields": {},
