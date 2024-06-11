@@ -2,7 +2,6 @@
   "analyzedDataset": "CLV.customer_data_clean",
   "connection": "Snowflake-AWS",
   "name": "notebook editor for compute_test",
-  "recipeId": "compute_test",
   "cells": [
     {
       "id": "n2ownrkQXJ7T",
@@ -30,7 +29,7 @@
     "extendedProperties": {}
   },
   "tags": [
-    "recipe-editor"
+    "deleted-recipe-editor"
   ],
   "customFields": {},
   "checklists": {
