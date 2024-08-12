@@ -1,7 +1,6 @@
 {
   "type": "shaker",
   "neverRecomputeExistingPartitions": false,
-  "optionalDependencies": false,
   "params": {
     "engineType": "DSS",
     "engineParams": {
@@ -52,6 +51,7 @@
   },
   "redispatchPartitioning": false,
   "maxRunningActivities": 0,
+  "hashPropagationBehavior": "INHERIT",
   "variables": {},
   "dkuProperties": [],
   "inputs": {
@@ -64,7 +64,12 @@
       ]
     },
     "scriptDeps": {
-      "items": []
+      "items": [
+        {
+          "ref": "DATALOADS.country_gdp_sql",
+          "deps": []
+        }
+      ]
     }
   },
   "outputs": {
