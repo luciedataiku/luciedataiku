@@ -7,9 +7,11 @@
       "mode": "ALL"
     },
     "columnWidthsByName": {},
+    "columnUseScientificNotationByName": {},
     "coloring": {
       "scheme": "MEANING_AND_STATUS",
       "individualColumns": [],
+      "individualColumnsRules": [],
       "valueColoringMode": "HASH"
     },
     "sorting": [],
@@ -32,6 +34,7 @@
         "samplingMethod": "RANDOM_FIXED_RATIO",
         "maxRecords": 100000,
         "targetRatio": 0.75,
+        "ascending": true,
         "withinFirstN": -1,
         "maxReadUncompressedBytes": -1
       },
@@ -54,6 +57,7 @@
         "samplingMethod": "FULL",
         "maxRecords": -1,
         "targetRatio": 0.02,
+        "ascending": true,
         "withinFirstN": -1,
         "maxReadUncompressedBytes": -1
       },
@@ -82,9 +86,15 @@
         "yDimension": [],
         "uaXDimension": [],
         "uaYDimension": [],
+        "uaDimensionPair": [
+          {
+            "uaXDimension": [],
+            "uaYDimension": []
+          }
+        ],
         "uaSize": [],
-        "uaShape": [],
         "uaColor": [],
+        "uaShape": [],
         "uaTooltip": [],
         "groupDimension": [],
         "xMeasure": [],
@@ -92,36 +102,85 @@
         "colorMeasure": [],
         "sizeMeasure": [],
         "geometry": [],
+        "geoLayers": [
+          {
+            "geometry": [],
+            "colorOptions": {
+              "ccScaleMode": "NORMAL",
+              "paletteType": "CONTINUOUS",
+              "numQuantizeSteps": 5,
+              "paletteMiddleValue": 0.0,
+              "heatDensityMapIntensity": 0.5,
+              "heatDensityMapRadius": 0.5,
+              "singleColor": "#659a88",
+              "transparency": 0.75,
+              "colorPalette": "default",
+              "customPalette": {
+                "id": "__dku_custom__",
+                "name": "Custom palette",
+                "colors": [],
+                "values": [],
+                "fixedValues": false
+              },
+              "customColors": {}
+            },
+            "uaColor": []
+          }
+        ],
         "tooltipMeasures": [],
         "boxplotBreakdownDim": [],
         "boxplotValue": [],
-        "axis1LogScale": false,
-        "axis2LogScale": false,
-        "includeZero": true,
+        "xAxisFormatting": {
+          "showAxisTitle": true,
+          "ticksConfig": {
+            "mode": "INTERVAL"
+          },
+          "customExtent": {},
+          "isLogScale": false,
+          "includeZero": true
+        },
+        "yAxesFormatting": [
+          {
+            "showAxisTitle": true,
+            "ticksConfig": {
+              "mode": "INTERVAL"
+            },
+            "customExtent": {},
+            "isLogScale": false,
+            "includeZero": true
+          }
+        ],
         "smoothing": true,
         "showLegend": true,
-        "showXAxis": false,
-        "showInChartValues": false,
-        "showInChartLabels": true,
         "strokeWidth": 1,
         "fillOpacity": 0.6,
-        "showXAxisLabel": true,
-        "showYAxisLabel": true,
+        "tooltipOptions": {
+          "display": true
+        },
         "hexbinRadius": 20,
         "hexbinNumber": 20,
         "hexbinRadiusMode": "NUM_HEXAGONS",
-        "yCustomExtent": {},
-        "xCustomExtent": {},
+        "valuesInChartDisplayOptions": {
+          "displayValues": false,
+          "displayPieLabelsOrValues": false,
+          "displayMode": "VALUES"
+        },
         "chartHeight": 200,
         "singleXAxis": true,
         "multiTooltips": false,
         "animationFrameDuration": 3000,
         "animationRepeat": true,
         "colorOptions": {
+          "ccScaleMode": "NORMAL",
+          "paletteType": "CONTINUOUS",
+          "quantizationMode": "NONE",
+          "numQuantizeSteps": 5,
+          "paletteMiddleValue": 0.0,
+          "heatDensityMapIntensity": 0.5,
+          "heatDensityMapRadius": 0.5,
           "singleColor": "#2678B1",
           "transparency": 0.75,
           "colorPalette": "default",
-          "ccScaleMode": "NORMAL",
           "customPalette": {
             "id": "__dku_custom__",
             "name": "Custom Palette",
@@ -129,13 +188,7 @@
             "values": [],
             "fixedValues": false
           },
-          "paletteType": "CONTINUOUS",
-          "quantizationMode": "NONE",
-          "numQuantizeSteps": 5,
-          "paletteMiddleValue": 0.0,
-          "customColors": {},
-          "heatDensityMapIntensity": 0.5,
-          "heatDensityMapRadius": 0.5
+          "customColors": {}
         },
         "bubblesOptions": {
           "defaultRadius": 5.0,
@@ -147,9 +200,75 @@
         "pieOptions": {
           "donutHoleSize": 54.0
         },
+        "scatterZoomOptions": {
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "translate": [
+            0.0,
+            0.0
+          ],
+          "chartWidth": 0.0,
+          "enabled": true,
+          "persisted": true
+        },
+        "linesZoomOptions": {
+          "displayBrush": true,
+          "enabled": true,
+          "persisted": true
+        },
         "scatterOptions": {
           "equalScales": false,
-          "identityLine": false
+          "identityLine": false,
+          "connectPoints": {
+            "enabled": false,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            }
+          },
+          "optimizeRendering": false,
+          "regression": {
+            "show": false,
+            "displayFormula": false,
+            "type": "LINEAR",
+            "labelPosition": "INSIDE_END",
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            },
+            "textFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            }
+          },
+          "numberOfRecords": 1000000.0
+        },
+        "scatterMPOptions": {
+          "connectPoints": {
+            "enabled": false,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            }
+          },
+          "optimizeRendering": false,
+          "pairColorOptions": {
+            "singleColor": "#659a88",
+            "transparency": 0.75,
+            "colorPalette": "default",
+            "customPalette": {
+              "id": "__dku_custom__",
+              "name": "Custom palette",
+              "colors": [],
+              "values": [],
+              "fixedValues": false
+            },
+            "customColors": {}
+          },
+          "numberOfRecords": 1000000.0
         },
         "mapOptions": {
           "tilesLayer": "cartodb-positron",
@@ -159,26 +278,32 @@
           "gridLonDeg": 0.6,
           "gridLatDeg": 0.6
         },
-        "disableSafetyLimits": false,
+        "radarOptions": {
+          "filled": false,
+          "polygonsSource": "MEASURES",
+          "lineStyle": {
+            "width": 2.0,
+            "type": "SOLID"
+          }
+        },
+        "sankeyOptions": {
+          "curveness": 0.5,
+          "linkColorVariant": "GRADIENT"
+        },
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT"
       }
     }
   ],
   "name": "AP_Model_3",
-  "versionTag": {
-    "versionNumber": 2,
-    "lastModifiedBy": {
-      "login": "jposada"
-    },
-    "lastModifiedOn": 1607014347801
-  },
+  "customMeasures": [],
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
       "login": "bchisum"
     },
-    "lastModifiedOn": 1606917979186
+    "lastModifiedOn": 1606917979186,
+    "extendedProperties": {}
   },
   "tags": [],
   "customFields": {},
