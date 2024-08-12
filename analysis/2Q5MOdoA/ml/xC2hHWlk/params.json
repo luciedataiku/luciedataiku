@@ -2502,58 +2502,21 @@
     },
     "custom_python": [],
     "plugin_python": {
-      "CustomPyPredAlgo_model-lightgbm_model-lightgbm_classification": {
-        "pluginId": "model-lightgbm",
-        "pluginVersion": "1.0.0",
-        "elementId": "model-lightgbm_classification",
-        "name": "LightGBM Classification",
+      "CustomPyPredAlgo_generalized-linear-models_generalized-linear-models_binary-classification": {
+        "pluginId": "generalized-linear-models",
+        "pluginVersion": "1.1.1",
+        "elementId": "generalized-linear-models_binary-classification",
+        "name": "Generalized Linear Model Classification",
         "params": {
-          "boosting_type": [
-            "gbdt"
+          "penalty": [
+            0.01
           ],
-          "num_leaves": [
-            50,
-            100
+          "l1_ratio": [
+            0.5
           ],
-          "max_depth": [
-            50,
-            100
-          ],
-          "learning_rate": [
-            0.2
-          ],
-          "n_estimators": [
-            50,
-            100
-          ],
-          "early_stopping": false,
-          "early_stopping_rounds": 4,
-          "min_split_gain": [
-            0
-          ],
-          "min_child_weight": [
-            0.001
-          ],
-          "min_child_samples": [
-            20
-          ],
-          "subsample": [
-            1
-          ],
-          "subsample_freq": [
-            0
-          ],
-          "colsample_bytree": [
-            1
-          ],
-          "reg_alpha": [
-            0
-          ],
-          "reg_lambda": [
-            0
-          ],
-          "random_state": 1337,
-          "n_jobs": 4
+          "family_name": "binomial",
+          "binomial_link": "logit",
+          "offset_mode": "BASIC"
         },
         "supportsSampleWeights": false,
         "acceptsSparseMatrix": false,
