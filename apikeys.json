@@ -155,5 +155,39 @@
     "key": "4cF23EoBoXAaX4XCXtjHZ4hWTuCw271u",
     "label": "Key for Web app Plugin skin(VaV79vL)",
     "createdOn": 1723506358247
+  },
+  {
+    "execSQLLike": false,
+    "localDatasets": [
+      {
+        "datasets": [],
+        "privileges": [
+          "READ_DATA",
+          "READ_METADATA",
+          "READ_SCHEMA"
+        ]
+      }
+    ],
+    "projectPrivileges": {
+      "admin": false,
+      "readProjectContent": true,
+      "writeProjectContent": false,
+      "exportDatasetsData": false,
+      "readDashboards": false,
+      "writeDashboards": false,
+      "moderateDashboards": false,
+      "publishToDataCollections": false,
+      "shareToWorkspaces": false,
+      "runScenarios": false,
+      "manageDashboardAuthorizations": false,
+      "manageExposedElements": false,
+      "manageAdditionalDashboardUsers": false,
+      "executeApp": false
+    },
+    "onBehalf": "JcztykT",
+    "id": "TwJ5x1uWN388CZ6I",
+    "key": "XPU82QJrSIggGfKUUm2Y9iF1psw0uTeR",
+    "label": "Key for Web app Plugin skin(JcztykT)",
+    "createdOn": 1723506553849
   }
 ]
