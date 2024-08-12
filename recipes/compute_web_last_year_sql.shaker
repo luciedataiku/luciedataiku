@@ -69,49 +69,6 @@
         ]
       },
       "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": false,
-      "type": "MemoryEquiJoinerFuzzy",
-      "params": {
-        "rightCol": "Country",
-        "forceRawLevenshteinEngine": false,
-        "copyPrefix": "",
-        "sortAlphabetically": false,
-        "language": "english_2021",
-        "leftCol": "Country",
-        "copyColumns": [
-          "GDP_cap"
-        ],
-        "normalize": true,
-        "maxLevenshtein": 1,
-        "clearStopWords": false,
-        "fuzzy": true,
-        "rightInput": "DATALOADS.country_gdp_sql",
-        "stem": false
-      },
-      "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": false,
-      "type": "ColumnRenamer",
-      "params": {
-        "renamings": [
-          {
-            "from": "campain",
-            "to": "campaign"
-          },
-          {
-            "from": "GDP_cap",
-            "to": "GDP_per_cap"
-          }
-        ]
-      },
-      "alwaysShowComment": false
     }
   ],
   "maxProcessedMemTableBytes": -1,
