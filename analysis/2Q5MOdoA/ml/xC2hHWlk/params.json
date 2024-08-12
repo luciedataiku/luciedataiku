@@ -9,7 +9,9 @@
     "ascending": true
   },
   "calibration": {
-    "calibrationMethod": "NO_CALIBRATION"
+    "calibrationMethod": "NO_CALIBRATION",
+    "calibrateOnTestSet": true,
+    "calibrationDataRatio": 0.2
   },
   "preprocessing": {
     "feature_selection_params": {
@@ -480,6 +482,11 @@
   "overridesParams": {
     "overrides": []
   },
+  "uncertainty": {
+    "predictionIntervalsEnabled": false,
+    "predictionIntervalsCoverage": 0.95,
+    "algorithm": "LIGHTGBM_REGRESSION"
+  },
   "guessPolicy": "DEFAULT",
   "partitionedModel": {
     "enabled": false,
@@ -555,7 +562,7 @@
           "scaling": "LINEAR"
         }
       },
-      "selection_mode": "auto",
+      "selection_mode": "prop",
       "max_features": {
         "gridMode": "EXPLICIT",
         "randomMode": "RANGE",
@@ -580,7 +587,7 @@
           "max": 1.0
         },
         "values": [
-          0.3
+          1.0
         ],
         "range": {
           "min": 0.1,
@@ -589,6 +596,7 @@
           "scaling": "LINEAR"
         }
       },
+      "allow_sparse_matrices": false,
       "enabled": false
     },
     "random_forest_classification": {
@@ -642,7 +650,7 @@
           "scaling": "LINEAR"
         }
       },
-      "selection_mode": "auto",
+      "selection_mode": "sqrt",
       "max_features": {
         "gridMode": "EXPLICIT",
         "randomMode": "RANGE",
@@ -676,6 +684,7 @@
           "scaling": "LINEAR"
         }
       },
+      "allow_sparse_matrices": false,
       "enabled": true
     },
     "extra_trees": {
@@ -728,7 +737,7 @@
           "scaling": "LINEAR"
         }
       },
-      "selection_mode": "auto",
+      "selection_mode": "sqrt",
       "max_features": {
         "gridMode": "EXPLICIT",
         "randomMode": "RANGE",
@@ -762,6 +771,7 @@
           "scaling": "LINEAR"
         }
       },
+      "allow_sparse_matrices": false,
       "enabled": false
     },
     "gbt_classification": {
@@ -813,7 +823,7 @@
           "scaling": "LINEAR"
         }
       },
-      "selection_mode": "auto",
+      "selection_mode": "sqrt",
       "max_features": {
         "gridMode": "EXPLICIT",
         "randomMode": "RANGE",
@@ -874,6 +884,7 @@
           }
         }
       },
+      "allow_sparse_matrices": false,
       "enabled": false
     },
     "gbt_regression": {
@@ -925,7 +936,7 @@
           "scaling": "LINEAR"
         }
       },
-      "selection_mode": "auto",
+      "selection_mode": "prop",
       "max_features": {
         "gridMode": "EXPLICIT",
         "randomMode": "RANGE",
@@ -950,7 +961,7 @@
           "max": 1.0
         },
         "values": [
-          0.3
+          1.0
         ],
         "range": {
           "min": 0.1,
@@ -989,6 +1000,7 @@
           }
         }
       },
+      "allow_sparse_matrices": false,
       "enabled": false
     },
     "decision_tree_classification": {
@@ -2048,6 +2060,7 @@
       "seed": 1337,
       "enable_early_stopping": true,
       "early_stopping_rounds": 4,
+      "tweedie_variance_power": 1.5,
       "allow_sparse_matrices": false,
       "enabled": true
     },
@@ -2489,27 +2502,58 @@
     },
     "custom_python": [],
     "plugin_python": {
-      "CustomPyPredAlgo_generalized-linear-models_generalized-linear-models_binary-classification": {
-        "pluginId": "generalized-linear-models",
-        "pluginVersion": "1.0.1",
-        "elementId": "generalized-linear-models_binary-classification",
-        "name": "Generalized Linear Model Classification",
+      "CustomPyPredAlgo_model-lightgbm_model-lightgbm_classification": {
+        "pluginId": "model-lightgbm",
+        "pluginVersion": "1.0.0",
+        "elementId": "model-lightgbm_classification",
+        "name": "LightGBM Classification",
         "params": {
-          "penalty": [
-            0.0
+          "boosting_type": [
+            "gbdt"
           ],
-          "family_name": "binomial",
-          "binomial_link": "logit",
-          "gamma_link": "inverse_power",
-          "gaussian_link": "identity",
-          "inverse_gaussian_link": "inverse_squared",
-          "poisson_link": "log",
-          "negative_binomial_link": "log",
-          "tweedie_link": "log",
-          "offset_mode": "BASIC",
-          "alpha": 1.0,
-          "power": 1.0,
-          "var_power": 1.0
+          "num_leaves": [
+            50,
+            100
+          ],
+          "max_depth": [
+            50,
+            100
+          ],
+          "learning_rate": [
+            0.2
+          ],
+          "n_estimators": [
+            50,
+            100
+          ],
+          "early_stopping": false,
+          "early_stopping_rounds": 4,
+          "min_split_gain": [
+            0
+          ],
+          "min_child_weight": [
+            0.001
+          ],
+          "min_child_samples": [
+            20
+          ],
+          "subsample": [
+            1
+          ],
+          "subsample_freq": [
+            0
+          ],
+          "colsample_bytree": [
+            1
+          ],
+          "reg_alpha": [
+            0
+          ],
+          "reg_lambda": [
+            0
+          ],
+          "random_state": 1337,
+          "n_jobs": 4
         },
         "supportsSampleWeights": false,
         "acceptsSparseMatrix": false,
@@ -2638,10 +2682,10 @@
           }
         }
       },
-      "start_p": 2,
+      "start_p": 1,
       "max_p": 5,
       "max_d": 2,
-      "start_q": 2,
+      "start_q": 1,
       "max_q": 5,
       "start_P": 1,
       "max_P": 2,
@@ -2905,7 +2949,9 @@
           "min": 1.0E-23
         },
         "values": [
-          1.0
+          0.5,
+          1.0,
+          2.0
         ],
         "range": {
           "min": 0.1,
@@ -2969,10 +3015,10 @@
       "batch_normalization": {
         "values": {
           "false": {
-            "enabled": true
+            "enabled": false
           },
           "true": {
-            "enabled": false
+            "enabled": true
           }
         }
       },
@@ -3487,7 +3533,8 @@
       "nJobs": 4,
       "distributed": false,
       "nContainers": 4,
-      "foldOffset": true
+      "foldOffset": true,
+      "equalDurationFolds": false
     },
     "metrics": {
       "customMetrics": [],
