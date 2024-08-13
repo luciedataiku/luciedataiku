@@ -2,13 +2,6 @@
   "type": "step_based",
   "name": "New_Model_Update",
   "active": false,
-  "versionTag": {
-    "versionNumber": 105,
-    "lastModifiedBy": {
-      "login": "admin"
-    },
-    "lastModifiedOn": 1673546580088
-  },
   "checklists": {
     "checklists": []
   },
@@ -54,6 +47,8 @@
             }
           ],
           "jobType": "RECURSIVE_BUILD",
+          "autoUpdateSchemaBeforeEachRecipeRun": false,
+          "stopAtFlowZoneBoundary": false,
           "refreshHiveMetastore": true,
           "handleWarningsAs": "WARNING",
           "proceedOnFailure": false
@@ -81,6 +76,8 @@
             }
           ],
           "jobType": "RECURSIVE_FORCED_BUILD",
+          "autoUpdateSchemaBeforeEachRecipeRun": false,
+          "stopAtFlowZoneBoundary": false,
           "refreshHiveMetastore": true,
           "handleWarningsAs": "WARNING",
           "proceedOnFailure": false
@@ -108,6 +105,8 @@
             }
           ],
           "handleWarningsAs": "WARNING",
+          "computeAutomaticRules": true,
+          "ignorePartitionSelectionMode": true,
           "proceedOnFailure": false
         }
       },
@@ -133,7 +132,7 @@
         "id": "package BSC_API_1",
         "type": "prepare_lambda_package",
         "name": "AP_CLV_Model-on-dssdemo-api-infra",
-        "runConditionType": "RUN_IF_STATUS_MATCH",
+        "runConditionType": "DISABLED",
         "runConditionStatuses": [
           "SUCCESS",
           "WARNING"
@@ -191,6 +190,8 @@
             }
           ],
           "jobType": "RECURSIVE_BUILD",
+          "autoUpdateSchemaBeforeEachRecipeRun": false,
+          "stopAtFlowZoneBoundary": false,
           "refreshHiveMetastore": true,
           "handleWarningsAs": "WARNING",
           "proceedOnFailure": false
@@ -218,6 +219,8 @@
             }
           ],
           "handleWarningsAs": "WARNING",
+          "computeAutomaticRules": true,
+          "ignorePartitionSelectionMode": true,
           "proceedOnFailure": false
         }
       }
