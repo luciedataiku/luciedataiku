@@ -1,7 +1,6 @@
 {
   "type": "python",
   "neverRecomputeExistingPartitions": false,
-  "optionalDependencies": false,
   "params": {
     "envSelection": {
       "envMode": "INHERIT",
@@ -18,6 +17,7 @@
   },
   "redispatchPartitioning": false,
   "maxRunningActivities": 0,
+  "hashPropagationBehavior": "INHERIT",
   "variables": {},
   "dkuProperties": [],
   "inputs": {
