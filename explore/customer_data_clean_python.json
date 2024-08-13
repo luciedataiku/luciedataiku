@@ -156,6 +156,10 @@
             "suffix": "",
             "showDisplayLabel": true,
             "labelPosition": "BOTTOM",
+            "labelFontSize": 16,
+            "kpiTextAlign": "CENTER",
+            "kpiValueFontSizeMode": "RESPONSIVE",
+            "kpiValueFontSize": 32,
             "colorRules": []
           }
         ],
@@ -432,13 +436,23 @@
         "scatterOptions": {
           "equalScales": false,
           "identityLine": false,
+          "connectPoints": {
+            "enabled": false,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            }
+          },
+          "optimizeRendering": false,
           "regression": {
             "show": false,
             "displayFormula": false,
             "type": "LINEAR",
             "labelPosition": "INSIDE_END",
-            "lineColor": "#000",
-            "lineSize": 1,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            },
             "textFormatting": {
               "fontSize": 11,
               "fontColor": "#333",
@@ -448,6 +462,14 @@
           "numberOfRecords": 100000.0
         },
         "scatterMPOptions": {
+          "connectPoints": {
+            "enabled": false,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            }
+          },
+          "optimizeRendering": false,
           "pairColorOptions": {
             "singleColor": "#659a88",
             "transparency": 0.75,
@@ -489,7 +511,7 @@
             "backgroundColor": "#D9D9D9BF"
           }
         },
-        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAABRxJREFUeF7tnE9oXFUUxr9z32Bag25EtCCZIAqiCLrQlS5cdNEytkJVRIoU1PoHoWLTTi2CurGOiVVBTQwKQaSLLkTIpKh006DUTV3oSgRJQpYiVjCtzbx75L2ZNO++vCbzMjPJzM03u3kz89495/e+c867954R8OW1B8Rr62gcCNjzm4CACdhzD3huHhVMwJ57wHPzqGAC9twDGebddmTyziyr54cf/b3XvEEFZxArHpvaB9VXkh+JMW/NnNh9joB7zQME7AGxnCZQwTkd1mtfzwKsRt6HDf9O2zJX2fNDN9vXcg4uHq2egqAvYaSdrZSe6Gaj1xrbtQCL1cNOXgamZyqlN9c632Z+3i7AOxJG/EnAm4nUvTYBN1lkRSGaCq47iwruHgG3vlzYyMEM0V0ENVUntDYyAm6tyBooT1UAHUxSsFcWDsx/8OSl1sjUf73lc3CxPPWxAjc7d73gdHomq1M5OAIs0AeT1w+vLOwm4Hbc3gAiwIDes3w6tRDzabOAreJGALcnhzO3vX8f3n6k1swQuwbw4OuTd0Fxa3rQauUgBOvOwYPl6kvpc85USqPNOKcd32kHYBHclxzL7Lb+nWnAtwx917+9UHvHCcXAv1AEaQUb6EkLeSZl38RspTSVtrlYrh5PHwvQ98kflZ0Xc4XoCLBacRwvwGlVPJwGrNDvRY2zIhPa2lfzI3t/SQ9m4Fh1QhTFpeOq+GfuvdLedsBr5hwbCXhbsFhNjklFzq8C+DUnbYTyYeE/+TZt0+L14RuAPJQ8HqDvsc4Dhjzt5JUwPNQJwHVA7kssfrQB7nXzqpmcPbHr/EoFtB6i0wq2qh8ZyPMuTDMmsA60vIA10Fed8SsuQPRSbsAD5er+lU7Tv2DkiOO01RTcAmC7uPBUlvqyCo9iuToOYDlaKC6Lypdq9KBzDhMc31DAIoccwDAnuwZw8Wj1ZQjc+WSrwxsFGMDXIjjgKgBDc++WLmTkIALOG6IJOF8VnRmiqeC6FrOKLCo4rqJXFFlty8FeKjjAiFp5wKkhrC5CZEerz8FUMIAwRxXdEQUHGEGIoVQVepaAlzzS60UWAS/f276GaCq4wZiAWUXHt8KqU5WpiY5aiJFCgGfdh385B9H701OVWTkYJhiGDZ9zcmg81afRJMfaEx0M0Z0N0Q3ATpGjkG9yAnZm0iByhoDXMVXZiRBNwJ5PVRIwAcc5IlouXCUHM0S7Rcz6VpMYollFr7eKZpGVUOCmrQdTwVQwFVyfB5iONt1xsQEAq2hW0ayiG/m5sauyt9aDqWAqmAqmgkNOdHCi4xrbZrmaxNWkugfy9ybxMYmPSVDfN76zimYVzSqaVTSr6NS2Xy4XXnUIq2hW0VuriobscsOBHYUYpxtfRM/EDeCQG65+V/RyowF8T/L3NatjBSMvOs/pgrPxpjsrNy0d1+gxJeouhDzuXD8wowit+28ABtPxpjuN2k+WX6I4pQKnPxkFHUPNvT6gP8WdDYkG9PgsBhOwqe7GAJ9JiBec64j+HK8mQe5IHrewXxgYdwepyLio29KqBr/GDeCKu5O/N2LHrRqn/VUsPlcDd1cp9Le4P1iN8w8DgVy3P3cDuONsvukZD7T8Lzs9Y+kWHSgBew6egAnYcw94bh4VTMCee8Bz86hgAvbcA56bRwUTsOce8Nw8KpiAPfeA5+ZRwQTsuQc8N48KJmDPPeC5eVQwAXvuAc/No4IJ2HMPeG4eFUzAnnvAc/OoYM8B/w8HXDr2a63fHAAAAABJRU5ErkJggg\u003d\u003d",
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAABU1JREFUeF7tnU1oXFUUx///O/GjVXEnoibT+oFiqQtBwUUXUgo1mbjRhQsFURGpFRexmSgIogszCS5Ci3SjBFwUV6Z2MgSKtSjqQhSh+AHaNpPWVYsgKip27pGXyby8+zK215lm3ruT83a5Oe/d887vnXPPvfe8N4QefW0B9vXd5eTmihPVp9Kq1CdL7/ZCPQXcAysXy9VXAOyKuxJ8VZ8qvdSDrqGAe2BlBdwDI2fZhQLO0vqefd/+Qu2qtOhP+4f/9jldAftYKWOZoX3zJRoZa6khwIWlSml1XL2Ifgo4Y3jp7gdfru4oWGxOtgt5LUT2KuCcwepEnQiwsXjdOZc8oIAB3Fr+cCht1FOVh5c6MXRW5yjgi40349WnQTyeEDlbr5SeyApWJ/0qYAWMDZtkFXPswVvH5ouNAexPPp8UKdenSt8n29SDA/XgCLAdkFlHfcGeywl4cPzwTWnzGBae7Julyrx78HoDLpaPPA/w0QTkkwBO5R7w4L7abekn88w1D53Ga7TJ9m4Abxk7cle6j8W3Rn/oJFFqd047D7bWvAkggrB6DGC7sfbFS02TxJrn1niraey+nICL47VXnfk47BIoVybbjODc4tToXLt79t5sGBqf30VKtCsSH/VNIzt9AJPyzhpwk6PH021bJuZnROSeuJ2s1SdHptNyQxPVZ52bbsivZ6ZH37/Ug9AWsMiMIR2Y1pgZH8AUmQX5TKLf84Ac9wEsRD2t71Kl5OQH0f+L5eohADe2ZEUwS+AxEFe32igysy6AhYW3IbaUVJQin6SnSSC+gSAhJ9/WK6PxqlDrfG/A5eocgetb51krB0MDTLIhkPtj24k5Vp8afiMNPXPAlMae+OkCf6PI4SwA05gHnbBlMbc4PbKQbMuTByvgiAxZgxVnZUwMTkAwnPZgY+iMh7SsKGD4b/i3G4OjEL3eHiyQbRQU4yhBHPIBDMsD+Oevz5MeXChccUtjwEwl22xGY7B68IoHdwXYrO7+LF9OzIzQzY4V8MrjHqQHBwZ46+ZN0ZTNOU7/+cd7mWbRuQ7RgQEWys2E3Lk6JeIHpDyggK0cTCdZy2OwAu7zJEsBK+A8JVkaogHI/5kmqQerB6sH6zSpaYE2RXfdbDa0W+jQEK0hGj3fTdJ5cGfbherBG3CpUkO0hmgN0fFCrq5kNXPD9OL2f/2tmw1rX13RLLr5tJztpmRnI20X9tUYDOEvIApxxGC0SMXr0kV3CjjQ3aQVwDsSgD9TwH20XaiA11ZV9mOIVg+Od/fNMQWs8+Bw5sEaojVEL9dFaxatWTSiV1e0JmsdXj7rpvBdQ7SGaA3REnDZrHqwerB6sHpwc5VAk6x1fAG805IdDdEaojVEa4jWEN18LVZDdLN8JefvB+tmg2426GaDFt25VXWZFd1pFq1ZtGbRvc6iQTziBACajyB2Z7KNIl8KeZ/TRvlRhHe02gh7IfJgIW+I2yjno5osK4h//ILESRG4n1CkfA3hvcnri7Ufp7+TRYujYhK/VQTACBcsZbdzrtgF0rhthgu0rhyJoyLu9Sj2U6FZrUpZrkO2JwRmu3P/kCUB489BUeT36NUVm/iYG4U/R0mWY1/BdyDudtvkC5DRZx3iw4hd6PpLd7710yqXLwt4j8H5Ulu18bWAAva1VKByCjhQcL5qK2BfSwUqp4ADBeertgL2tVSgcgo4UHC+aitgX0sFKqeAAwXnq7YC9rVUoHIKOFBwvmorYF9LBSqngAMF56u2Ava1VKByCjhQcL5qK2BfSwUqp4ADBeertgL2tVSgcgo4UHC+aitgX0sFKvcveYUaMrdUpgsAAAAASUVORK5CYII\u003d",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
@@ -498,6 +520,7 @@
           "hasBackground": false
         },
         "pivotTableOptions": {
+          "displayEmptyValues": false,
           "measureDisplayMode": "ROWS",
           "displayTotals": {
             "subTotals": {
@@ -524,6 +547,27 @@
               "fontSize": 12,
               "fontColor": "#333",
               "hasBackground": false
+            }
+          }
+        },
+        "gridlinesOptions": {
+          "vertical": {
+            "show": false,
+            "lineFormatting": {
+              "type": "FILLED",
+              "color": "#d9d9d9",
+              "size": 1
+            }
+          },
+          "horizontal": {
+            "show": true,
+            "displayAxis": {
+              "type": "LEFT_Y_AXIS"
+            },
+            "lineFormatting": {
+              "type": "FILLED",
+              "color": "#d9d9d9",
+              "size": 1
             }
           }
         }
@@ -596,6 +640,7 @@
             "digitGrouping": "DEFAULT",
             "prefix": "",
             "suffix": "",
+            "kpiTextAlign": "CENTER",
             "colorRules": []
           }
         ],
@@ -647,6 +692,7 @@
             "digitGrouping": "DEFAULT",
             "prefix": "",
             "suffix": "",
+            "kpiTextAlign": "CENTER",
             "colorRules": []
           }
         ],
@@ -851,13 +897,23 @@
         "scatterOptions": {
           "equalScales": false,
           "identityLine": false,
+          "connectPoints": {
+            "enabled": false,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            }
+          },
+          "optimizeRendering": false,
           "regression": {
             "show": false,
             "displayFormula": false,
             "type": "LINEAR",
             "labelPosition": "INSIDE_END",
-            "lineColor": "#000",
-            "lineSize": 1,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            },
             "textFormatting": {
               "fontSize": 11,
               "fontColor": "#333",
@@ -867,6 +923,14 @@
           "numberOfRecords": 100000.0
         },
         "scatterMPOptions": {
+          "connectPoints": {
+            "enabled": false,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            }
+          },
+          "optimizeRendering": false,
           "pairColorOptions": {
             "singleColor": "#659a88",
             "transparency": 0.75,
@@ -917,6 +981,7 @@
           "hasBackground": false
         },
         "pivotTableOptions": {
+          "displayEmptyValues": false,
           "measureDisplayMode": "ROWS",
           "displayTotals": {
             "subTotals": {
@@ -1059,6 +1124,10 @@
             "suffix": "",
             "showDisplayLabel": true,
             "labelPosition": "BOTTOM",
+            "labelFontSize": 16,
+            "kpiTextAlign": "CENTER",
+            "kpiValueFontSizeMode": "RESPONSIVE",
+            "kpiValueFontSize": 32,
             "colorRules": []
           }
         ],
@@ -1310,13 +1379,23 @@
         "scatterOptions": {
           "equalScales": false,
           "identityLine": false,
+          "connectPoints": {
+            "enabled": false,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            }
+          },
+          "optimizeRendering": false,
           "regression": {
             "show": false,
             "displayFormula": false,
             "type": "LINEAR",
             "labelPosition": "INSIDE_END",
-            "lineColor": "#000",
-            "lineSize": 1,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            },
             "textFormatting": {
               "fontSize": 11,
               "fontColor": "#333",
@@ -1326,6 +1405,14 @@
           "numberOfRecords": 100000.0
         },
         "scatterMPOptions": {
+          "connectPoints": {
+            "enabled": false,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            }
+          },
+          "optimizeRendering": false,
           "pairColorOptions": {
             "singleColor": "#659a88",
             "transparency": 0.75,
@@ -1367,7 +1454,7 @@
             "backgroundColor": "#D9D9D9BF"
           }
         },
-        "thumbnailData": "data:image/png;base64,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\u003d\u003d",
+        "thumbnailData": "data:image/png;base64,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\u003d\u003d",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
@@ -1376,6 +1463,7 @@
           "hasBackground": false
         },
         "pivotTableOptions": {
+          "displayEmptyValues": false,
           "measureDisplayMode": "ROWS",
           "displayTotals": {
             "subTotals": {
@@ -1402,6 +1490,27 @@
               "fontSize": 12,
               "fontColor": "#333",
               "hasBackground": false
+            }
+          }
+        },
+        "gridlinesOptions": {
+          "vertical": {
+            "show": true,
+            "lineFormatting": {
+              "type": "FILLED",
+              "color": "#d9d9d9",
+              "size": 1
+            }
+          },
+          "horizontal": {
+            "show": false,
+            "displayAxis": {
+              "type": "LEFT_Y_AXIS"
+            },
+            "lineFormatting": {
+              "type": "FILLED",
+              "color": "#d9d9d9",
+              "size": 1
             }
           }
         }
@@ -1545,6 +1654,10 @@
             "suffix": "",
             "showDisplayLabel": true,
             "labelPosition": "BOTTOM",
+            "labelFontSize": 16,
+            "kpiTextAlign": "CENTER",
+            "kpiValueFontSizeMode": "RESPONSIVE",
+            "kpiValueFontSize": 32,
             "colorRules": []
           }
         ],
@@ -1795,13 +1908,23 @@
         "scatterOptions": {
           "equalScales": false,
           "identityLine": false,
+          "connectPoints": {
+            "enabled": false,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            }
+          },
+          "optimizeRendering": false,
           "regression": {
             "show": false,
             "displayFormula": false,
             "type": "LINEAR",
             "labelPosition": "INSIDE_END",
-            "lineColor": "#000",
-            "lineSize": 1,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            },
             "textFormatting": {
               "fontSize": 11,
               "fontColor": "#333",
@@ -1811,6 +1934,14 @@
           "numberOfRecords": 100000.0
         },
         "scatterMPOptions": {
+          "connectPoints": {
+            "enabled": false,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            }
+          },
+          "optimizeRendering": false,
           "pairColorOptions": {
             "singleColor": "#659a88",
             "transparency": 0.75,
@@ -1852,7 +1983,7 @@
             "backgroundColor": "#D9D9D9BF"
           }
         },
-        "thumbnailData": "data:image/png;base64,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\u003d\u003d",
+        "thumbnailData": "data:image/png;base64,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",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
@@ -1861,6 +1992,7 @@
           "hasBackground": false
         },
         "pivotTableOptions": {
+          "displayEmptyValues": false,
           "measureDisplayMode": "ROWS",
           "displayTotals": {
             "subTotals": {
@@ -1887,6 +2019,27 @@
               "fontSize": 12,
               "fontColor": "#333",
               "hasBackground": false
+            }
+          }
+        },
+        "gridlinesOptions": {
+          "vertical": {
+            "show": false,
+            "lineFormatting": {
+              "type": "FILLED",
+              "color": "#d9d9d9",
+              "size": 1
+            }
+          },
+          "horizontal": {
+            "show": false,
+            "displayAxis": {
+              "type": "LEFT_Y_AXIS"
+            },
+            "lineFormatting": {
+              "type": "FILLED",
+              "color": "#d9d9d9",
+              "size": 1
             }
           }
         }
@@ -1939,26 +2092,26 @@
             "isA": "dimension",
             "possibleSorts": [
               {
-                "type": "NATURAL",
                 "label": "Natural ordering",
-                "sortAscending": true
+                "sortAscending": true,
+                "type": "NATURAL"
               },
               {
-                "type": "AGGREGATION",
+                "label": "Average of revenue, descending",
                 "measureIdx": 0,
-                "label": "Average of revenue, descending"
+                "type": "AGGREGATION"
               },
               {
-                "type": "AGGREGATION",
-                "measureIdx": 0,
                 "label": "Average of revenue, ascending",
-                "sortAscending": true
+                "measureIdx": 0,
+                "sortAscending": true,
+                "type": "AGGREGATION"
               }
             ],
             "sort": {
-              "type": "NATURAL",
               "label": "Natural ordering",
-              "sortAscending": true
+              "sortAscending": true,
+              "type": "NATURAL"
             },
             "prefix": "",
             "suffix": "",
@@ -1986,6 +2139,7 @@
             "suffix": "",
             "showDisplayLabel": true,
             "labelPosition": "BOTTOM",
+            "kpiTextAlign": "CENTER",
             "colorRules": []
           }
         ],
@@ -2236,13 +2390,23 @@
         "scatterOptions": {
           "equalScales": false,
           "identityLine": false,
+          "connectPoints": {
+            "enabled": false,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            }
+          },
+          "optimizeRendering": false,
           "regression": {
             "show": false,
             "displayFormula": false,
             "type": "LINEAR",
             "labelPosition": "INSIDE_END",
-            "lineColor": "#000",
-            "lineSize": 1,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            },
             "textFormatting": {
               "fontSize": 11,
               "fontColor": "#333",
@@ -2252,6 +2416,14 @@
           "numberOfRecords": 100000.0
         },
         "scatterMPOptions": {
+          "connectPoints": {
+            "enabled": false,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            }
+          },
+          "optimizeRendering": false,
           "pairColorOptions": {
             "singleColor": "#659a88",
             "transparency": 0.75,
@@ -2302,6 +2474,7 @@
           "hasBackground": false
         },
         "pivotTableOptions": {
+          "displayEmptyValues": false,
           "measureDisplayMode": "ROWS",
           "displayTotals": {
             "subTotals": {
