@@ -83,9 +83,15 @@
     "schema": "MIKEW",
     "tableCreationMode": "auto",
     "writeInsertBatchSize": 10000,
+    "noDropOnSchemaMismatch": false,
     "writeJDBCBadDataBehavior": "DISCARD_ROW",
     "readColsWithUnknownTzAsDates": false,
     "readSQLDateColsAsDSSDates": true,
+    "variablesExpansionLoopConfig": {
+      "enabled": false,
+      "mode": "CREATE_VARIABLE_FOR_EACH_COLUMN",
+      "replacements": []
+    },
     "sparkJdbcAccess": "NONE",
     "numPartitions": -1
   },
@@ -132,7 +138,7 @@
       },
       {
         "type": "col_stats",
-        "enabled": false,
+        "enabled": true,
         "computeOnBuildMode": "NO",
         "meta": {
           "name": "Columns statistics",
@@ -144,7 +150,7 @@
       },
       {
         "type": "adv_col_stats",
-        "enabled": false,
+        "enabled": true,
         "computeOnBuildMode": "NO",
         "meta": {
           "name": "Most frequent values",
@@ -157,7 +163,7 @@
       },
       {
         "type": "percentile_stats",
-        "enabled": false,
+        "enabled": true,
         "computeOnBuildMode": "NO",
         "meta": {
           "name": "Columns percentiles",
