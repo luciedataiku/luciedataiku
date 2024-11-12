@@ -49,7 +49,7 @@
     "lastModifiedOn": 1558477579845,
     "extendedProperties": {}
   },
-  "description": "# ## Write recipe output dataset\n# Use the `dataiku` API to write the resulting pandas dataframe to the Dataiku-managed data connection.",
+  "description": "# Write recipe output dataset\nUse the `dataiku` API to write the resulting pandas dataframe to the Dataiku-managed data connection.",
   "shortDesc": "Code recipe to remove duplicates",
   "tags": [
     "Model Train",
