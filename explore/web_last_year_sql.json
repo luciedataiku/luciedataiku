@@ -96,7 +96,7 @@
         "maxReadUncompressedBytes": -1
       },
       "autoRefreshSample": false,
-      "_refreshTrigger": 1716896911876
+      "_refreshTrigger": 1731511127220
     },
     "vizSampling": {
       "selection": {
@@ -147,7 +147,7 @@
             "maxValues": 20,
             "generateOthersCategory": true,
             "forceLastPositionOthers": false,
-            "oneTickPerBin": false,
+            "oneTickPerBin": "NO",
             "filters": [],
             "isA": "dimension",
             "possibleSorts": [
@@ -172,7 +172,9 @@
               "label": "Natural ordering",
               "sortAscending": true,
               "type": "NATURAL"
-            }
+            },
+            "useParenthesesForNegativeValues": false,
+            "shouldFormatInPercentage": false
           }
         ],
         "genericDimension1": [],
@@ -189,6 +191,22 @@
             "computeMode": "NORMAL",
             "computeModeDim": 0,
             "multiplier": "Auto",
+            "useParenthesesForNegativeValues": false,
+            "shouldFormatInPercentage": false,
+            "percentile": 0.0,
+            "isCustomPercentile": false,
+            "kpiTextAlign": "CENTER",
+            "responsiveTextAreaFill": 0,
+            "valueTextFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "labelTextFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
             "colorRules": []
           }
         ],
@@ -346,13 +364,23 @@
         "scatterOptions": {
           "equalScales": false,
           "identityLine": false,
+          "connectPoints": {
+            "enabled": false,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            }
+          },
+          "optimizeRendering": false,
           "regression": {
             "show": false,
             "displayFormula": false,
             "type": "LINEAR",
             "labelPosition": "INSIDE_END",
-            "lineColor": "#000",
-            "lineSize": 1,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            },
             "textFormatting": {
               "fontSize": 11,
               "fontColor": "#333",
@@ -362,6 +390,14 @@
           "numberOfRecords": 100000.0
         },
         "scatterMPOptions": {
+          "connectPoints": {
+            "enabled": false,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            }
+          },
+          "optimizeRendering": false,
           "pairColorOptions": {
             "singleColor": "#659a88",
             "transparency": 0.75,
@@ -396,6 +432,9 @@
         "sankeyOptions": {
           "curveness": 0.5,
           "linkColorVariant": "GRADIENT"
+        },
+        "gaugeOptions": {
+          "displayPointer": false
         },
         "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAAkxJREFUeF7tnUFKA0EQRasDXsFlvIPgLXIciR4h6NK9CIJ4gGTj0r2H0It0CAoS3XQN8/Pp5rmu6d/zXldFRpmU4GdoAmXou+PmAsGDHwIEI3hwAoPfHh2M4DYCF+vdXZR62VYtqirx8rlZPYpW73LZ2Tr4R/CVlUKJZwQfG0Cw9UTqwxGsZ2xNQLAVvz4cwXrG1gQEW/HrwxGsZ2xNQLAVvz4cwXrG1gQEW/HrwxGsZ2xNQLAVvz4cwXrG1gQEW/HrwxGsZ2xNQLAVvz4cwXrG1gQEW/HrwxGsZ2xNQLAVvz4cwXrG1gQEW/HrwxGsZ2xNQLAVvz4cwXrG1gQEW/HrwxGsZ2xNQLAVvz4cwXrG1gQEW/HrwxGsZ2xNQLAVvz4cwXrG1gQEW/HrwxGsZ2xNQLAVvz4cwXrG1gQEW/HrwxGsZ2xNQLAVvz4cwQnGy/XuNVGuKV3U+6/N6qN1cQS3koqI5c32rUScJS6ZvbSWuEbw7Fi/F0RwqUO/yhDBCBbNjt9lGdHCt83SwXQwHSwlIH6dMB1MB0vP72FxPoP5DD46ZDzoSPQcI5oRnTgu00oZ0YxoRvS03uFR5eFrdXhUOfX0NF7HiGZEM6Ibm+VfGb9FM6Knnp3m6xjRjGhGdHO7/ClkRDOip56d5usY0Yxo3Yiui3refBQFhSXiXfnto8vb7ZNg29klHyz/dJfdJfWnITDbX5NOs11SsgQQnCXWWT2COxOW3S6Cs8Q6q0dwZ8Ky20Vwllhn9QjuTFh2uwjOEuusHsGdCctudw9MUwpvW58/cAAAAABJRU5ErkJggg\u003d\u003d",
         "useLiveProcessingIfAvailable": true,
