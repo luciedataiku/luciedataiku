@@ -17,6 +17,10 @@
   },
   "redispatchPartitioning": false,
   "maxRunningActivities": 0,
+  "manualLineageConfig": {
+    "dependenciesHash": "qXlL07Mj/mKVst8HsvVh2w",
+    "ignoreAutoComputedLineage": false
+  },
   "hashPropagationBehavior": "INHERIT",
   "variables": {},
   "dkuProperties": [],
