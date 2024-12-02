@@ -200,10 +200,6 @@
           "type": "UploadedFiles"
         },
         {
-          "name": "country_gdp",
-          "type": "UploadedFiles"
-        },
-        {
           "name": "crm_last_year_sql"
         },
         {
@@ -220,10 +216,6 @@
         },
         {
           "name": "crm_last_year"
-        },
-        {
-          "name": "new_customer_data",
-          "type": "Inline"
         }
       ],
       "includedSavedModels": [
