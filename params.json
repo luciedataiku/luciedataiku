@@ -157,6 +157,17 @@
             "appearOnFlow": true
           }
         ]
+      },
+      {
+        "type": "SAVED_MODEL",
+        "localName": "2hfV29H6",
+        "quickSharingEnabled": true,
+        "rules": [
+          {
+            "targetProject": "CLV_TEST",
+            "appearOnFlow": true
+          }
+        ]
       }
     ]
   },
@@ -249,7 +260,9 @@
     "flowDisplaySettings": {
       "zonesGraphRenderingAlgorithm": "DOT_OLDRANK",
       "zonesGraphConnectZones": true,
-      "zonesGraphForJobs": true
+      "zonesGraphForJobs": true,
+      "respectTraversalOrder": false,
+      "zonesManualPositioning": false
     },
     "gitCommitMode": "AUTO",
     "disableAutomaticTriggers": false,
