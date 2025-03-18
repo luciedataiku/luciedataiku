@@ -1,12 +1,12 @@
 {
   "type": "join",
   "neverRecomputeExistingPartitions": false,
-  "optionalDependencies": false,
   "customMeta": {
     "kv": {}
   },
   "redispatchPartitioning": false,
   "maxRunningActivities": 0,
+  "hashPropagationBehavior": "INHERIT",
   "variables": {},
   "dkuProperties": [],
   "inputs": {
@@ -34,13 +34,6 @@
     }
   },
   "labels": [],
-  "versionTag": {
-    "versionNumber": 2,
-    "lastModifiedBy": {
-      "login": "admin"
-    },
-    "lastModifiedOn": 1649942762935
-  },
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
