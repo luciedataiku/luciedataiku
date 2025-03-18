@@ -3,7 +3,7 @@
   "type": "Custom_agent_tool_sql-question-answering-tool_sql-question-answering",
   "params": {
     "containerExecSelection": {
-      "containerMode": "INHERIT"
+      "containerMode": "NONE"
     },
     "config": {
       "datasets": [
