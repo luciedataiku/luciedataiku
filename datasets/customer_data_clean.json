@@ -100,8 +100,6 @@
       {"name":"ip_geopoint","type":"string","maxLength":4194304},
       {"name":"Country","type":"string","maxLength":4194304},
       {"name":"pages_visited","type":"double"},
-      {"name":"campaign","type":"boolean"},
-      {"name":"GDP_per_cap","type":"bigint"},
       {"name":"age","type":"bigint"},
       {"name":"price_first_item_purchased","type":"double"},
       {"name":"gender","type":"string","maxLength":4194304},
