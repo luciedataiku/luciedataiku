@@ -58,7 +58,7 @@
     "main": {
       "items": [
         {
-          "ref": "web_last_year_s3",
+          "ref": "web_last_year",
           "deps": []
         }
       ]
