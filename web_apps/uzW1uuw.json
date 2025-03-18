@@ -18,7 +18,7 @@
     ],
     "infra": {
       "containerSelection": {
-        "containerMode": "INHERIT"
+        "containerMode": "NONE"
       },
       "overrideGlobalK8sExposition": false,
       "exposition": {
@@ -41,9 +41,12 @@
     },
     "forceAuthentication": false
   },
-  "config": {},
+  "config": {
+    "llm_responses_dataset": "history",
+    "llm_responses_column": "llm_context"
+  },
   "name": "Traces",
-  "apiKey": "e:AES:X2:U9OAB1GSwNi08eofNmt8qzmfB9mw/OxkZA7eYryK4tDiN27Lr83UB6SveElfZ2bqmM8RxN6UzKN8/ReUfvTT0Lh2K3oNuPgqyqKatk10N7IUWuT6RBQO",
+  "apiKey": "e:AES:X2:pLfT43NtntWQulUnsB1YIyLcCHovJI+lvkeGENCBIEdl1SeUchz30KyLpuQb4uH+c5MgB77Yu8Xps5aFvbTQC5LlMvfIipA3RAgeHk/Qu1bE/xQ6lPuq",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
