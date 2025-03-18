@@ -10,7 +10,7 @@
         "customer_data_clean_python"
       ],
       "connection": "Postgres-local",
-      "llmId": "openai:SE-open-ai:gpt-4o",
+      "llmId": "openai:SE-open-ai:gpt-4o-mini",
       "additionalInformation": "Use this tool to answers questions related to the customer_data_clean_python dataset by generating the right SQL to answer the question and returning the result of the SQL query in plain English."
     }
   },
