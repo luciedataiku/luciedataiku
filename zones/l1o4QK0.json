@@ -11,10 +11,6 @@
       "objectType": "SAVED_MODEL"
     },
     {
-      "objectId": "compute_evaluation_data_prepared",
-      "objectType": "RECIPE"
-    },
-    {
       "objectId": "evaluation_data_prepared",
       "objectType": "DATASET"
     },
@@ -32,10 +28,6 @@
     },
     {
       "objectId": "new_customer_data_1_scored",
-      "objectType": "DATASET"
-    },
-    {
-      "objectId": "evaluation_data",
       "objectType": "DATASET"
     },
     {
