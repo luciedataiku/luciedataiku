@@ -1,7 +1,7 @@
 {
   "type": "Snowflake",
   "managed": true,
-  "featureGroup": true,
+  "featureGroup": false,
   "shortDesc": "",
   "formatType": "csv",
   "checklists": {
