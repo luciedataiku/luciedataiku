@@ -11,7 +11,7 @@
       ],
       "connection": "Postgres-local",
       "llmId": "openai:SE-open-ai:gpt-4o",
-      "additionalInformation": "Use this tool to answers questions related to the customer_data_clean_python dataset by generating the right SQL to answer the question and returning the result of the SQL query in plain English.  Return the full results - don\u0027t limit the query."
+      "additionalInformation": "Use this tool to answers questions related to the customer_data_clean_python dataset by generating the right SQL to answer the question and returning the result of the SQL query in plain English. Do not use a LIMIT statement"
     }
   },
   "quickTestQuery": {
