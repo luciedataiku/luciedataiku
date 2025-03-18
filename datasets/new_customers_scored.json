@@ -71,7 +71,12 @@
       {"name":"campaign","type":"boolean"},
       {"name":"proba_false","type":"double"},
       {"name":"proba_true","type":"double"},
-      {"name":"prediction","type":"string"}
+      {"name":"prediction","type":"string"},
+      {"name":"explanations","type":"string"},
+      {"name":"smmd_savedModelId","type":"string"},
+      {"name":"smmd_modelVersion","type":"string"},
+      {"name":"smmd_fullModelId","type":"string"},
+      {"name":"smmd_predictionTime","type":"date"}
     ],
     "userModified": true
   },
