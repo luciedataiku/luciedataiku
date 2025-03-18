@@ -1,0 +1,29 @@
+{
+  "name": "Policies_embedded",
+  "retrieverType": "VECTOR_STORE_BACKED",
+  "rebuildBehavior": "EXPLICIT",
+  "vectorStoreType": "CHROMA",
+  "embeddingLLMId": "openai:SE-open-ai:text-embedding-3-small",
+  "envSelection": {
+    "envMode": "EXPLICIT_ENV",
+    "envName": "INTERNAL_retrieval_augmented_generation_v1"
+  },
+  "containerExecSelection": {
+    "containerMode": "INHERIT"
+  },
+  "managedFolderId": "AGENTICCLVANDPOLICIES.tTu3EmuE",
+  "multimodalColumn": "DKU_MULTIMODAL_CONTENT",
+  "llmsExposedWith": [],
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "admin"
+    },
+    "lastModifiedOn": 1742305776038
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}

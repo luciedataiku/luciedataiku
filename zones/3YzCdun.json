@@ -5,6 +5,18 @@
     {
       "objectId": "eg2JixD8",
       "objectType": "MANAGED_FOLDER"
+    },
+    {
+      "objectId": "compute_Policies_embedded",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "tTu3EmuE",
+      "objectType": "MANAGED_FOLDER"
+    },
+    {
+      "objectId": "yLSIr1CZ",
+      "objectType": "RETRIEVABLE_KNOWLEDGE"
     }
   ],
   "shared": [],
