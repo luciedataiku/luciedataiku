@@ -37,6 +37,35 @@
       ],
       "tags": [],
       "starred": false
+    },
+    {
+      "id": "e0vgt4zcxv",
+      "prompt": {
+        "promptMode": "RAW_PROMPT",
+        "promptTemplateInputs": [],
+        "structuredPromptExamples": [],
+        "textPromptTemplateInputs": [],
+        "rawPromptText": "Does a member of our reward program get birthday benefits?",
+        "guardrailsPipelineSettings": {
+          "guardrails": []
+        },
+        "resultValidation": {
+          "expectedFormat": "NONE",
+          "requiredJSONObjectKeys": [],
+          "forbiddenTerms": []
+        }
+      },
+      "llmId": "agent:pE41HjvE",
+      "containerSelection": {
+        "containerMode": "INHERIT"
+      },
+      "llmSettings": {
+        "stopSequences": []
+      },
+      "nbRows": 8,
+      "inlinePromptTemplateQueries": [],
+      "tags": [],
+      "starred": false
     }
   ],
   "creationTag": {
