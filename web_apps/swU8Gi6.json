@@ -83,7 +83,7 @@
     "db_query_examples": {},
     "hard_sql_limit": 50,
     "display_sql_query": false,
-    "enable_answers_api": false,
+    "enable_answers_api": true,
     "web_app_title": "Ask directly questions to your document corpus",
     "web_app_subheading": "Answers are sourced from the processed documents, delivered in natural language and accompanied by the most relevant references.",
     "web_app_input_placeholder": "Ask your question",
@@ -187,10 +187,11 @@
     "logging_dataset": "history",
     "user_profile_dataset": "profiles",
     "title_llm_id": "openai:SE-open-ai:gpt-4o-mini",
-    "json_decision_llm_id": "openai:SE-open-ai:gpt-4o-mini"
+    "json_decision_llm_id": "openai:SE-open-ai:gpt-4o-mini",
+    "message_dataset": "history"
   },
   "name": "Customer Service Chatbot",
-  "apiKey": "e:AES:X2:MR5Ofr+gZl2JRUVmi6JmVGB+PL9N7u9NUbIjtG+IC5IXBzF3DbXtE9QEAxY5TFDk7VRWdwuAEStT6JrV3vRg0ttIaotIEcQjr5cSGPyslW/puFDpWgDx",
+  "apiKey": "e:AES:X2:XSQJkjEzCgkQXRc2qhK3Iz5DDobcgN0k4jgt5xaLOScVthfMz9orkiqc4xtyYWv6Kob2SAXDc+accZUrz16tT1tyk83Oe9l3NxYpBZSC0BadYLxAaFrx",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
