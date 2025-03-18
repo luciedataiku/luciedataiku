@@ -18,7 +18,7 @@
     "input": {
       "question": {
         "type": "string",
-        "description": "What is the total revenue by country for High Revenue customers?"
+        "description": "What is the total revenue by country for people over 35?"
       }
     },
     "context": {}
