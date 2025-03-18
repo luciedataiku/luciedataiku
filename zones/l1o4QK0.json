@@ -33,14 +33,6 @@
     {
       "objectId": "new_customer_data_1_sql",
       "objectType": "DATASET"
-    },
-    {
-      "objectId": "oiAbV4mG",
-      "objectType": "MANAGED_FOLDER"
-    },
-    {
-      "objectId": "compute_oiAbV4mG",
-      "objectType": "RECIPE"
     }
   ],
   "shared": [],
