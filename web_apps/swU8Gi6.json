@@ -18,7 +18,7 @@
     ],
     "infra": {
       "containerSelection": {
-        "containerMode": "INHERIT"
+        "containerMode": "NONE"
       },
       "overrideGlobalK8sExposition": false,
       "exposition": {
@@ -188,7 +188,7 @@
     "user_profile_dataset": "profiles"
   },
   "name": "Customer Service Chatbot",
-  "apiKey": "e:AES:X2:d8VTeJsvgwyEp8KXEyTsVQgYQAD7gvrsgdm+q3wbBstBc6mzQzuceMfL1NthvJ8s/CveYmYcNtp0axpHDfE5JbcAjFsvS4b3yi5bPiq0cv1b5NnGo8rx",
+  "apiKey": "e:AES:X2:k30LH0amwLUJ3QLWRsW2cofLjJ1T4xnvZyBCbEKK1f+fS8OTPkkM494QYidtMDqyf2UvZjk2hkaF8cctPrW101EYhNjNwPDG3G4oxOkrKGRGbM4PRgDh",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
