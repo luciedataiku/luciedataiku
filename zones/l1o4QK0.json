@@ -11,14 +11,6 @@
       "objectType": "SAVED_MODEL"
     },
     {
-      "objectId": "7Z1ITqvo",
-      "objectType": "MANAGED_FOLDER"
-    },
-    {
-      "objectId": "new_customer_data_1",
-      "objectType": "DATASET"
-    },
-    {
       "objectId": "compute_new_customer_data_1_sql",
       "objectType": "RECIPE"
     },
