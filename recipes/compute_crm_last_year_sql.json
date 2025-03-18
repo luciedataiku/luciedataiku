@@ -1,7 +1,6 @@
 {
   "type": "sync",
   "neverRecomputeExistingPartitions": false,
-  "optionalDependencies": false,
   "params": {
     "schemaMode": "STRICT_SYNC",
     "forcePipelineableForTests": false,
@@ -45,7 +44,10 @@
         "pipelineAllowStart": true,
         "pipelineAllowMerge": true
       },
-      "lowerCaseSchemaIfEngineRequiresIt": false
+      "lowerCaseSchemaIfEngineRequiresIt": false,
+      "containerSelection": {
+        "containerMode": "INHERIT"
+      }
     }
   },
   "customMeta": {
@@ -53,6 +55,7 @@
   },
   "redispatchPartitioning": false,
   "maxRunningActivities": 0,
+  "hashPropagationBehavior": "INHERIT",
   "variables": {},
   "dkuProperties": [],
   "inputs": {
@@ -76,13 +79,6 @@
     }
   },
   "labels": [],
-  "versionTag": {
-    "versionNumber": 5,
-    "lastModifiedBy": {
-      "login": "admin"
-    },
-    "lastModifiedOn": 1649786516665
-  },
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
