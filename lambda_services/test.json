@@ -1,5 +1,5 @@
 {
-  "name": null,
+  "name": "test",
   "error": null,
   "endpoints": [
     {
@@ -15,7 +15,23 @@
         "shapleyBackgroundSize": 100
       },
       "mlFlowOutputStyle": "PARSED",
-      "testQueries": [],
+      "testQueries": [
+        {
+          "name": "new_customers_data_prepared #1",
+          "q": {
+            "features": {
+              "customer_id": "b1d0027f46a",
+              "age": 30,
+              "price_first_item_purchased": 117,
+              "gender": "M",
+              "ip": "101.245.239.252",
+              "Country": "China",
+              "pages_visited": 9,
+              "campaign": false
+            }
+          }
+        }
+      ],
       "enrichMapping": [],
       "healthCheckQueries": [],
       "returnPostEnrichData": false,
