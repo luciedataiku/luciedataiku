@@ -35,14 +35,6 @@
       "objectType": "DATASET"
     },
     {
-      "objectId": "evaluation_data_csv",
-      "objectType": "DATASET"
-    },
-    {
-      "objectId": "compute_evaluation_data",
-      "objectType": "RECIPE"
-    },
-    {
       "objectId": "evaluation_data",
       "objectType": "DATASET"
     },
