@@ -188,10 +188,11 @@
     "user_profile_dataset": "profiles",
     "title_llm_id": "openai:SE-open-ai:gpt-4o-mini",
     "json_decision_llm_id": "openai:SE-open-ai:gpt-4o-mini",
-    "message_dataset": "api_history"
+    "message_dataset": "api_history",
+    "answers_description": "Use this application to answer questions about customer service policies and to lookup customer information.  This application can also predict high value customers."
   },
   "name": "Customer Service Chatbot",
-  "apiKey": "e:AES:X2:OPCB1reAxYKRATquV30e3X7B5WPTjAqJXJPjUNFtrSkj3gYsgBzInYFFN7GQrjo2uYLOP/ijF+z1gxaUhqabzZuV4BxviRSO613mbZlIXFIG3wFVXxqS",
+  "apiKey": "e:AES:X2:iI/Fh7is+l1HG8JL8PnpiCPMo8trF/ir7IFj9l7htWD4ZuWPinaKIC94QAKl67U7nkv25sYKGB+4nLNPinU0yVubMPpLqXDrPyJPL8q9Xr/pG05b74KF",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
