@@ -1,7 +1,35 @@
 {
   "name": "Customer_Lookup",
   "type": "DatasetRowLookup",
+  "params": {
+    "datasetRef": "customer_data_clean_python",
+    "usableLookupColumns": [
+      "customer_id"
+    ],
+    "returnedColumns": [
+      "ip",
+      "Country",
+      "age",
+      "price_first_item_purchased",
+      "gender",
+      "revenue",
+      "Tier_Rev",
+      "High_Revenue"
+    ],
+    "retrievalMode": "SINGLE_RECORD"
+  },
+  "quickTestQuery": {
+    "input": {
+      "filter": {
+        "column": "customer_id",
+        "value": "218013bf23",
+        "operator": "EQUALS"
+      }
+    },
+    "context": {}
+  },
   "dkuProperties": [],
+  "additionalDescriptionForLLM": "This tool should be used to provide information about a customer when it\u0027s provided with the customer id. The tool should return general demographics of the customer.",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
