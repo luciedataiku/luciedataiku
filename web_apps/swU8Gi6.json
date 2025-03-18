@@ -185,10 +185,12 @@
     "sql_retrieval_table_list": [],
     "llm_id": "agent:pE41HjvE",
     "logging_dataset": "history",
-    "user_profile_dataset": "profiles"
+    "user_profile_dataset": "profiles",
+    "title_llm_id": "openai:SE-open-ai:gpt-4o-mini",
+    "json_decision_llm_id": "openai:SE-open-ai:gpt-4o-mini"
   },
   "name": "Customer Service Chatbot",
-  "apiKey": "e:AES:X2:k30LH0amwLUJ3QLWRsW2cofLjJ1T4xnvZyBCbEKK1f+fS8OTPkkM494QYidtMDqyf2UvZjk2hkaF8cctPrW101EYhNjNwPDG3G4oxOkrKGRGbM4PRgDh",
+  "apiKey": "e:AES:X2:MR5Ofr+gZl2JRUVmi6JmVGB+PL9N7u9NUbIjtG+IC5IXBzF3DbXtE9QEAxY5TFDk7VRWdwuAEStT6JrV3vRg0ttIaotIEcQjr5cSGPyslW/puFDpWgDx",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
