@@ -39,7 +39,7 @@
         "config": {}
       }
     },
-    "forceAuthentication": false
+    "forceAuthentication": true
   },
   "config": {
     "show_advanced_logging_settings": false,
@@ -191,7 +191,7 @@
     "message_dataset": "history"
   },
   "name": "Customer Service Chatbot",
-  "apiKey": "e:AES:X2:XSQJkjEzCgkQXRc2qhK3Iz5DDobcgN0k4jgt5xaLOScVthfMz9orkiqc4xtyYWv6Kob2SAXDc+accZUrz16tT1tyk83Oe9l3NxYpBZSC0BadYLxAaFrx",
+  "apiKey": "e:AES:X2:cXvljFoLokb8mYoQlZ4BLaxP0MpnGvZNLfG3Ux7/bwJRell6bWRWiLTj1f4f/J6CISGvvNh5ZGvvMap9J9fmlf8bd4muPpZtfmPiZQyCw8lOSvVFX9gl",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
