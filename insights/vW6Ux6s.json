@@ -1,186 +1,160 @@
 {
-  "type": "chart",
+  "checklists": {
+    "checklists": []
+  },
+  "creationTag": {
+    "lastModifiedBy": {
+      "login": "clee"
+    },
+    "lastModifiedOn": 1590099745292,
+    "versionNumber": 0
+  },
+  "customFields": {},
+  "dashboardCreationId": "IocGMSt",
+  "listed": false,
+  "name": "High revenue customers by country on customer_data_clean_python",
+  "owner": "clee",
   "params": {
     "datasetSmartName": "customer_data_clean_python",
-    "engineType": "LINO",
-    "refreshableSelection": {
-      "selection": {
-        "useMemTable": false,
-        "filter": {
-          "distinct": false,
-          "enabled": false
-        },
-        "partitionSelectionMethod": "ALL",
-        "latestPartitionsN": 1,
-        "ordering": {
-          "enabled": false,
-          "rules": []
-        },
-        "samplingMethod": "HEAD_SEQUENTIAL",
-        "maxRecords": 100000,
-        "targetRatio": 0.02,
-        "withinFirstN": -1,
-        "maxReadUncompressedBytes": -1
-      },
-      "autoRefreshSample": false,
-      "_refreshTrigger": 0
-    },
     "def": {
-      "type": "stacked_bars",
-      "variant": "normal",
-      "name": "High revenue customers by country",
-      "userEditedName": true,
+      "animationDimension": [],
+      "animationFrameDuration": 3000,
+      "animationRepeat": true,
+      "axis1LogScale": false,
+      "axis2LogScale": false,
+      "boxplotBreakdownDim": [],
+      "boxplotValue": [],
+      "bubblesOptions": {
+        "defaultRadius": 5.0,
+        "singleShape": "FILLED_CIRCLE"
+      },
+      "chartHeight": 200,
+      "colorMeasure": [],
+      "colorOptions": {
+        "ccScaleMode": "NORMAL",
+        "colorPalette": "default",
+        "customPalette": {
+          "colors": [],
+          "fixedValues": false,
+          "id": "__dku_custom__",
+          "name": "Custom Palette",
+          "values": []
+        },
+        "numQuantizeSteps": 5,
+        "paletteMiddleValue": 0.0,
+        "paletteType": "CONTINUOUS",
+        "quantizationMode": "NONE",
+        "singleColor": "#2678B1",
+        "transparency": 0.75
+      },
+      "computeMode": "NORMAL",
+      "disableSafetyLimits": false,
+      "facetDimension": [],
+      "fillOpacity": 0.6,
+      "filters": [],
       "genericDimension0": [
         {
           "column": "Country",
-          "type": "ALPHANUM",
+          "filters": [],
+          "generateOthersCategory": true,
+          "isA": "dimension",
+          "maxValues": 20,
           "numParams": {
             "emptyBinsMode": "ZEROS"
           },
-          "maxValues": 20,
-          "generateOthersCategory": true,
-          "oneTickPerBin": false,
-          "filters": [],
-          "isA": "dimension",
+          "oneTickPerBin": "NO",
           "possibleSorts": [
             {
-              "type": "NATURAL",
               "label": "Natural ordering",
-              "sortAscending": true
+              "sortAscending": true,
+              "type": "NATURAL"
             },
             {
-              "type": "AGGREGATION",
+              "label": "Count of records, descending",
               "measureIdx": 0,
-              "label": "Count of records, descending"
+              "type": "AGGREGATION"
             },
             {
-              "type": "AGGREGATION",
-              "measureIdx": 0,
               "label": "Count of records, ascending",
-              "sortAscending": true
+              "measureIdx": 0,
+              "sortAscending": true,
+              "type": "AGGREGATION"
             }
           ],
           "sort": {
-            "type": "AGGREGATION",
+            "label": "Count of records, descending",
             "measureIdx": 0,
-            "label": "Count of records, descending"
-          }
+            "type": "AGGREGATION"
+          },
+          "type": "ALPHANUM"
         }
       ],
       "genericDimension1": [
         {
           "column": "High_Revenue",
-          "type": "ALPHANUM",
+          "filters": [],
+          "generateOthersCategory": true,
+          "isA": "dimension",
+          "maxValues": 20,
           "numParams": {
             "emptyBinsMode": "ZEROS"
           },
-          "maxValues": 20,
-          "generateOthersCategory": true,
-          "oneTickPerBin": false,
-          "filters": [],
-          "isA": "dimension",
+          "oneTickPerBin": "NO",
           "possibleSorts": [
             {
-              "type": "NATURAL",
               "label": "Natural ordering",
-              "sortAscending": true
+              "sortAscending": true,
+              "type": "NATURAL"
             },
             {
-              "type": "AGGREGATION",
+              "label": "Count of records, descending",
               "measureIdx": 0,
-              "label": "Count of records, descending"
+              "type": "AGGREGATION"
             },
             {
-              "type": "AGGREGATION",
-              "measureIdx": 0,
               "label": "Count of records, ascending",
-              "sortAscending": true
+              "measureIdx": 0,
+              "sortAscending": true,
+              "type": "AGGREGATION"
             }
           ],
           "sort": {
-            "type": "AGGREGATION",
+            "label": "Count of records, descending",
             "measureIdx": 0,
-            "label": "Count of records, descending"
-          }
+            "type": "AGGREGATION"
+          },
+          "type": "ALPHANUM"
         }
       ],
-      "facetDimension": [],
-      "animationDimension": [],
       "genericMeasures": [
         {
-          "function": "COUNT",
-          "type": "NUMERICAL",
-          "displayed": true,
-          "isA": "measure",
+          "computeMode": "NORMAL",
+          "computeModeDim": 0,
           "displayAxis": "axis1",
           "displayType": "column",
-          "computeMode": "NORMAL",
-          "computeModeDim": 0
+          "displayed": true,
+          "function": "COUNT",
+          "isA": "measure",
+          "type": "NUMERICAL"
         }
       ],
-      "xDimension": [],
-      "yDimension": [],
-      "uaXDimension": [],
-      "uaYDimension": [],
-      "uaSize": [],
-      "uaShape": [],
-      "uaColor": [],
-      "uaTooltip": [],
-      "groupDimension": [],
-      "xMeasure": [],
-      "yMeasure": [],
-      "colorMeasure": [],
-      "sizeMeasure": [],
       "geometry": [],
-      "tooltipMeasures": [],
-      "boxplotBreakdownDim": [],
-      "boxplotValue": [],
-      "filters": [],
-      "axis1LogScale": false,
-      "axis2LogScale": false,
-      "includeZero": true,
-      "smoothing": true,
-      "showLegend": true,
-      "showXAxis": false,
-      "showInChartValues": false,
-      "showInChartLabels": true,
-      "strokeWidth": 1,
-      "fillOpacity": 0.6,
-      "showXAxisLabel": true,
-      "showYAxisLabel": true,
-      "yAxisLabel": "Number of customers",
-      "hexbinRadius": 20,
+      "groupDimension": [],
       "hexbinNumber": 20,
+      "hexbinRadius": 20,
       "hexbinRadiusMode": "NUM_HEXAGONS",
-      "chartHeight": 200,
-      "singleXAxis": true,
+      "includeZero": true,
+      "legendPlacement": "OUTER_RIGHT",
+      "mapGridOptions": {
+        "gridLatDeg": 0.5,
+        "gridLonDeg": 0.5
+      },
+      "mapOptions": {
+        "lockSquareGrid": false,
+        "tilesLayer": "cartodb-positron"
+      },
       "multiTooltips": false,
-      "animationFrameDuration": 3000,
-      "animationRepeat": true,
-      "colorOptions": {
-        "singleColor": "#2678B1",
-        "transparency": 0.75,
-        "colorPalette": "default",
-        "ccScaleMode": "NORMAL",
-        "customPalette": {
-          "id": "__dku_custom__",
-          "name": "Custom Palette",
-          "colors": [],
-          "values": [],
-          "fixedValues": false
-        },
-        "paletteType": "CONTINUOUS",
-        "quantizationMode": "NONE",
-        "numQuantizeSteps": 5,
-        "paletteMiddleValue": 0.0
-      },
-      "bubblesOptions": {
-        "defaultRadius": 5.0,
-        "singleShape": "FILLED_CIRCLE"
-      },
-      "computeMode": "NORMAL",
-      "xAxisMode": "NORMAL",
-      "yAxisMode": "NORMAL",
+      "name": "High revenue customers by country",
       "pieOptions": {
         "donutHoleSize": 54.0
       },
@@ -188,42 +162,84 @@
         "equalScales": false,
         "identityLine": false
       },
-      "mapOptions": {
-        "tilesLayer": "cartodb-positron",
-        "lockSquareGrid": false
-      },
-      "mapGridOptions": {
-        "gridLonDeg": 0.5,
-        "gridLatDeg": 0.5
-      },
-      "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAAoCAYAAACiu5n/AAABh0lEQVRoQ2NkGGGAEZd/5cu37Kc0LPoDTCg1gur6cXpYrnzLDkpt6/c3ptQIquunSgwjx2SQpYQj1V1JRQOJ9jC25DnYPYctnEY9DAsVWKE1lJIrMSmfYAyPepiYYBzEanDGsELZ1gyQu3sCDcHOD7GUmjGI/UG004hO0kOxRCa7lH7Y6TOo61aio5eBgYFgDIMMGzEehpXQwyU5gyIPZwyr5G5jn+SpCk4tXl6qP0lJNoNZLcEkDYrlERHDoJYWNxvr9xYvfc5RDw/mNEvAbXiT9HBLzngLLbnyLbtAHg62lHAbwhGK4XS8MQzKw9ea3b1GjIdHVJIGldKjHh4GaXu0lEYe4hlRSXrdiac2QRbSR4ZBKkbxAs4kve74i/3DqUkJ8zXePDyc+sGjHkbPqyMuSa869kolzErszogptEAtrRGVh0dckh5xHiZ1BUCGjcZDdREeefQ8P9jqcnz18D5SCqwMG41HaiI8cuh6gi0lnEgxh9ZqcXqY1hYPlPmjHh6okKeXvQBvBpNXpM76uAAAAABJRU5ErkJggg\u003d\u003d",
-      "disableSafetyLimits": false,
+      "showInChartLabels": true,
+      "showInChartValues": false,
+      "showLegend": true,
+      "showXAxis": false,
+      "showXAxisLabel": true,
+      "showYAxisLabel": true,
+      "singleXAxis": true,
+      "sizeMeasure": [],
+      "smoothing": true,
+      "strokeWidth": 1,
+      "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAAoCAYAAACiu5n/AAABh0lEQVRoQ2NkGGGAEZd/5cu37Kc0LPoDTCg1gur6cXpYrnzLDkpt6/c3ptQIquunSgwjx2SQpYQj1V1JRQOJ9jC25DnYPYctnEY9DAsVWKE1lJIrMSmfYAyPepiYYBzEanDGsELZ1gyQu3sCDcHOD7GUmjGI/UG004hO0kOxRCa7lH7Y6TOo61aio5eBgYFgDIMMGzEehpXQwyU5gyIPZwyr5G5jn+SpCk4tXl6qP0lJNoNZLcEkDYrlERHDoJYWNxvr9xYvfc5RDw/mNEvAbXiT9HBLzngLLbnyLbtAHg62lHAbwhGK4XS8MQzKw9ea3b1GjIdHVJIGldKjHh4GaXu0lEYe4hlRSXrdiac2QRbSR4ZBKkbxAs4kve74i/3DqUkJ8zXePDyc+sGjHkbPqyMuSa869kolzErszogptEAtrRGVh0dckh5xHiZ1BUCGjcZDdREeefQ8P9jqcnz18D5SCqwMG41HaiI8cuh6gi0lnEgxh9ZqcXqY1hYPlPmjHh6okKeXvQBvBpNXpM76uAAAAABJRU5ErkJggg==",
+      "tooltipMeasures": [],
+      "type": "stacked_bars",
+      "uaColor": [],
+      "uaShape": [],
+      "uaSize": [],
+      "uaTooltip": [],
+      "uaXDimension": [],
+      "uaYDimension": [],
       "useLiveProcessingIfAvailable": true,
-      "legendPlacement": "OUTER_RIGHT"
+      "userEditedName": true,
+      "valuesInChartDisplayOptions": {
+        "displayMode": "VALUES",
+        "displayValues": false
+      },
+      "variant": "normal",
+      "xAxisFormatting": {
+        "displayAxis": false,
+        "isLogScale": false,
+        "showAxisTitle": true
+      },
+      "xAxisMode": "NORMAL",
+      "xDimension": [],
+      "xMeasure": [],
+      "yAxesFormatting": [
+        {
+          "axisTitle": "Number of customers",
+          "isLogScale": false,
+          "showAxisTitle": true
+        }
+      ],
+      "yAxisLabel": "Number of customers",
+      "yAxisMode": "NORMAL",
+      "yDimension": [],
+      "yMeasure": []
     },
-    "maxDataBytes": 157286400
-  },
-  "owner": "clee",
-  "listed": false,
-  "name": "High revenue customers by country on customer_data_clean_python",
-  "dashboardCreationId": "IocGMSt",
-  "versionTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "clee"
-    },
-    "lastModifiedOn": 1590099745292
-  },
-  "creationTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "clee"
-    },
-    "lastModifiedOn": 1590099745292
+    "engineType": "LINO",
+    "maxDataBytes": 157286400,
+    "refreshableSelection": {
+      "_refreshTrigger": 0,
+      "autoRefreshSample": false,
+      "selection": {
+        "filter": {
+          "distinct": false,
+          "enabled": false
+        },
+        "latestPartitionsN": 1,
+        "maxReadUncompressedBytes": -1,
+        "maxRecords": 100000,
+        "ordering": {
+          "enabled": false,
+          "rules": []
+        },
+        "partitionSelectionMethod": "ALL",
+        "samplingMethod": "HEAD_SEQUENTIAL",
+        "targetRatio": 0.02,
+        "useMemTable": false,
+        "withinFirstN": -1
+      }
+    }
   },
   "tags": [],
-  "customFields": {},
-  "checklists": {
-    "checklists": []
+  "type": "chart",
+  "versionTag": {
+    "lastModifiedBy": {
+      "login": "clee"
+    },
+    "lastModifiedOn": 1590099745292,
+    "versionNumber": 0
   }
 }

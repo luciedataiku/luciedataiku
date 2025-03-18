@@ -1,121 +1,96 @@
 {
-  "type": "chart",
+  "checklists": {
+    "checklists": []
+  },
+  "creationTag": {
+    "lastModifiedBy": {
+      "login": "jposada"
+    },
+    "lastModifiedOn": 1600905083214,
+    "versionNumber": 0
+  },
+  "customFields": {},
+  "dashboardCreationId": "5ECihBX",
+  "listed": false,
+  "name": "New chart on customer_data_clean",
+  "owner": "jposada",
   "params": {
     "datasetSmartName": "customer_data_clean",
-    "engineType": "LINO",
-    "refreshableSelection": {
-      "selection": {
-        "useMemTable": false,
-        "filter": {
-          "distinct": false,
-          "enabled": false
-        },
-        "partitionSelectionMethod": "ALL",
-        "latestPartitionsN": 1,
-        "ordering": {
-          "enabled": false,
-          "rules": []
-        },
-        "samplingMethod": "RANDOM_FIXED_RATIO",
-        "maxRecords": 100000,
-        "targetRatio": 0.5,
-        "withinFirstN": -1,
-        "maxReadUncompressedBytes": -1
-      },
-      "autoRefreshSample": false,
-      "_refreshTrigger": 0
-    },
     "def": {
-      "type": "admin_map",
-      "variant": "filled_map",
-      "name": "New chart",
-      "userEditedName": false,
-      "genericDimension0": [],
-      "genericDimension1": [],
-      "facetDimension": [],
       "animationDimension": [],
-      "genericMeasures": [],
-      "xDimension": [],
-      "yDimension": [],
-      "uaXDimension": [],
-      "uaYDimension": [],
-      "uaSize": [],
-      "uaShape": [],
-      "uaColor": [],
-      "uaTooltip": [],
-      "groupDimension": [],
-      "xMeasure": [],
-      "yMeasure": [],
-      "colorMeasure": [
-        {
-          "column": "price_first_item_purchased",
-          "function": "AVG",
-          "type": "NUMERICAL",
-          "displayed": true,
-          "isA": "measure",
-          "displayAxis": "axis1",
-          "displayType": "column",
-          "computeModeDim": 0
-        }
-      ],
-      "sizeMeasure": [],
-      "geometry": [
-        {
-          "column": "ip_geopoint",
-          "type": "GEOPOINT",
-          "treatAsAlphanum": false,
-          "isA": "ua",
-          "adminLevel": 2
-        }
-      ],
-      "tooltipMeasures": [],
-      "boxplotBreakdownDim": [],
-      "boxplotValue": [],
-      "filters": [],
-      "axis1LogScale": false,
-      "axis2LogScale": false,
-      "includeZero": true,
-      "smoothing": true,
-      "showLegend": true,
-      "showXAxis": false,
-      "showInChartValues": false,
-      "showInChartLabels": true,
-      "strokeWidth": 1,
-      "fillOpacity": 0.6,
-      "showXAxisLabel": true,
-      "showYAxisLabel": true,
-      "hexbinRadius": 20,
-      "hexbinNumber": 20,
-      "hexbinRadiusMode": "NUM_HEXAGONS",
-      "chartHeight": 200,
-      "singleXAxis": true,
-      "multiTooltips": false,
       "animationFrameDuration": 3000,
       "animationRepeat": true,
-      "colorOptions": {
-        "singleColor": "#2678B1",
-        "transparency": 0.75,
-        "colorPalette": "ryg1",
-        "ccScaleMode": "LOG",
-        "customPalette": {
-          "id": "__dku_custom__",
-          "name": "Custom Palette",
-          "colors": [],
-          "values": [],
-          "fixedValues": false
-        },
-        "paletteType": "CONTINUOUS",
-        "quantizationMode": "NONE",
-        "numQuantizeSteps": 5,
-        "paletteMiddleValue": 0.0
-      },
+      "axis1LogScale": false,
+      "axis2LogScale": false,
+      "boxplotBreakdownDim": [],
+      "boxplotValue": [],
       "bubblesOptions": {
         "defaultRadius": 5.0,
         "singleShape": "FILLED_CIRCLE"
       },
+      "chartHeight": 200,
+      "colorMeasure": [
+        {
+          "column": "price_first_item_purchased",
+          "computeModeDim": 0,
+          "displayAxis": "axis1",
+          "displayType": "column",
+          "displayed": true,
+          "function": "AVG",
+          "isA": "measure",
+          "type": "NUMERICAL"
+        }
+      ],
+      "colorOptions": {
+        "ccScaleMode": "LOG",
+        "colorPalette": "ryg1",
+        "customPalette": {
+          "colors": [],
+          "fixedValues": false,
+          "id": "__dku_custom__",
+          "name": "Custom Palette",
+          "values": []
+        },
+        "numQuantizeSteps": 5,
+        "paletteMiddleValue": 0.0,
+        "paletteType": "CONTINUOUS",
+        "quantizationMode": "NONE",
+        "singleColor": "#2678B1",
+        "transparency": 0.75
+      },
       "computeMode": "NORMAL",
-      "xAxisMode": "NORMAL",
-      "yAxisMode": "NORMAL",
+      "disableSafetyLimits": false,
+      "facetDimension": [],
+      "fillOpacity": 0.6,
+      "filters": [],
+      "genericDimension0": [],
+      "genericDimension1": [],
+      "genericMeasures": [],
+      "geometry": [
+        {
+          "adminLevel": 2,
+          "column": "ip_geopoint",
+          "isA": "ua",
+          "treatAsAlphanum": false,
+          "type": "GEOPOINT"
+        }
+      ],
+      "groupDimension": [],
+      "hexbinNumber": 20,
+      "hexbinRadius": 20,
+      "hexbinRadiusMode": "NUM_HEXAGONS",
+      "includeZero": true,
+      "legendPlacement": "OUTER_RIGHT",
+      "mapGridOptions": {
+        "gridLatDeg": 0.5,
+        "gridLonDeg": 0.5
+      },
+      "mapOptions": {
+        "lockSquareGrid": false,
+        "tilesLayer": "cartodb-positron"
+      },
+      "multiTooltips": false,
+      "name": "New chart",
       "pieOptions": {
         "donutHoleSize": 54.0
       },
@@ -123,41 +98,80 @@
         "equalScales": false,
         "identityLine": false
       },
-      "mapOptions": {
-        "tilesLayer": "cartodb-positron",
-        "lockSquareGrid": false
-      },
-      "mapGridOptions": {
-        "gridLonDeg": 0.5,
-        "gridLatDeg": 0.5
-      },
-      "disableSafetyLimits": false,
+      "showInChartLabels": true,
+      "showInChartValues": false,
+      "showLegend": true,
+      "showXAxis": false,
+      "showXAxisLabel": true,
+      "showYAxisLabel": true,
+      "singleXAxis": true,
+      "sizeMeasure": [],
+      "smoothing": true,
+      "strokeWidth": 1,
+      "tooltipMeasures": [],
+      "type": "admin_map",
+      "uaColor": [],
+      "uaShape": [],
+      "uaSize": [],
+      "uaTooltip": [],
+      "uaXDimension": [],
+      "uaYDimension": [],
       "useLiveProcessingIfAvailable": true,
-      "legendPlacement": "OUTER_RIGHT"
+      "userEditedName": false,
+      "valuesInChartDisplayOptions": {
+        "displayMode": "VALUES",
+        "displayValues": false
+      },
+      "variant": "filled_map",
+      "xAxisFormatting": {
+        "isLogScale": false,
+        "showAxisTitle": true
+      },
+      "xAxisMode": "NORMAL",
+      "xDimension": [],
+      "xMeasure": [],
+      "yAxesFormatting": [
+        {
+          "isLogScale": false,
+          "showAxisTitle": true
+        }
+      ],
+      "yAxisMode": "NORMAL",
+      "yDimension": [],
+      "yMeasure": []
     },
-    "maxDataBytes": 157286400
-  },
-  "owner": "jposada",
-  "listed": false,
-  "name": "New chart on customer_data_clean",
-  "dashboardCreationId": "5ECihBX",
-  "versionTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "jposada"
-    },
-    "lastModifiedOn": 1600905083214
-  },
-  "creationTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "jposada"
-    },
-    "lastModifiedOn": 1600905083214
+    "engineType": "LINO",
+    "maxDataBytes": 157286400,
+    "refreshableSelection": {
+      "_refreshTrigger": 0,
+      "autoRefreshSample": false,
+      "selection": {
+        "filter": {
+          "distinct": false,
+          "enabled": false
+        },
+        "latestPartitionsN": 1,
+        "maxReadUncompressedBytes": -1,
+        "maxRecords": 100000,
+        "ordering": {
+          "enabled": false,
+          "rules": []
+        },
+        "partitionSelectionMethod": "ALL",
+        "samplingMethod": "RANDOM_FIXED_RATIO",
+        "targetRatio": 0.5,
+        "useMemTable": false,
+        "withinFirstN": -1
+      }
+    }
   },
   "tags": [],
-  "customFields": {},
-  "checklists": {
-    "checklists": []
+  "type": "chart",
+  "versionTag": {
+    "lastModifiedBy": {
+      "login": "jposada"
+    },
+    "lastModifiedOn": 1600905083214,
+    "versionNumber": 0
   }
 }

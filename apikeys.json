@@ -69,6 +69,7 @@
     ],
     "projectPrivileges": {
       "admin": false,
+      "editPermissions": false,
       "readProjectContent": false,
       "writeProjectContent": false,
       "exportDatasetsData": false,
@@ -83,8 +84,9 @@
       "manageAdditionalDashboardUsers": false,
       "executeApp": false
     },
+    "expiresOn": 0,
     "id": "0o6c9UeTjBQCRdng",
-    "key": "WcQXtmQhIYK5OVCLnk54o98057qfgReH",
+    "key": "dkuaps-IZC0s61DP07fikAh9j34qogWmVVviSKi",
     "label": "Key for Web app Interactive Scoring(Bg1zzPq)",
     "createdOn": 1557149612906
   },
@@ -102,6 +104,7 @@
     ],
     "projectPrivileges": {
       "admin": false,
+      "editPermissions": false,
       "readProjectContent": false,
       "writeProjectContent": false,
       "exportDatasetsData": false,
@@ -117,8 +120,9 @@
       "executeApp": false
     },
     "onBehalf": "8yEpcWE",
+    "expiresOn": 0,
     "id": "DwAU3dTjMcoHuAAK",
-    "key": "AtpojijgZCUms91b8Bbno8Fz4hXfWCd1",
+    "key": "dkuaps-NZ0ytA9XqNccsI0dGNZUlYdrZB0zCiSX",
     "label": "Key for Web app jp_clv(8yEpcWE)",
     "createdOn": 1583957352835
   }

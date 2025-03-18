@@ -9,6 +9,8 @@
     },
     "nbProcesses": 1,
     "serveLocally": true,
+    "backendAPIAccessEnabled": false,
+    "runAs": "admin",
     "infra": {
       "containerSelection": {
         "containerMode": "INHERIT"
@@ -20,6 +22,7 @@
       },
       "scaling": {
         "initialReplicas": 1,
+        "progressDeadlineSeconds": 600,
         "hpa": false,
         "hpaTargetCPUPercent": 0,
         "hpaMetrics": [],
@@ -27,19 +30,14 @@
         "hpaMaxPods": 0,
         "hpaAnnotations": []
       },
-      "deploymentModifier": {}
+      "deploymentModifier": {
+        "config": {}
+      }
     },
     "forceAuthentication": false
   },
   "config": {},
   "name": "Customer Lifetime Value Interactive Dash App",
-  "versionTag": {
-    "versionNumber": 24,
-    "lastModifiedBy": {
-      "login": "admin"
-    },
-    "lastModifiedOn": 1649161295715
-  },
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {

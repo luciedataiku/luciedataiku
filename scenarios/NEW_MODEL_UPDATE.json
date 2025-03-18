@@ -2,6 +2,7 @@
   "type": "step_based",
   "name": "New_Model_Update",
   "active": false,
+  "runAsUser": "admin",
   "checklists": {
     "checklists": []
   },
@@ -19,6 +20,8 @@
         "id": "build_0_true_d_crm_last_year_d_web_last_year_d_last_year_join_d_customer_data_clean_d_customer_data_clean_python",
         "type": "build_flowitem",
         "name": "Build_Datasets",
+        "enabled": true,
+        "alwaysShowComment": false,
         "runConditionType": "RUN_IF_STATUS_MATCH",
         "runConditionStatuses": [
           "SUCCESS",
@@ -58,6 +61,8 @@
         "id": "build_0_true_m_BewWAbqD_d_new_customers_scored",
         "type": "build_flowitem",
         "name": "Build Model",
+        "enabled": true,
+        "alwaysShowComment": false,
         "runConditionType": "RUN_IF_STATUS_MATCH",
         "runConditionStatuses": [
           "SUCCESS",
@@ -87,6 +92,8 @@
         "id": "check_false_m_2hfV29H6",
         "type": "check_dataset",
         "name": "Run Checks on Model",
+        "enabled": true,
+        "alwaysShowComment": false,
         "runConditionType": "RUN_IF_STATUS_MATCH",
         "runConditionStatuses": [
           "SUCCESS",
@@ -114,6 +121,8 @@
         "id": "check_consistency",
         "type": "check_consistency",
         "name": "Step #4",
+        "enabled": true,
+        "alwaysShowComment": false,
         "runConditionType": "RUN_IF_STATUS_MATCH",
         "runConditionStatuses": [
           "SUCCESS",
@@ -132,12 +141,13 @@
         "id": "package BSC_API_1",
         "type": "prepare_lambda_package",
         "name": "AP_CLV_Model-on-dssdemo-api-infra",
-        "runConditionType": "DISABLED",
+        "enabled": false,
+        "alwaysShowComment": false,
+        "runConditionType": "RUN_IF_STATUS_MATCH",
         "runConditionStatuses": [
           "SUCCESS",
           "WARNING"
         ],
-        "runConditionExpression": "",
         "resetScenarioStatus": false,
         "delayBetweenRetries": 10,
         "maxRetriesOnFail": 0,
@@ -154,16 +164,18 @@
         "id": "deploy BSC_API_1",
         "type": "update_apideployer_deployment",
         "name": "AP_CLV_Model",
-        "runConditionType": "DISABLED",
+        "enabled": false,
+        "alwaysShowComment": false,
+        "runConditionType": "RUN_IF_STATUS_MATCH",
         "runConditionStatuses": [
           "SUCCESS",
           "WARNING"
         ],
-        "runConditionExpression": "",
         "resetScenarioStatus": false,
         "delayBetweenRetries": 10,
         "maxRetriesOnFail": 0,
         "params": {
+          "isFullUpdate": false,
           "deploymentId": "AP_CLV_Model-on-dssdemo-api-infra",
           "newVersionId": "${api_version}"
         }
@@ -172,6 +184,8 @@
         "id": "build_0_true_e_F5lDhVmk",
         "type": "build_flowitem",
         "name": "Eval Store",
+        "enabled": true,
+        "alwaysShowComment": false,
         "runConditionType": "RUN_IF_STATUS_MATCH",
         "runConditionStatuses": [
           "SUCCESS",
@@ -201,6 +215,8 @@
         "id": "check_false_e_F5lDhVmk",
         "type": "check_dataset",
         "name": "Eval Store",
+        "enabled": true,
+        "alwaysShowComment": false,
         "runConditionType": "RUN_IF_STATUS_MATCH",
         "runConditionStatuses": [
           "SUCCESS",
@@ -227,5 +243,6 @@
     ]
   },
   "automationLocal": false,
-  "customFields": {}
+  "customFields": {},
+  "markedAsTest": false
 }

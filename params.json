@@ -110,64 +110,15 @@
     "objects": [
       {
         "type": "DATASET",
-        "localName": "web_last_year_sql",
-        "quickSharingEnabled": false,
-        "rules": [
-          {
-            "targetProject": "TEST_COPY_SUBFLOW",
-            "appearOnFlow": true
-          },
-          {
-            "targetProject": "SQL_JOIN_CUSTOMER",
-            "appearOnFlow": true
-          },
-          {
-            "targetProject": "PAT_PROJECT",
-            "appearOnFlow": true
-          },
-          {
-            "targetProject": "CLV_OUTPUT",
-            "appearOnFlow": true
-          },
-          {
-            "targetProject": "CAMILO",
-            "appearOnFlow": true
-          },
-          {
-            "targetProject": "COPYOFCAMILO_CATALINA_ADD",
-            "appearOnFlow": true
-          }
-        ]
-      },
-      {
-        "type": "DATASET",
         "localName": "customer_data_clean_python",
         "quickSharingEnabled": true,
-        "rules": [
-          {
-            "targetProject": "SALES_DATA_SCORE",
-            "appearOnFlow": true
-          },
-          {
-            "targetProject": "CLVTEST",
-            "appearOnFlow": true
-          },
-          {
-            "targetProject": "MIKEWSANDBOX",
-            "appearOnFlow": true
-          }
-        ]
+        "rules": []
       },
       {
         "type": "SAVED_MODEL",
         "localName": "2hfV29H6",
         "quickSharingEnabled": true,
-        "rules": [
-          {
-            "targetProject": "CLV_TEST",
-            "appearOnFlow": true
-          }
-        ]
+        "rules": []
       }
     ]
   },
@@ -455,7 +406,8 @@
     "Data Preparation:Data Cleansing",
     "Analyst",
     "Data Scientist",
-    "imported"
+    "imported",
+    "duplicated"
   ],
   "customFields": {
     "gdpr_forbid_dataset_export": false,

@@ -1,149 +1,124 @@
 {
-  "type": "chart",
+  "checklists": {
+    "checklists": []
+  },
+  "creationTag": {
+    "lastModifiedBy": {
+      "login": "rshipchandler"
+    },
+    "lastModifiedOn": 1571247495974,
+    "versionNumber": 0
+  },
+  "customFields": {},
+  "dashboardCreationId": "6ZEjGHH",
+  "listed": false,
+  "name": "Count by Country on last_year_join",
+  "owner": "rshipchandler",
   "params": {
     "datasetSmartName": "last_year_join",
-    "engineType": "LINO",
-    "refreshableSelection": {
-      "selection": {
-        "useMemTable": false,
-        "filter": {
-          "distinct": false,
-          "enabled": false
-        },
-        "partitionSelectionMethod": "ALL",
-        "latestPartitionsN": 1,
-        "ordering": {
-          "enabled": false,
-          "rules": []
-        },
-        "samplingMethod": "RANDOM_FIXED_NB",
-        "maxRecords": 100000,
-        "targetRatio": 1.0,
-        "withinFirstN": -1,
-        "maxReadUncompressedBytes": -1
-      },
-      "autoRefreshSample": false,
-      "_refreshTrigger": 0
-    },
     "def": {
-      "type": "grouped_columns",
-      "variant": "normal",
-      "name": "Count by Country",
-      "userEditedName": false,
-      "genericDimension0": [
-        {
-          "column": "Country",
-          "type": "ALPHANUM",
-          "numParams": {
-            "emptyBinsMode": "ZEROS"
-          },
-          "maxValues": 20,
-          "generateOthersCategory": true,
-          "oneTickPerBin": false,
-          "filters": [],
-          "isA": "dimension",
-          "possibleSorts": [
-            {
-              "type": "NATURAL",
-              "label": "Natural ordering",
-              "sortAscending": true
-            },
-            {
-              "type": "AGGREGATION",
-              "measureIdx": 0,
-              "label": "Count of records, descending"
-            },
-            {
-              "type": "AGGREGATION",
-              "measureIdx": 0,
-              "label": "Count of records, ascending",
-              "sortAscending": true
-            }
-          ],
-          "sort": {
-            "type": "AGGREGATION",
-            "measureIdx": 0,
-            "label": "Count of records, descending"
-          }
-        }
-      ],
-      "genericDimension1": [],
-      "facetDimension": [],
       "animationDimension": [],
-      "genericMeasures": [
-        {
-          "function": "COUNT",
-          "type": "NUMERICAL",
-          "displayed": true,
-          "isA": "measure",
-          "displayAxis": "axis1",
-          "displayType": "column",
-          "computeMode": "NORMAL",
-          "computeModeDim": 0
-        }
-      ],
-      "xDimension": [],
-      "yDimension": [],
-      "uaXDimension": [],
-      "uaYDimension": [],
-      "uaSize": [],
-      "uaShape": [],
-      "uaColor": [],
-      "uaTooltip": [],
-      "groupDimension": [],
-      "xMeasure": [],
-      "yMeasure": [],
-      "colorMeasure": [],
-      "sizeMeasure": [],
-      "geometry": [],
-      "tooltipMeasures": [],
-      "boxplotBreakdownDim": [],
-      "boxplotValue": [],
-      "filters": [],
-      "axis1LogScale": false,
-      "axis2LogScale": false,
-      "includeZero": true,
-      "smoothing": true,
-      "showLegend": true,
-      "showXAxis": false,
-      "showInChartValues": false,
-      "showInChartLabels": true,
-      "strokeWidth": 1,
-      "fillOpacity": 0.6,
-      "showXAxisLabel": true,
-      "showYAxisLabel": true,
-      "hexbinRadius": 20,
-      "hexbinNumber": 20,
-      "hexbinRadiusMode": "NUM_HEXAGONS",
-      "chartHeight": 200,
-      "singleXAxis": true,
-      "multiTooltips": false,
       "animationFrameDuration": 3000,
       "animationRepeat": true,
-      "colorOptions": {
-        "singleColor": "#2678B1",
-        "transparency": 0.75,
-        "colorPalette": "default",
-        "ccScaleMode": "NORMAL",
-        "customPalette": {
-          "id": "__dku_custom__",
-          "name": "Custom Palette",
-          "colors": [],
-          "values": [],
-          "fixedValues": false
-        },
-        "paletteType": "CONTINUOUS",
-        "quantizationMode": "NONE",
-        "numQuantizeSteps": 5,
-        "paletteMiddleValue": 0.0
-      },
+      "axis1LogScale": false,
+      "axis2LogScale": false,
+      "boxplotBreakdownDim": [],
+      "boxplotValue": [],
       "bubblesOptions": {
         "defaultRadius": 5.0,
         "singleShape": "FILLED_CIRCLE"
       },
+      "chartHeight": 200,
+      "colorMeasure": [],
+      "colorOptions": {
+        "ccScaleMode": "NORMAL",
+        "colorPalette": "default",
+        "customPalette": {
+          "colors": [],
+          "fixedValues": false,
+          "id": "__dku_custom__",
+          "name": "Custom Palette",
+          "values": []
+        },
+        "numQuantizeSteps": 5,
+        "paletteMiddleValue": 0.0,
+        "paletteType": "CONTINUOUS",
+        "quantizationMode": "NONE",
+        "singleColor": "#2678B1",
+        "transparency": 0.75
+      },
       "computeMode": "NORMAL",
-      "xAxisMode": "NORMAL",
-      "yAxisMode": "NORMAL",
+      "disableSafetyLimits": false,
+      "facetDimension": [],
+      "fillOpacity": 0.6,
+      "filters": [],
+      "genericDimension0": [
+        {
+          "column": "Country",
+          "filters": [],
+          "generateOthersCategory": true,
+          "isA": "dimension",
+          "maxValues": 20,
+          "numParams": {
+            "emptyBinsMode": "ZEROS"
+          },
+          "oneTickPerBin": "NO",
+          "possibleSorts": [
+            {
+              "label": "Natural ordering",
+              "sortAscending": true,
+              "type": "NATURAL"
+            },
+            {
+              "label": "Count of records, descending",
+              "measureIdx": 0,
+              "type": "AGGREGATION"
+            },
+            {
+              "label": "Count of records, ascending",
+              "measureIdx": 0,
+              "sortAscending": true,
+              "type": "AGGREGATION"
+            }
+          ],
+          "sort": {
+            "label": "Count of records, descending",
+            "measureIdx": 0,
+            "type": "AGGREGATION"
+          },
+          "type": "ALPHANUM"
+        }
+      ],
+      "genericDimension1": [],
+      "genericMeasures": [
+        {
+          "computeMode": "NORMAL",
+          "computeModeDim": 0,
+          "displayAxis": "axis1",
+          "displayType": "column",
+          "displayed": true,
+          "function": "COUNT",
+          "isA": "measure",
+          "type": "NUMERICAL"
+        }
+      ],
+      "geometry": [],
+      "groupDimension": [],
+      "hexbinNumber": 20,
+      "hexbinRadius": 20,
+      "hexbinRadiusMode": "NUM_HEXAGONS",
+      "includeZero": true,
+      "legendPlacement": "OUTER_RIGHT",
+      "mapGridOptions": {
+        "gridLatDeg": 0.6,
+        "gridLonDeg": 0.6
+      },
+      "mapOptions": {
+        "lockSquareGrid": false,
+        "tilesLayer": "cartodb-positron"
+      },
+      "multiTooltips": false,
+      "name": "Count by Country",
       "pieOptions": {
         "donutHoleSize": 54.0
       },
@@ -151,42 +126,81 @@
         "equalScales": false,
         "identityLine": false
       },
-      "mapOptions": {
-        "tilesLayer": "cartodb-positron",
-        "lockSquareGrid": false
-      },
-      "mapGridOptions": {
-        "gridLonDeg": 0.6,
-        "gridLatDeg": 0.6
-      },
-      "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAAoCAYAAACiu5n/AAABA0lEQVRoQ+2YsQ3CMBBF/zEIsAolIh0swAhUKaiRSMUILAAd1KwCTEHFISMZWSESudDkkp8minxW/O7fP1sW9OyRKt5hft4LdBzGbkU26VJOCBzUpMIdqmmWNEuaXdq3oelhepgepoddZYBNi02LTcuVZb8WSw/Tw/SwPw+P8tMl3s/1wsMELhdpeokXxzxf15oUJrC/noXGCqcTPXETuG7TipmK8fKUlQ509/4WeXz8vp1N21QBfytcCVybUA6ALkK4AtfwvhfZsvb0BoGtAU53gHL1QPUIkbmRbw1gk84J2+lPYONPXIVXHi1dERgXS2BjwtyFU2F3khkXTIWNCXMX/gL9RfYpHH0nkQAAAABJRU5ErkJggg\u003d\u003d",
-      "disableSafetyLimits": false,
+      "showInChartLabels": true,
+      "showInChartValues": false,
+      "showLegend": true,
+      "showXAxis": false,
+      "showXAxisLabel": true,
+      "showYAxisLabel": true,
+      "singleXAxis": true,
+      "sizeMeasure": [],
+      "smoothing": true,
+      "strokeWidth": 1,
+      "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAAoCAYAAACiu5n/AAABA0lEQVRoQ+2YsQ3CMBBF/zEIsAolIh0swAhUKaiRSMUILAAd1KwCTEHFISMZWSESudDkkp8minxW/O7fP1sW9OyRKt5hft4LdBzGbkU26VJOCBzUpMIdqmmWNEuaXdq3oelhepgepoddZYBNi02LTcuVZb8WSw/Tw/SwPw+P8tMl3s/1wsMELhdpeokXxzxf15oUJrC/noXGCqcTPXETuG7TipmK8fKUlQ509/4WeXz8vp1N21QBfytcCVybUA6ALkK4AtfwvhfZsvb0BoGtAU53gHL1QPUIkbmRbw1gk84J2+lPYONPXIVXHi1dERgXS2BjwtyFU2F3khkXTIWNCXMX/gL9RfYpHH0nkQAAAABJRU5ErkJggg==",
+      "tooltipMeasures": [],
+      "type": "grouped_columns",
+      "uaColor": [],
+      "uaShape": [],
+      "uaSize": [],
+      "uaTooltip": [],
+      "uaXDimension": [],
+      "uaYDimension": [],
       "useLiveProcessingIfAvailable": true,
-      "legendPlacement": "OUTER_RIGHT"
+      "userEditedName": false,
+      "valuesInChartDisplayOptions": {
+        "displayMode": "VALUES",
+        "displayValues": false
+      },
+      "variant": "normal",
+      "xAxisFormatting": {
+        "isLogScale": false,
+        "showAxisTitle": true
+      },
+      "xAxisMode": "NORMAL",
+      "xDimension": [],
+      "xMeasure": [],
+      "yAxesFormatting": [
+        {
+          "isLogScale": false,
+          "showAxisTitle": true
+        }
+      ],
+      "yAxisMode": "NORMAL",
+      "yDimension": [],
+      "yMeasure": []
     },
-    "maxDataBytes": 157286400
-  },
-  "owner": "rshipchandler",
-  "listed": false,
-  "name": "Count by Country on last_year_join",
-  "dashboardCreationId": "6ZEjGHH",
-  "versionTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "rshipchandler"
-    },
-    "lastModifiedOn": 1571247495974
-  },
-  "creationTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "rshipchandler"
-    },
-    "lastModifiedOn": 1571247495974
+    "engineType": "LINO",
+    "maxDataBytes": 157286400,
+    "refreshableSelection": {
+      "_refreshTrigger": 0,
+      "autoRefreshSample": false,
+      "selection": {
+        "filter": {
+          "distinct": false,
+          "enabled": false
+        },
+        "latestPartitionsN": 1,
+        "maxReadUncompressedBytes": -1,
+        "maxRecords": 100000,
+        "ordering": {
+          "enabled": false,
+          "rules": []
+        },
+        "partitionSelectionMethod": "ALL",
+        "samplingMethod": "RANDOM_FIXED_NB",
+        "targetRatio": 1.0,
+        "useMemTable": false,
+        "withinFirstN": -1
+      }
+    }
   },
   "tags": [],
-  "customFields": {},
-  "checklists": {
-    "checklists": []
+  "type": "chart",
+  "versionTag": {
+    "lastModifiedBy": {
+      "login": "rshipchandler"
+    },
+    "lastModifiedOn": 1571247495974,
+    "versionNumber": 0
   }
 }

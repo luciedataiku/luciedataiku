@@ -1,431 +1,273 @@
 {
-  "script": {
-    "steps": [],
-    "maxProcessedMemTableBytes": -1,
-    "fullSampleStatistics": {
-      "engineConfig": {
-        "padRunsWithMetrics": false,
-        "hive": {
-          "active": true,
-          "extraConf": []
-        },
-        "basic": {},
-        "dss": {
-          "active": true,
-          "selection": {
-            "useMemTable": false,
-            "filter": {
-              "distinct": false,
-              "enabled": false
-            },
-            "partitionSelectionMethod": "ALL",
-            "latestPartitionsN": 1,
-            "ordering": {
-              "enabled": false,
-              "rules": []
-            },
-            "samplingMethod": "FULL",
-            "maxRecords": -1,
-            "targetRatio": 0.02,
-            "withinFirstN": -1,
-            "maxReadUncompressedBytes": -1
-          }
-        },
-        "sql": {
-          "active": true
-        },
-        "impala": {
-          "active": true
-        },
-        "spark": {
-          "active": true,
-          "extraConf": []
-        },
-        "python": {}
-      },
-      "basic": true,
-      "countDistinct": true,
-      "advanced": true,
-      "percentile": false,
-      "validity": false,
-      "updateOnAnalyzeBoxOpen": false,
-      "computeCostFreeMetrics": false,
-      "numberTopValues": 10
-    },
-    "columnsSelection": {
-      "mode": "ALL"
-    },
-    "columnWidthsByName": {
-      "customer_id": 134,
-      "ip": 120,
-      "ip_geopoint": 190,
-      "Country": 127,
-      "pages_visited": 113,
-      "campaign": 100,
-      "GDP_per_cap": 100,
-      "age": 100,
-      "price_first_item_purchased": 210,
-      "gender": 100,
-      "revenue": 100,
-      "Tier_Rev": 106,
-      "High_Revenue": 105
-    },
-    "coloring": {
-      "scheme": "MEANING_AND_STATUS",
-      "individualColumns": [],
-      "valueColoringMode": "HASH"
-    },
-    "sorting": [],
-    "analysisColumnData": {},
-    "explorationSampling": {
-      "selection": {
-        "maxRecordsForDisplay": -1,
-        "maxStoredBytes": 104857600,
-        "timeout": -1,
-        "filter": {
-          "distinct": false,
-          "enabled": false
-        },
-        "partitionSelectionMethod": "ALL",
-        "latestPartitionsN": 1,
-        "ordering": {
-          "enabled": false,
-          "rules": []
-        },
-        "samplingMethod": "HEAD_SEQUENTIAL",
-        "maxRecords": 100000,
-        "targetRatio": 0.5,
-        "withinFirstN": -1,
-        "maxReadUncompressedBytes": -1
-      },
-      "autoRefreshSample": false,
-      "_refreshTrigger": 8
-    },
-    "vizSampling": {
-      "selection": {
-        "useMemTable": false,
-        "filter": {
-          "distinct": false,
-          "enabled": false
-        },
-        "partitionSelectionMethod": "ALL",
-        "latestPartitionsN": 1,
-        "ordering": {
-          "enabled": false,
-          "rules": []
-        },
-        "samplingMethod": "FULL",
-        "maxRecords": -1,
-        "targetRatio": 0.02,
-        "withinFirstN": -1,
-        "maxReadUncompressedBytes": -1
-      },
-      "autoRefreshSample": false,
-      "_refreshTrigger": 0
-    },
-    "exploreUIParams": {
-      "autoRefresh": true
-    },
-    "globalSearchQuery": "",
-    "explorationFilters": [],
-    "previewMode": "ALL_ROWS"
-  },
   "charts": [
     {
       "copySelectionFromScript": true,
-      "engineType": "LINO",
       "def": {
-        "type": "grouped_columns",
-        "variant": "normal",
-        "name": "Avg. of revenue by GDP_per_cap and campaign",
-        "userEditedName": true,
+        "animationDimension": [],
+        "animationFrameDuration": 3000,
+        "animationRepeat": true,
+        "axis1LogScale": false,
+        "axis2LogScale": false,
+        "boxplotBreakdownDim": [],
+        "boxplotValue": [],
+        "bubblesOptions": {
+          "defaultRadius": 5.0,
+          "singleShape": "FILLED_CIRCLE"
+        },
+        "chartHeight": 200,
+        "colorMeasure": [],
+        "colorOptions": {
+          "ccScaleMode": "NORMAL",
+          "colorPalette": "default",
+          "customColors": {},
+          "customPalette": {
+            "colors": [],
+            "fixedValues": false,
+            "id": "__dku_custom__",
+            "name": "Custom Palette",
+            "values": []
+          },
+          "heatDensityMapIntensity": 0.5,
+          "heatDensityMapRadius": 0.5,
+          "numQuantizeSteps": 5,
+          "paletteMiddleValue": 0.0,
+          "paletteType": "CONTINUOUS",
+          "quantizationMode": "NONE",
+          "singleColor": "#2678B1",
+          "transparency": 0.75
+        },
+        "computeMode": "NORMAL",
+        "disableSafetyLimits": false,
+        "displayXAxis": true,
+        "displayYAxis": true,
+        "facetDimension": [],
+        "fillOpacity": 0.6,
+        "filters": [
+          {
+            "allValuesInSample": false,
+            "column": "Country",
+            "columnType": "ALPHANUM",
+            "excludeOtherValues": false,
+            "excludedValues": {
+              "Albania": true,
+              "Algeria": true,
+              "Angola": true,
+              "Argentina": true,
+              "Armenia": true,
+              "Australia": true,
+              "Austria": true,
+              "Bahrain": true,
+              "Bangladesh": true,
+              "Belarus": true,
+              "Belgium": true,
+              "Bolivia": true,
+              "Bosnia and Herzegovina": true,
+              "Brazil": true,
+              "Brunei": true,
+              "Bulgaria": true,
+              "Cameroon": true,
+              "Canada": true,
+              "Chile": true,
+              "Colombia": true,
+              "Costa Rica": true,
+              "Croatia": true,
+              "Cyprus": true,
+              "Czechia": true,
+              "Denmark": true,
+              "Dominican Republic": true,
+              "Ecuador": true,
+              "Egypt": true,
+              "Estonia": true,
+              "Finland": true,
+              "France": true,
+              "Georgia": true,
+              "Germany": true,
+              "Ghana": true,
+              "Greece": true,
+              "Guatemala": true,
+              "Honduras": true,
+              "Hong Kong": true,
+              "Hungary": true,
+              "Iceland": true,
+              "India": true,
+              "Indonesia": true,
+              "Iran": true,
+              "Ireland": true,
+              "Israel": true,
+              "Italy": true,
+              "Jamaica": true,
+              "Japan": true,
+              "Kazakhstan": true,
+              "Kenya": true,
+              "Kuwait": true,
+              "Latvia": true,
+              "Lebanon": true,
+              "Libya": true,
+              "Luxembourg": true,
+              "Malaysia": true,
+              "Malta": true,
+              "Mauritius": true,
+              "Mexico": true,
+              "Montenegro": true,
+              "Morocco": true,
+              "Mozambique": true,
+              "Namibia": true,
+              "Netherlands": true,
+              "New Zealand": true,
+              "Nigeria": true,
+              "Norway": true,
+              "Oman": true,
+              "Pakistan": true,
+              "Panama": true,
+              "Paraguay": true,
+              "Peru": true,
+              "Philippines": true,
+              "Poland": true,
+              "Portugal": true,
+              "Qatar": true,
+              "Romania": true,
+              "Russia": true,
+              "Saudi Arabia": true,
+              "Serbia": true,
+              "Seychelles": true,
+              "Singapore": true,
+              "Slovakia": true,
+              "Slovenia": true,
+              "South Africa": true,
+              "South Korea": true,
+              "Spain": true,
+              "Sweden": true,
+              "Switzerland": true,
+              "Taiwan": true,
+              "Tanzania": true,
+              "Thailand": true,
+              "Trinidad and Tobago": true,
+              "Tunisia": true,
+              "Turkey": true,
+              "Ukraine": true,
+              "United Arab Emirates": true,
+              "United Kingdom": true,
+              "United States": true,
+              "Uruguay": true,
+              "Venezuela": true,
+              "Vietnam": true,
+              "___dku_no_value___": true
+            },
+            "explicitExclude": false,
+            "filterSelectionType": "MULTI_SELECT",
+            "filterType": "ALPHANUM_FACET",
+            "id": "xzHalKpvMxvd6LnK",
+            "isA": "filter",
+            "isAGlobalFilter": false
+          }
+        ],
         "genericDimension0": [
           {
             "column": "GDP_per_cap",
-            "type": "NUMERICAL",
-            "numParams": {
-              "mode": "FIXED_NB",
-              "nbBins": 10,
-              "binSize": 100,
-              "emptyBinsMode": "ZEROS"
-            },
-            "maxValues": 100,
-            "generateOthersCategory": true,
-            "oneTickPerBin": false,
             "filters": [],
+            "generateOthersCategory": true,
             "isA": "dimension",
+            "maxValues": 100,
+            "numParams": {
+              "binSize": 100,
+              "emptyBinsMode": "ZEROS",
+              "mode": "FIXED_NB",
+              "nbBins": 10
+            },
+            "oneTickPerBin": "NO",
             "possibleSorts": [
               {
-                "type": "NATURAL",
                 "label": "Natural ordering",
-                "sortAscending": true
+                "sortAscending": true,
+                "type": "NATURAL"
               },
               {
-                "type": "AGGREGATION",
+                "label": "Average of revenue, descending",
                 "measureIdx": 0,
-                "label": "Average of revenue, descending"
+                "type": "AGGREGATION"
               },
               {
-                "type": "AGGREGATION",
-                "measureIdx": 0,
                 "label": "Average of revenue, ascending",
-                "sortAscending": true
+                "measureIdx": 0,
+                "sortAscending": true,
+                "type": "AGGREGATION"
               }
             ],
             "sort": {
-              "type": "NATURAL",
               "label": "Natural ordering",
-              "sortAscending": true
-            }
+              "sortAscending": true,
+              "type": "NATURAL"
+            },
+            "type": "NUMERICAL"
           }
         ],
         "genericDimension1": [
           {
             "column": "campaign",
-            "type": "ALPHANUM",
+            "filters": [],
+            "generateOthersCategory": true,
+            "isA": "dimension",
+            "maxValues": 20,
             "numParams": {
               "emptyBinsMode": "ZEROS"
             },
-            "maxValues": 20,
-            "generateOthersCategory": true,
-            "oneTickPerBin": false,
-            "filters": [],
-            "isA": "dimension",
+            "oneTickPerBin": "NO",
             "possibleSorts": [
               {
-                "type": "NATURAL",
                 "label": "Natural ordering",
-                "sortAscending": true
+                "sortAscending": true,
+                "type": "NATURAL"
               },
               {
-                "type": "AGGREGATION",
+                "label": "Average of revenue, descending",
                 "measureIdx": 0,
-                "label": "Average of revenue, descending"
+                "type": "AGGREGATION"
               },
               {
-                "type": "AGGREGATION",
-                "measureIdx": 0,
                 "label": "Average of revenue, ascending",
-                "sortAscending": true
+                "measureIdx": 0,
+                "sortAscending": true,
+                "type": "AGGREGATION"
               }
             ],
             "sort": {
-              "type": "AGGREGATION",
+              "label": "Average of revenue, descending",
               "measureIdx": 0,
-              "label": "Average of revenue, descending"
-            }
+              "type": "AGGREGATION"
+            },
+            "type": "ALPHANUM"
           }
         ],
-        "facetDimension": [],
-        "animationDimension": [],
         "genericMeasures": [
           {
             "column": "revenue",
-            "function": "AVG",
-            "type": "NUMERICAL",
-            "displayed": true,
-            "isA": "measure",
+            "computeMode": "NORMAL",
+            "computeModeDim": 0,
             "displayAxis": "axis1",
             "displayType": "column",
-            "computeMode": "NORMAL",
-            "computeModeDim": 0
+            "displayed": true,
+            "function": "AVG",
+            "isA": "measure",
+            "type": "NUMERICAL"
           }
         ],
-        "xDimension": [],
-        "yDimension": [],
-        "uaXDimension": [],
-        "uaYDimension": [],
-        "uaSize": [],
-        "uaShape": [],
-        "uaColor": [],
-        "uaTooltip": [],
-        "groupDimension": [],
-        "xMeasure": [],
-        "yMeasure": [],
-        "colorMeasure": [],
-        "sizeMeasure": [],
         "geometry": [],
-        "tooltipMeasures": [],
-        "boxplotBreakdownDim": [],
-        "boxplotValue": [],
-        "filters": [
-          {
-            "filterType": "ALPHANUM_FACET",
-            "column": "Country",
-            "columnType": "ALPHANUM",
-            "isA": "filter",
-            "excludedValues": {
-              "United States": true,
-              "Japan": true,
-              "Germany": true,
-              "France": true,
-              "United Kingdom": true,
-              "Brazil": true,
-              "Canada": true,
-              "Italy": true,
-              "Netherlands": true,
-              "Russia": true,
-              "Spain": true,
-              "Australia": true,
-              "India": true,
-              "South Korea": true,
-              "Taiwan": true,
-              "Sweden": true,
-              "Mexico": true,
-              "Switzerland": true,
-              "Singapore": true,
-              "Argentina": true,
-              "Poland": true,
-              "Norway": true,
-              "Belgium": true,
-              "Colombia": true,
-              "Turkey": true,
-              "Egypt": true,
-              "Finland": true,
-              "Ukraine": true,
-              "Austria": true,
-              "Ireland": true,
-              "Denmark": true,
-              "Vietnam": true,
-              "South Africa": true,
-              "Indonesia": true,
-              "Thailand": true,
-              "Israel": true,
-              "Portugal": true,
-              "Chile": true,
-              "Venezuela": true,
-              "Greece": true,
-              "Philippines": true,
-              "Malaysia": true,
-              "Iran": true,
-              "Romania": true,
-              "Morocco": true,
-              "Hungary": true,
-              "Tunisia": true,
-              "Saudi Arabia": true,
-              "Bulgaria": true,
-              "Pakistan": true,
-              "Latvia": true,
-              "Kazakhstan": true,
-              "Slovenia": true,
-              "Kuwait": true,
-              "Croatia": true,
-              "Ecuador": true,
-              "Slovakia": true,
-              "Peru": true,
-              "Algeria": true,
-              "Panama": true,
-              "Nigeria": true,
-              "New Zealand": true,
-              "Belarus": true,
-              "Iceland": true,
-              "Libya": true,
-              "Serbia": true,
-              "Hong Kong": true,
-              "Mauritius": true,
-              "Uruguay": true,
-              "Kenya": true,
-              "United Arab Emirates": true,
-              "Bahrain": true,
-              "Namibia": true,
-              "Bangladesh": true,
-              "Brunei": true,
-              "Bolivia": true,
-              "Malta": true,
-              "Georgia": true,
-              "Oman": true,
-              "Luxembourg": true,
-              "Estonia": true,
-              "Honduras": true,
-              "Guatemala": true,
-              "Ghana": true,
-              "Armenia": true,
-              "Qatar": true,
-              "Lebanon": true,
-              "Albania": true,
-              "Cyprus": true,
-              "Angola": true,
-              "Paraguay": true,
-              "Costa Rica": true,
-              "Tanzania": true,
-              "Dominican Republic": true,
-              "Bosnia and Herzegovina": true,
-              "Cameroon": true,
-              "Seychelles": true,
-              "Trinidad and Tobago": true,
-              "Jamaica": true,
-              "Montenegro": true,
-              "Czechia": true,
-              "Mozambique": true,
-              "___dku_no_value___": true
-            },
-            "isAGlobalFilter": false,
-            "explicitExclude": false
-          }
-        ],
-        "axis1LogScale": false,
-        "axis2LogScale": false,
-        "includeZero": true,
-        "smoothing": true,
-        "showLegend": true,
-        "showXAxis": false,
-        "showInChartValues": true,
-        "showInChartLabels": true,
-        "strokeWidth": 1,
-        "fillOpacity": 0.6,
-        "showXAxisLabel": true,
-        "showYAxisLabel": true,
-        "displayXAxis": true,
-        "displayYAxis": true,
-        "hexbinRadius": 20,
+        "groupDimension": [],
         "hexbinNumber": 20,
+        "hexbinRadius": 20,
         "hexbinRadiusMode": "NUM_HEXAGONS",
-        "yCustomExtent": {
-          "editMode": "AUTO",
-          "manualExtent": [
-            null,
-            null
-          ]
+        "includeZero": true,
+        "legendPlacement": "OUTER_RIGHT",
+        "mapGridOptions": {
+          "gridLatDeg": 0.5,
+          "gridLonDeg": 0.5
         },
-        "xCustomExtent": {
-          "editMode": "AUTO",
-          "manualExtent": [
-            null,
-            null
-          ]
+        "mapOptions": {
+          "lockSquareGrid": false,
+          "tilesLayer": "cartodb-positron"
         },
-        "chartHeight": 200,
-        "singleXAxis": true,
         "multiTooltips": false,
-        "animationFrameDuration": 3000,
-        "animationRepeat": true,
-        "colorOptions": {
-          "singleColor": "#2678B1",
-          "transparency": 0.75,
-          "colorPalette": "default",
-          "ccScaleMode": "NORMAL",
-          "customPalette": {
-            "id": "__dku_custom__",
-            "name": "Custom Palette",
-            "colors": [],
-            "values": [],
-            "fixedValues": false
-          },
-          "paletteType": "CONTINUOUS",
-          "quantizationMode": "NONE",
-          "numQuantizeSteps": 5,
-          "paletteMiddleValue": 0.0,
-          "customColors": {},
-          "heatDensityMapIntensity": 0.5,
-          "heatDensityMapRadius": 0.5
-        },
-        "bubblesOptions": {
-          "defaultRadius": 5.0,
-          "singleShape": "FILLED_CIRCLE"
-        },
-        "computeMode": "NORMAL",
-        "xAxisMode": "NORMAL",
-        "yAxisMode": "NORMAL",
+        "name": "Avg. of revenue by GDP_per_cap and campaign",
         "pieOptions": {
           "donutHoleSize": 54.0
         },
@@ -433,134 +275,164 @@
           "equalScales": false,
           "identityLine": false
         },
-        "mapOptions": {
-          "tilesLayer": "cartodb-positron",
-          "lockSquareGrid": false
-        },
-        "mapGridOptions": {
-          "gridLonDeg": 0.5,
-          "gridLatDeg": 0.5
-        },
-        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAABSlJREFUeF7tXF1oHFUUPndmTWowS6LdziZNdvNX0/y0JU3Y/PVBkwpNGvuzCxGD+iJKHywiNLuliH+IbSpoFYogiOKTD/1BJnlQH0QRI6IPglgRpTVaDUihUgrZtDsjs82dvbtmw6ydzE3Gb99m7tk5937fnHvOPffOYYSfrxFgvh4dBkcg2OcvAQgGwT5HwOfDgwWDYJ8j4PPhwYJBsM8R8PnwYMEg2OcI+Hx4sGAQ7HMEfD48WDAIdo5AY1KPFUpfPPng106ecHb2r53EzCZRNtG36Uyx/56b/TOV12awmfhg+HsnutyUOfvl/Cvi8xipH8UHQp9Z9+qT+iGmKDvsdoMuzJ3c+6YT/fo3f1Qsptn9omzADHy+f1fompP/cxlXLTiSmjnFyLQHZDDl+G8nRj9erkPRSX2UKSzK23rqN9ZPdDf052TZ5Xi/9kj2+vlPA5H09UrxOa+Odb93h8qCAniHixF8bnb+CUa0jcuaxC7F+7XXSgFqhRftLSK21W431RdEghXGHrL1mux8MYIjR6ebyGBjXPau8kDZy6M79op61Yy6b10RTAqb5APorKn+/fHe5rpiBEcXrn8iDnZqrPtaWYDlSDfIJrhhcuYZUfbRWHN7V11Vi/BsnRNcl9RjCjPLRPm5qX1fFCM0kpp+Tmx7aWR7W7C8LOwGwcykd/hzNgTU9PGxrvJiBEdT028TkT1+k9TTc1Mj/+q3VAteLYKjqZlnicxhDs5jPS0/r0SwytgUlw1XVlxJDndcEoFN9GtH+HU0qZ8nxqr49Ysj2+clEryF9yNSHTxxeHfnV2K/x3vu/hsEJ/VYIcGp4fZ77GmVsXSiT9vjBsGjbbW/7G7dvGiTwMyrib7wMevamqL/gwXbBB8Z6vh1c/BO2+WZhnk6MVhzZlUJfnLg3u/ateAPNlgGW4gPaO9b15YPXqsWvJoEP9Ba25x7eWh2XRP81K7Wi80bKxtz/om9C4JB8NL7kB9FlxJk3a4PhgUXCTELl0mwYP2QuEyyfDCm6FwEkrcOhgUTievgpWWS3CALFrzGLbjx2IfajUXSxBn51HgsI14bpF4Zj22az4b6BZksELwOCDYy6gcioa8f6MnzwDdV5WEQ7CyTteZ8sGXBINjdRMeaCrJAMJHpciYLBCOKziLgcLPh9qJoWDAsmBBkOd9NQpDl0n4wUpVEjnaTMEVjisYUXcKGP6ZoTNGlHtlBFG0tOUo9svO/2S6ED4YPhg+GD8aRHZ6cQ5CFIAtBFreGlQ6+I9GBREfelw1enovGbhJ2k7CbZCGAKTr7bRISHUh0FDnjbN1GogOJDiQ6kOhAogOJDiJy8wNwrIOxDsY6GEHWrYkVx2bxZYPjEg7YbMBmAzYbsNlwq06WK5+PItEBH4xEBxIdSHQg0YFEh5w6WfDB8MHwwfDB8MHwwfDB8nxwxlCFEr9EbxzozTsicEMxL9tFWI5Od4uNBzujbfe1hC/k3esLfZutyFMgu78jsnVoS82Py8ku1YvOFdYmoqcH26qaQsGrXN7MZNK8XnThs0vpR28kFJ7Y2ZStGsR/B5f6vFy/J7oaGnqjWl51Wi5fYj+sYujVXGdtsGJDamjbgtgP5Sb9xOtFO322q8VIVzgcgiZJCIBgScB7pRYEe4W0JD0gWBLwXqkFwV4hLUkPCJYEvFdqQbBXSEvSA4IlAe+VWhDsFdKS9IBgScB7pRYEe4W0JD0gWBLwXqkFwV4hLUkPCJYEvFdqQbBXSEvSA4IlAe+V2n8ADvQwI/T7BIwAAAAASUVORK5CYII\u003d",
-        "disableSafetyLimits": false,
+        "showInChartLabels": true,
+        "showInChartValues": true,
+        "showLegend": true,
+        "showXAxis": false,
+        "showXAxisLabel": true,
+        "showYAxisLabel": true,
+        "singleXAxis": true,
+        "sizeMeasure": [],
+        "smoothing": true,
+        "strokeWidth": 1,
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAABSlJREFUeF7tXF1oHFUUPndmTWowS6LdziZNdvNX0/y0JU3Y/PVBkwpNGvuzCxGD+iJKHywiNLuliH+IbSpoFYogiOKTD/1BJnlQH0QRI6IPglgRpTVaDUihUgrZtDsjs82dvbtmw6ydzE3Gb99m7tk5937fnHvOPffOYYSfrxFgvh4dBkcg2OcvAQgGwT5HwOfDgwWDYJ8j4PPhwYJBsM8R8PnwYMEg2OcI+Hx4sGAQ7HMEfD48WDAIdo5AY1KPFUpfPPng106ecHb2r53EzCZRNtG36Uyx/56b/TOV12awmfhg+HsnutyUOfvl/Cvi8xipH8UHQp9Z9+qT+iGmKDvsdoMuzJ3c+6YT/fo3f1Qsptn9omzADHy+f1fompP/cxlXLTiSmjnFyLQHZDDl+G8nRj9erkPRSX2UKSzK23rqN9ZPdDf052TZ5Xi/9kj2+vlPA5H09UrxOa+Odb93h8qCAniHixF8bnb+CUa0jcuaxC7F+7XXSgFqhRftLSK21W431RdEghXGHrL1mux8MYIjR6ebyGBjXPau8kDZy6M79op61Yy6b10RTAqb5APorKn+/fHe5rpiBEcXrn8iDnZqrPtaWYDlSDfIJrhhcuYZUfbRWHN7V11Vi/BsnRNcl9RjCjPLRPm5qX1fFCM0kpp+Tmx7aWR7W7C8LOwGwcykd/hzNgTU9PGxrvJiBEdT028TkT1+k9TTc1Mj/+q3VAteLYKjqZlnicxhDs5jPS0/r0SwytgUlw1XVlxJDndcEoFN9GtH+HU0qZ8nxqr49Ysj2+clEryF9yNSHTxxeHfnV2K/x3vu/hsEJ/VYIcGp4fZ77GmVsXSiT9vjBsGjbbW/7G7dvGiTwMyrib7wMevamqL/gwXbBB8Z6vh1c/BO2+WZhnk6MVhzZlUJfnLg3u/ateAPNlgGW4gPaO9b15YPXqsWvJoEP9Ba25x7eWh2XRP81K7Wi80bKxtz/om9C4JB8NL7kB9FlxJk3a4PhgUXCTELl0mwYP2QuEyyfDCm6FwEkrcOhgUTievgpWWS3CALFrzGLbjx2IfajUXSxBn51HgsI14bpF4Zj22az4b6BZksELwOCDYy6gcioa8f6MnzwDdV5WEQ7CyTteZ8sGXBINjdRMeaCrJAMJHpciYLBCOKziLgcLPh9qJoWDAsmBBkOd9NQpDl0n4wUpVEjnaTMEVjisYUXcKGP6ZoTNGlHtlBFG0tOUo9svO/2S6ED4YPhg+GD8aRHZ6cQ5CFIAtBFreGlQ6+I9GBREfelw1enovGbhJ2k7CbZCGAKTr7bRISHUh0FDnjbN1GogOJDiQ6kOhAogOJDiJy8wNwrIOxDsY6GEHWrYkVx2bxZYPjEg7YbMBmAzYbsNlwq06WK5+PItEBH4xEBxIdSHQg0YFEh5w6WfDB8MHwwfDB8MHwwfDB8nxwxlCFEr9EbxzozTsicEMxL9tFWI5Od4uNBzujbfe1hC/k3esLfZutyFMgu78jsnVoS82Py8ku1YvOFdYmoqcH26qaQsGrXN7MZNK8XnThs0vpR28kFJ7Y2ZStGsR/B5f6vFy/J7oaGnqjWl51Wi5fYj+sYujVXGdtsGJDamjbgtgP5Sb9xOtFO322q8VIVzgcgiZJCIBgScB7pRYEe4W0JD0gWBLwXqkFwV4hLUkPCJYEvFdqQbBXSEvSA4IlAe+VWhDsFdKS9IBgScB7pRYEe4W0JD0gWBLwXqkFwV4hLUkPCJYEvFdqQbBXSEvSA4IlAe+V2n8ADvQwI/T7BIwAAAAASUVORK5CYII=",
+        "tooltipMeasures": [],
+        "type": "grouped_columns",
+        "uaColor": [],
+        "uaShape": [],
+        "uaSize": [],
+        "uaTooltip": [],
+        "uaXDimension": [],
+        "uaYDimension": [],
         "useLiveProcessingIfAvailable": true,
-        "legendPlacement": "OUTER_RIGHT"
+        "userEditedName": true,
+        "valuesInChartDisplayOptions": {
+          "displayMode": "VALUES",
+          "displayValues": true
+        },
+        "variant": "normal",
+        "xAxisFormatting": {
+          "customExtent": {
+            "editMode": "AUTO",
+            "manualExtent": [
+              null,
+              null
+            ]
+          },
+          "displayAxis": true,
+          "isLogScale": false,
+          "showAxisTitle": true
+        },
+        "xAxisMode": "NORMAL",
+        "xCustomExtent": {
+          "editMode": "AUTO",
+          "manualExtent": [
+            null,
+            null
+          ]
+        },
+        "xDimension": [],
+        "xMeasure": [],
+        "yAxesFormatting": [
+          {
+            "customExtent": {
+              "editMode": "AUTO",
+              "manualExtent": [
+                null,
+                null
+              ]
+            },
+            "displayAxis": true,
+            "isLogScale": false,
+            "showAxisTitle": true
+          }
+        ],
+        "yAxisMode": "NORMAL",
+        "yCustomExtent": {
+          "editMode": "AUTO",
+          "manualExtent": [
+            null,
+            null
+          ]
+        },
+        "yDimension": [],
+        "yMeasure": []
       },
+      "engineType": "LINO",
       "maxDataBytes": 157286400
     },
     {
       "copySelectionFromScript": true,
-      "engineType": "LINO",
       "def": {
-        "type": "admin_map",
-        "variant": "filled_map",
-        "name": "New chart",
-        "userEditedName": false,
-        "genericDimension0": [],
-        "genericDimension1": [],
-        "facetDimension": [],
         "animationDimension": [],
-        "genericMeasures": [],
-        "xDimension": [],
-        "yDimension": [],
-        "uaXDimension": [],
-        "uaYDimension": [],
-        "uaSize": [],
-        "uaShape": [],
-        "uaColor": [],
-        "uaTooltip": [],
-        "groupDimension": [],
-        "xMeasure": [],
-        "yMeasure": [],
+        "animationFrameDuration": 3000,
+        "animationRepeat": true,
+        "axis1LogScale": false,
+        "axis2LogScale": false,
+        "boxplotBreakdownDim": [],
+        "boxplotValue": [],
+        "bubblesOptions": {
+          "defaultRadius": 5.0,
+          "singleShape": "FILLED_CIRCLE"
+        },
+        "chartHeight": 200,
         "colorMeasure": [
           {
             "column": "price_first_item_purchased",
-            "function": "AVG",
-            "type": "NUMERICAL",
-            "displayed": true,
-            "isA": "measure",
+            "computeModeDim": 0,
             "displayAxis": "axis1",
             "displayType": "column",
-            "computeModeDim": 0
+            "displayed": true,
+            "function": "AVG",
+            "isA": "measure",
+            "type": "NUMERICAL"
           }
         ],
-        "sizeMeasure": [],
-        "geometry": [
-          {
-            "column": "ip_geopoint",
-            "type": "GEOPOINT",
-            "treatAsAlphanum": false,
-            "isA": "ua",
-            "adminLevel": 2
-          }
-        ],
-        "tooltipMeasures": [],
-        "boxplotBreakdownDim": [],
-        "boxplotValue": [],
-        "filters": [],
-        "axis1LogScale": false,
-        "axis2LogScale": false,
-        "includeZero": true,
-        "smoothing": true,
-        "showLegend": true,
-        "showXAxis": false,
-        "showInChartValues": false,
-        "showInChartLabels": true,
-        "strokeWidth": 1,
-        "fillOpacity": 0.6,
-        "showXAxisLabel": true,
-        "showYAxisLabel": true,
-        "displayXAxis": true,
-        "displayYAxis": true,
-        "hexbinRadius": 20,
-        "hexbinNumber": 20,
-        "hexbinRadiusMode": "NUM_HEXAGONS",
-        "yCustomExtent": {
-          "editMode": "AUTO",
-          "manualExtent": [
-            null,
-            null
-          ]
-        },
-        "xCustomExtent": {
-          "editMode": "AUTO",
-          "manualExtent": [
-            null,
-            null
-          ]
-        },
-        "chartHeight": 200,
-        "singleXAxis": true,
-        "multiTooltips": false,
-        "animationFrameDuration": 3000,
-        "animationRepeat": true,
         "colorOptions": {
-          "singleColor": "#2678B1",
-          "transparency": 0.75,
-          "colorPalette": "ryg1",
           "ccScaleMode": "LOG",
+          "colorPalette": "ryg1",
+          "customColors": {},
           "customPalette": {
+            "colors": [],
+            "fixedValues": false,
             "id": "__dku_custom__",
             "name": "Custom Palette",
-            "colors": [],
-            "values": [],
-            "fixedValues": false
+            "values": []
           },
-          "paletteType": "CONTINUOUS",
-          "quantizationMode": "NONE",
+          "heatDensityMapIntensity": 0.5,
+          "heatDensityMapRadius": 0.5,
           "numQuantizeSteps": 5,
           "paletteMiddleValue": 0.0,
-          "customColors": {},
-          "heatDensityMapIntensity": 0.5,
-          "heatDensityMapRadius": 0.5
-        },
-        "bubblesOptions": {
-          "defaultRadius": 5.0,
-          "singleShape": "FILLED_CIRCLE"
+          "paletteType": "CONTINUOUS",
+          "quantizationMode": "NONE",
+          "singleColor": "#2678B1",
+          "transparency": 0.75
         },
         "computeMode": "NORMAL",
-        "xAxisMode": "NORMAL",
-        "yAxisMode": "NORMAL",
+        "disableSafetyLimits": false,
+        "displayXAxis": true,
+        "displayYAxis": true,
+        "facetDimension": [],
+        "fillOpacity": 0.6,
+        "filters": [],
+        "genericDimension0": [],
+        "genericDimension1": [],
+        "genericMeasures": [],
+        "geometry": [
+          {
+            "adminLevel": 2,
+            "column": "ip_geopoint",
+            "isA": "ua",
+            "treatAsAlphanum": false,
+            "type": "GEOPOINT"
+          }
+        ],
+        "groupDimension": [],
+        "hexbinNumber": 20,
+        "hexbinRadius": 20,
+        "hexbinRadiusMode": "NUM_HEXAGONS",
+        "includeZero": true,
+        "legendPlacement": "OUTER_RIGHT",
+        "mapGridOptions": {
+          "gridLatDeg": 0.5,
+          "gridLonDeg": 0.5
+        },
+        "mapOptions": {
+          "lockSquareGrid": false,
+          "tilesLayer": "cartodb-positron"
+        },
+        "multiTooltips": false,
+        "name": "New chart",
         "pieOptions": {
           "donutHoleSize": 54.0
         },
@@ -568,162 +440,192 @@
           "equalScales": false,
           "identityLine": false
         },
-        "mapOptions": {
-          "tilesLayer": "cartodb-positron",
-          "lockSquareGrid": false
-        },
-        "mapGridOptions": {
-          "gridLonDeg": 0.5,
-          "gridLatDeg": 0.5
-        },
-        "thumbnailData": "data:image/png;base64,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\u003d",
-        "disableSafetyLimits": false,
+        "showInChartLabels": true,
+        "showInChartValues": false,
+        "showLegend": true,
+        "showXAxis": false,
+        "showXAxisLabel": true,
+        "showYAxisLabel": true,
+        "singleXAxis": true,
+        "sizeMeasure": [],
+        "smoothing": true,
+        "strokeWidth": 1,
+        "thumbnailData": "data:image/png;base64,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",
+        "tooltipMeasures": [],
+        "type": "admin_map",
+        "uaColor": [],
+        "uaShape": [],
+        "uaSize": [],
+        "uaTooltip": [],
+        "uaXDimension": [],
+        "uaYDimension": [],
         "useLiveProcessingIfAvailable": true,
-        "legendPlacement": "OUTER_RIGHT"
+        "userEditedName": false,
+        "valuesInChartDisplayOptions": {
+          "displayMode": "VALUES",
+          "displayValues": false
+        },
+        "variant": "filled_map",
+        "xAxisFormatting": {
+          "customExtent": {
+            "editMode": "AUTO",
+            "manualExtent": [
+              null,
+              null
+            ]
+          },
+          "displayAxis": true,
+          "isLogScale": false,
+          "showAxisTitle": true
+        },
+        "xAxisMode": "NORMAL",
+        "xCustomExtent": {
+          "editMode": "AUTO",
+          "manualExtent": [
+            null,
+            null
+          ]
+        },
+        "xDimension": [],
+        "xMeasure": [],
+        "yAxesFormatting": [
+          {
+            "customExtent": {
+              "editMode": "AUTO",
+              "manualExtent": [
+                null,
+                null
+              ]
+            },
+            "displayAxis": true,
+            "isLogScale": false,
+            "showAxisTitle": true
+          }
+        ],
+        "yAxisMode": "NORMAL",
+        "yCustomExtent": {
+          "editMode": "AUTO",
+          "manualExtent": [
+            null,
+            null
+          ]
+        },
+        "yDimension": [],
+        "yMeasure": []
       },
+      "engineType": "LINO",
       "maxDataBytes": 157286400
     },
     {
       "copySelectionFromScript": true,
-      "engineType": "LINO",
       "def": {
-        "type": "grouped_columns",
-        "variant": "normal",
-        "name": "Count by Country",
-        "userEditedName": false,
+        "animationDimension": [],
+        "animationFrameDuration": 3000,
+        "animationRepeat": true,
+        "axis1LogScale": false,
+        "axis2LogScale": false,
+        "boxplotBreakdownDim": [],
+        "boxplotValue": [],
+        "bubblesOptions": {
+          "defaultRadius": 5.0,
+          "singleShape": "FILLED_CIRCLE"
+        },
+        "chartHeight": 200,
+        "colorMeasure": [],
+        "colorOptions": {
+          "ccScaleMode": "NORMAL",
+          "colorPalette": "default",
+          "customColors": {},
+          "customPalette": {
+            "colors": [],
+            "fixedValues": false,
+            "id": "__dku_custom__",
+            "name": "Custom Palette",
+            "values": []
+          },
+          "heatDensityMapIntensity": 0.5,
+          "heatDensityMapRadius": 0.5,
+          "numQuantizeSteps": 5,
+          "paletteMiddleValue": 0.0,
+          "paletteType": "CONTINUOUS",
+          "quantizationMode": "NONE",
+          "singleColor": "#2678B1",
+          "transparency": 0.75
+        },
+        "computeMode": "NORMAL",
+        "disableSafetyLimits": false,
+        "displayXAxis": true,
+        "displayYAxis": true,
+        "facetDimension": [],
+        "fillOpacity": 0.6,
+        "filters": [],
         "genericDimension0": [
           {
             "column": "Country",
-            "type": "ALPHANUM",
+            "filters": [],
+            "generateOthersCategory": false,
+            "isA": "dimension",
+            "maxValues": 20,
             "numParams": {
               "emptyBinsMode": "ZEROS"
             },
-            "maxValues": 20,
-            "generateOthersCategory": false,
-            "oneTickPerBin": false,
-            "filters": [],
-            "isA": "dimension",
+            "oneTickPerBin": "NO",
             "possibleSorts": [
               {
-                "type": "NATURAL",
                 "label": "Natural ordering",
-                "sortAscending": true
+                "sortAscending": true,
+                "type": "NATURAL"
               },
               {
-                "type": "AGGREGATION",
+                "label": "Count of records, descending",
                 "measureIdx": 0,
-                "label": "Count of records, descending"
+                "type": "AGGREGATION"
               },
               {
-                "type": "AGGREGATION",
-                "measureIdx": 0,
                 "label": "Count of records, ascending",
-                "sortAscending": true
+                "measureIdx": 0,
+                "sortAscending": true,
+                "type": "AGGREGATION"
               }
             ],
             "sort": {
-              "type": "AGGREGATION",
+              "label": "Count of records, descending",
               "measureIdx": 0,
-              "label": "Count of records, descending"
-            }
+              "type": "AGGREGATION"
+            },
+            "type": "ALPHANUM"
           }
         ],
         "genericDimension1": [],
-        "facetDimension": [],
-        "animationDimension": [],
         "genericMeasures": [
           {
-            "function": "COUNT",
-            "type": "NUMERICAL",
-            "displayed": true,
-            "isA": "measure",
+            "computeMode": "NORMAL",
+            "computeModeDim": 0,
             "displayAxis": "axis1",
             "displayType": "column",
-            "computeMode": "NORMAL",
-            "computeModeDim": 0
+            "displayed": true,
+            "function": "COUNT",
+            "isA": "measure",
+            "type": "NUMERICAL"
           }
         ],
-        "xDimension": [],
-        "yDimension": [],
-        "uaXDimension": [],
-        "uaYDimension": [],
-        "uaSize": [],
-        "uaShape": [],
-        "uaColor": [],
-        "uaTooltip": [],
-        "groupDimension": [],
-        "xMeasure": [],
-        "yMeasure": [],
-        "colorMeasure": [],
-        "sizeMeasure": [],
         "geometry": [],
-        "tooltipMeasures": [],
-        "boxplotBreakdownDim": [],
-        "boxplotValue": [],
-        "filters": [],
-        "axis1LogScale": false,
-        "axis2LogScale": false,
-        "includeZero": true,
-        "smoothing": true,
-        "showLegend": true,
-        "showXAxis": false,
-        "showInChartValues": false,
-        "showInChartLabels": true,
-        "strokeWidth": 1,
-        "fillOpacity": 0.6,
-        "showXAxisLabel": true,
-        "showYAxisLabel": true,
-        "displayXAxis": true,
-        "displayYAxis": true,
-        "hexbinRadius": 20,
+        "groupDimension": [],
         "hexbinNumber": 20,
+        "hexbinRadius": 20,
         "hexbinRadiusMode": "NUM_HEXAGONS",
-        "yCustomExtent": {
-          "editMode": "AUTO",
-          "manualExtent": [
-            null,
-            null
-          ]
+        "includeZero": true,
+        "legendPlacement": "OUTER_RIGHT",
+        "mapGridOptions": {
+          "gridLatDeg": 0.5,
+          "gridLonDeg": 0.5
         },
-        "xCustomExtent": {
-          "editMode": "AUTO",
-          "manualExtent": [
-            null,
-            null
-          ]
+        "mapOptions": {
+          "lockSquareGrid": false,
+          "tilesLayer": "cartodb-positron"
         },
-        "chartHeight": 200,
-        "singleXAxis": true,
         "multiTooltips": false,
-        "animationFrameDuration": 3000,
-        "animationRepeat": true,
-        "colorOptions": {
-          "singleColor": "#2678B1",
-          "transparency": 0.75,
-          "colorPalette": "default",
-          "ccScaleMode": "NORMAL",
-          "customPalette": {
-            "id": "__dku_custom__",
-            "name": "Custom Palette",
-            "colors": [],
-            "values": [],
-            "fixedValues": false
-          },
-          "paletteType": "CONTINUOUS",
-          "quantizationMode": "NONE",
-          "numQuantizeSteps": 5,
-          "paletteMiddleValue": 0.0,
-          "customColors": {},
-          "heatDensityMapIntensity": 0.5,
-          "heatDensityMapRadius": 0.5
-        },
-        "bubblesOptions": {
-          "defaultRadius": 5.0,
-          "singleShape": "FILLED_CIRCLE"
-        },
-        "computeMode": "NORMAL",
-        "xAxisMode": "NORMAL",
-        "yAxisMode": "NORMAL",
+        "name": "Count by Country",
         "pieOptions": {
           "donutHoleSize": 54.0
         },
@@ -731,165 +633,195 @@
           "equalScales": false,
           "identityLine": false
         },
-        "mapOptions": {
-          "tilesLayer": "cartodb-positron",
-          "lockSquareGrid": false
-        },
-        "mapGridOptions": {
-          "gridLonDeg": 0.5,
-          "gridLatDeg": 0.5
-        },
-        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAA8pJREFUeF7t3M2LjVEcB/Dv7zwj2VCSKC+JFVlQKG9LZYytKLHxsrKR8h+I2doYLGYkGys12VDyWsxishhSg5lBXlJI5GXu+WlK3Oc8d3Mc93Z+z3xn+fS75/me7+c5tzt3cQX8q3UDUuvdcXMgcM0fAgITuOYN1Hx7PMEErnkDNd8eTzCB/zaw4sjVma36GD3d/b3mPZndXtQJXnp8cAeAY827VUX/RG/PgNkGah6cwAT+2wBPsL2ngSfYnllUYgJH1WVvmMD2zKISEziqLnvDBLZnFpWYwFF12RsmsD2zqMQEjqrL3jCB7ZlFJSZwVF32hglszywqMYGj6rI3TGB7ZlGJCRxVl71hAtszi0pM4Ki67A0T2J5ZVGICR9Vlb5jA9syiEhM4qi57wwS2ZxaVmMBRddkbJrA9s6jEBI6qy94wge2ZRSUmcFRd9oYJbM8sKjGBo+qyN0xge2ZRiQkcVZe94WRgLzLgFD3NW1fF5ETvjt326qhf4v8ErPvLwPKWwHk8LATOw6FtKQjctmrzWJjAeTi0LUXbgAXaV0nt3Mfxk93DbdsNF6400DZgB/9QRbaV7ijuKIE7+xQSuLN9d/xuHQWWAn06iU3lU43X46d6TnR859Pkhp0HbuBw0O01gYyEfY89+zKIy7sa08ShbdvMAhjAagALmnfpVS+IuNnN10T9ezh8DduY9MVQq4Ze9Xa/bFtzRhbOGtiJ7Cv1qHoeIgfK3eoI4L4DurZ8Xc5Bwq9Q5QbUzw1tXKFXKte8zvO+GA2vd32TD61sc/1B1noDQw82YyjcJYHfBaCr6foHCO4i+D5dxJ9VdYdKr1e9CXHLBLqk/M6Cfi/YU4IvcBEN7C3NARMi8jh8QBrqXov+nFF9cIo31YdRflRe7/3CLi0q/34+793+5F+Ap35x9s+fF3ngVNeHNxXVFyqyuLTBAre0ga3B7NTb6KLw9V51yImsC07wXYiUP6RB/e8TPCs4wXcA3RwADwv8mkqRgqdQLC9lFX9b1W0JgN+JyPzqXnFfBRtKswXuSQMbw1mFfhLInFKHKG45NIJepj6X6KpKVtVHEFnZfL3hcL1QKeeH/zx2cueZKOBWb028lncDBM7bJzkdgZMrzHsBAuftk5yOwMkV5r0AgfP2SU5H4OQK816AwHn7JKcjcHKFeS9A4Lx9ktMROLnCvBcgcN4+yekInFxh3gsQOG+f5HQETq4w7wUInLdPcjoCJ1eY9wIEztsnOR2BkyvMewEC5+2TnI7AyRXmvQCB8/ZJTkfg5ArzXoDAefskp/sFAds/b0aZhZcAAAAASUVORK5CYII\u003d",
-        "disableSafetyLimits": false,
+        "showInChartLabels": true,
+        "showInChartValues": false,
+        "showLegend": true,
+        "showXAxis": false,
+        "showXAxisLabel": true,
+        "showYAxisLabel": true,
+        "singleXAxis": true,
+        "sizeMeasure": [],
+        "smoothing": true,
+        "strokeWidth": 1,
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAA8pJREFUeF7t3M2LjVEcB/Dv7zwj2VCSKC+JFVlQKG9LZYytKLHxsrKR8h+I2doYLGYkGys12VDyWsxishhSg5lBXlJI5GXu+WlK3Oc8d3Mc93Z+z3xn+fS75/me7+c5tzt3cQX8q3UDUuvdcXMgcM0fAgITuOYN1Hx7PMEErnkDNd8eTzCB/zaw4sjVma36GD3d/b3mPZndXtQJXnp8cAeAY827VUX/RG/PgNkGah6cwAT+2wBPsL2ngSfYnllUYgJH1WVvmMD2zKISEziqLnvDBLZnFpWYwFF12RsmsD2zqMQEjqrL3jCB7ZlFJSZwVF32hglszywqMYGj6rI3TGB7ZlGJCRxVl71hAtszi0pM4Ki67A0T2J5ZVGICR9Vlb5jA9syiEhM4qi57wwS2ZxaVmMBRddkbJrA9s6jEBI6qy94wge2ZRSUmcFRd9oYJbM8sKjGBo+qyN0xge2ZRiQkcVZe94WRgLzLgFD3NW1fF5ETvjt326qhf4v8ErPvLwPKWwHk8LATOw6FtKQjctmrzWJjAeTi0LUXbgAXaV0nt3Mfxk93DbdsNF6400DZgB/9QRbaV7ijuKIE7+xQSuLN9d/xuHQWWAn06iU3lU43X46d6TnR859Pkhp0HbuBw0O01gYyEfY89+zKIy7sa08ShbdvMAhjAagALmnfpVS+IuNnN10T9ezh8DduY9MVQq4Ze9Xa/bFtzRhbOGtiJ7Cv1qHoeIgfK3eoI4L4DurZ8Xc5Bwq9Q5QbUzw1tXKFXKte8zvO+GA2vd32TD61sc/1B1noDQw82YyjcJYHfBaCr6foHCO4i+D5dxJ9VdYdKr1e9CXHLBLqk/M6Cfi/YU4IvcBEN7C3NARMi8jh8QBrqXov+nFF9cIo31YdRflRe7/3CLi0q/34+793+5F+Ap35x9s+fF3ngVNeHNxXVFyqyuLTBAre0ga3B7NTb6KLw9V51yImsC07wXYiUP6RB/e8TPCs4wXcA3RwADwv8mkqRgqdQLC9lFX9b1W0JgN+JyPzqXnFfBRtKswXuSQMbw1mFfhLInFKHKG45NIJepj6X6KpKVtVHEFnZfL3hcL1QKeeH/zx2cueZKOBWb028lncDBM7bJzkdgZMrzHsBAuftk5yOwMkV5r0AgfP2SU5H4OQK816AwHn7JKcjcHKFeS9A4Lx9ktMROLnCvBcgcN4+yekInFxh3gsQOG+f5HQETq4w7wUInLdPcjoCJ1eY9wIEztsnOR2BkyvMewEC5+2TnI7AyRXmvQCB8/ZJTkfg5ArzXoDAefskp/sFAds/b0aZhZcAAAAASUVORK5CYII=",
+        "tooltipMeasures": [],
+        "type": "grouped_columns",
+        "uaColor": [],
+        "uaShape": [],
+        "uaSize": [],
+        "uaTooltip": [],
+        "uaXDimension": [],
+        "uaYDimension": [],
         "useLiveProcessingIfAvailable": true,
-        "legendPlacement": "OUTER_RIGHT"
+        "userEditedName": false,
+        "valuesInChartDisplayOptions": {
+          "displayMode": "VALUES",
+          "displayValues": false
+        },
+        "variant": "normal",
+        "xAxisFormatting": {
+          "customExtent": {
+            "editMode": "AUTO",
+            "manualExtent": [
+              null,
+              null
+            ]
+          },
+          "displayAxis": true,
+          "isLogScale": false,
+          "showAxisTitle": true
+        },
+        "xAxisMode": "NORMAL",
+        "xCustomExtent": {
+          "editMode": "AUTO",
+          "manualExtent": [
+            null,
+            null
+          ]
+        },
+        "xDimension": [],
+        "xMeasure": [],
+        "yAxesFormatting": [
+          {
+            "customExtent": {
+              "editMode": "AUTO",
+              "manualExtent": [
+                null,
+                null
+              ]
+            },
+            "displayAxis": true,
+            "isLogScale": false,
+            "showAxisTitle": true
+          }
+        ],
+        "yAxisMode": "NORMAL",
+        "yCustomExtent": {
+          "editMode": "AUTO",
+          "manualExtent": [
+            null,
+            null
+          ]
+        },
+        "yDimension": [],
+        "yMeasure": []
       },
+      "engineType": "LINO",
       "maxDataBytes": 157286400
     },
     {
       "copySelectionFromScript": true,
-      "engineType": "LINO",
       "def": {
-        "type": "pie",
-        "variant": "normal",
-        "name": "Count by price_first_item_purchased",
-        "userEditedName": false,
+        "animationDimension": [],
+        "animationFrameDuration": 3000,
+        "animationRepeat": true,
+        "axis1LogScale": false,
+        "axis2LogScale": false,
+        "boxplotBreakdownDim": [],
+        "boxplotValue": [],
+        "bubblesOptions": {
+          "defaultRadius": 5.0,
+          "singleShape": "FILLED_CIRCLE"
+        },
+        "chartHeight": 200,
+        "colorMeasure": [],
+        "colorOptions": {
+          "ccScaleMode": "NORMAL",
+          "colorPalette": "default",
+          "customColors": {},
+          "customPalette": {
+            "colors": [],
+            "fixedValues": false,
+            "id": "__dku_custom__",
+            "name": "Custom Palette",
+            "values": []
+          },
+          "heatDensityMapIntensity": 0.5,
+          "heatDensityMapRadius": 0.5,
+          "numQuantizeSteps": 5,
+          "paletteMiddleValue": 0.0,
+          "paletteType": "CONTINUOUS",
+          "quantizationMode": "NONE",
+          "singleColor": "#2678B1",
+          "transparency": 0.75
+        },
+        "computeMode": "NORMAL",
+        "disableSafetyLimits": false,
+        "displayXAxis": true,
+        "displayYAxis": true,
+        "facetDimension": [],
+        "fillOpacity": 0.6,
+        "filters": [],
         "genericDimension0": [
           {
             "column": "price_first_item_purchased",
-            "type": "NUMERICAL",
-            "numParams": {
-              "mode": "FIXED_NB",
-              "nbBins": 10,
-              "binSize": 100,
-              "emptyBinsMode": "ZEROS"
-            },
-            "maxValues": 100,
-            "generateOthersCategory": true,
-            "oneTickPerBin": false,
             "filters": [],
+            "generateOthersCategory": true,
             "isA": "dimension",
+            "maxValues": 100,
+            "numParams": {
+              "binSize": 100,
+              "emptyBinsMode": "ZEROS",
+              "mode": "FIXED_NB",
+              "nbBins": 10
+            },
+            "oneTickPerBin": "NO",
             "possibleSorts": [
               {
-                "type": "NATURAL",
                 "label": "Natural ordering",
-                "sortAscending": true
+                "sortAscending": true,
+                "type": "NATURAL"
               },
               {
-                "type": "AGGREGATION",
+                "label": "Count of records, descending",
                 "measureIdx": 0,
-                "label": "Count of records, descending"
+                "type": "AGGREGATION"
               },
               {
-                "type": "AGGREGATION",
-                "measureIdx": 0,
                 "label": "Count of records, ascending",
-                "sortAscending": true
+                "measureIdx": 0,
+                "sortAscending": true,
+                "type": "AGGREGATION"
               }
             ],
             "sort": {
-              "type": "NATURAL",
               "label": "Natural ordering",
-              "sortAscending": true
-            }
+              "sortAscending": true,
+              "type": "NATURAL"
+            },
+            "type": "NUMERICAL"
           }
         ],
         "genericDimension1": [],
-        "facetDimension": [],
-        "animationDimension": [],
         "genericMeasures": [
           {
-            "function": "COUNT",
-            "type": "NUMERICAL",
-            "displayed": true,
-            "isA": "measure",
+            "computeMode": "NORMAL",
+            "computeModeDim": 0,
             "displayAxis": "axis1",
             "displayType": "column",
-            "computeMode": "NORMAL",
-            "computeModeDim": 0
+            "displayed": true,
+            "function": "COUNT",
+            "isA": "measure",
+            "type": "NUMERICAL"
           }
         ],
-        "xDimension": [],
-        "yDimension": [],
-        "uaXDimension": [],
-        "uaYDimension": [],
-        "uaSize": [],
-        "uaShape": [],
-        "uaColor": [],
-        "uaTooltip": [],
-        "groupDimension": [],
-        "xMeasure": [],
-        "yMeasure": [],
-        "colorMeasure": [],
-        "sizeMeasure": [],
         "geometry": [],
-        "tooltipMeasures": [],
-        "boxplotBreakdownDim": [],
-        "boxplotValue": [],
-        "filters": [],
-        "axis1LogScale": false,
-        "axis2LogScale": false,
-        "includeZero": true,
-        "smoothing": true,
-        "showLegend": true,
-        "showXAxis": false,
-        "showInChartValues": false,
-        "showInChartLabels": true,
-        "strokeWidth": 1,
-        "fillOpacity": 0.6,
-        "showXAxisLabel": true,
-        "showYAxisLabel": true,
-        "displayXAxis": true,
-        "displayYAxis": true,
-        "hexbinRadius": 20,
+        "groupDimension": [],
         "hexbinNumber": 20,
+        "hexbinRadius": 20,
         "hexbinRadiusMode": "NUM_HEXAGONS",
-        "yCustomExtent": {
-          "editMode": "AUTO",
-          "manualExtent": [
-            null,
-            null
-          ]
+        "includeZero": true,
+        "legendPlacement": "OUTER_RIGHT",
+        "mapGridOptions": {
+          "gridLatDeg": 0.5,
+          "gridLonDeg": 0.5
         },
-        "xCustomExtent": {
-          "editMode": "AUTO",
-          "manualExtent": [
-            null,
-            null
-          ]
+        "mapOptions": {
+          "lockSquareGrid": false,
+          "tilesLayer": "cartodb-positron"
         },
-        "chartHeight": 200,
-        "singleXAxis": true,
         "multiTooltips": false,
-        "animationFrameDuration": 3000,
-        "animationRepeat": true,
-        "colorOptions": {
-          "singleColor": "#2678B1",
-          "transparency": 0.75,
-          "colorPalette": "default",
-          "ccScaleMode": "NORMAL",
-          "customPalette": {
-            "id": "__dku_custom__",
-            "name": "Custom Palette",
-            "colors": [],
-            "values": [],
-            "fixedValues": false
-          },
-          "paletteType": "CONTINUOUS",
-          "quantizationMode": "NONE",
-          "numQuantizeSteps": 5,
-          "paletteMiddleValue": 0.0,
-          "customColors": {},
-          "heatDensityMapIntensity": 0.5,
-          "heatDensityMapRadius": 0.5
-        },
-        "bubblesOptions": {
-          "defaultRadius": 5.0,
-          "singleShape": "FILLED_CIRCLE"
-        },
-        "computeMode": "NORMAL",
-        "xAxisMode": "NORMAL",
-        "yAxisMode": "NORMAL",
+        "name": "Count by price_first_item_purchased",
         "pieOptions": {
           "donutHoleSize": 54.0
         },
@@ -897,162 +829,192 @@
           "equalScales": false,
           "identityLine": false
         },
-        "mapOptions": {
-          "tilesLayer": "cartodb-positron",
-          "lockSquareGrid": false
-        },
-        "mapGridOptions": {
-          "gridLonDeg": 0.5,
-          "gridLatDeg": 0.5
-        },
-        "thumbnailData": "data:image/png;base64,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\u003d",
-        "disableSafetyLimits": false,
+        "showInChartLabels": true,
+        "showInChartValues": false,
+        "showLegend": true,
+        "showXAxis": false,
+        "showXAxisLabel": true,
+        "showYAxisLabel": true,
+        "singleXAxis": true,
+        "sizeMeasure": [],
+        "smoothing": true,
+        "strokeWidth": 1,
+        "thumbnailData": "data:image/png;base64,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",
+        "tooltipMeasures": [],
+        "type": "pie",
+        "uaColor": [],
+        "uaShape": [],
+        "uaSize": [],
+        "uaTooltip": [],
+        "uaXDimension": [],
+        "uaYDimension": [],
         "useLiveProcessingIfAvailable": true,
-        "legendPlacement": "OUTER_RIGHT"
+        "userEditedName": false,
+        "valuesInChartDisplayOptions": {
+          "displayMode": "LABELS",
+          "displayPieLabelsOrValues": true
+        },
+        "variant": "normal",
+        "xAxisFormatting": {
+          "customExtent": {
+            "editMode": "AUTO",
+            "manualExtent": [
+              null,
+              null
+            ]
+          },
+          "displayAxis": true,
+          "isLogScale": false,
+          "showAxisTitle": true
+        },
+        "xAxisMode": "NORMAL",
+        "xCustomExtent": {
+          "editMode": "AUTO",
+          "manualExtent": [
+            null,
+            null
+          ]
+        },
+        "xDimension": [],
+        "xMeasure": [],
+        "yAxesFormatting": [
+          {
+            "customExtent": {
+              "editMode": "AUTO",
+              "manualExtent": [
+                null,
+                null
+              ]
+            },
+            "displayAxis": true,
+            "isLogScale": false,
+            "showAxisTitle": true
+          }
+        ],
+        "yAxisMode": "NORMAL",
+        "yCustomExtent": {
+          "editMode": "AUTO",
+          "manualExtent": [
+            null,
+            null
+          ]
+        },
+        "yDimension": [],
+        "yMeasure": []
       },
+      "engineType": "LINO",
       "maxDataBytes": 157286400
     },
     {
       "copySelectionFromScript": true,
-      "engineType": "LINO",
       "def": {
-        "type": "grouped_columns",
-        "variant": "normal",
-        "name": "Count by Country",
-        "userEditedName": false,
-        "genericDimension0": [
-          {
-            "column": "Country",
-            "type": "ALPHANUM",
-            "numParams": {
-              "emptyBinsMode": "ZEROS"
-            },
-            "maxValues": 20,
-            "generateOthersCategory": true,
-            "oneTickPerBin": false,
-            "filters": [],
-            "isA": "dimension",
-            "possibleSorts": [
-              {
-                "type": "NATURAL",
-                "label": "Natural ordering",
-                "sortAscending": true
-              },
-              {
-                "type": "AGGREGATION",
-                "measureIdx": 0,
-                "label": "Count of records, descending"
-              },
-              {
-                "type": "AGGREGATION",
-                "measureIdx": 0,
-                "label": "Count of records, ascending",
-                "sortAscending": true
-              }
-            ],
-            "sort": {
-              "type": "AGGREGATION",
-              "measureIdx": 0,
-              "label": "Count of records, descending"
-            }
-          }
-        ],
-        "genericDimension1": [],
-        "facetDimension": [],
         "animationDimension": [],
-        "genericMeasures": [
-          {
-            "function": "COUNT",
-            "type": "NUMERICAL",
-            "displayed": true,
-            "isA": "measure",
-            "displayAxis": "axis1",
-            "displayType": "column",
-            "computeMode": "NORMAL",
-            "computeModeDim": 0
-          }
-        ],
-        "xDimension": [],
-        "yDimension": [],
-        "uaXDimension": [],
-        "uaYDimension": [],
-        "uaSize": [],
-        "uaShape": [],
-        "uaColor": [],
-        "uaTooltip": [],
-        "groupDimension": [],
-        "xMeasure": [],
-        "yMeasure": [],
-        "colorMeasure": [],
-        "sizeMeasure": [],
-        "geometry": [],
-        "tooltipMeasures": [],
-        "boxplotBreakdownDim": [],
-        "boxplotValue": [],
-        "filters": [],
-        "axis1LogScale": false,
-        "axis2LogScale": false,
-        "includeZero": true,
-        "smoothing": true,
-        "showLegend": true,
-        "showXAxis": false,
-        "showInChartValues": false,
-        "showInChartLabels": true,
-        "strokeWidth": 1,
-        "fillOpacity": 0.6,
-        "showXAxisLabel": true,
-        "showYAxisLabel": true,
-        "displayXAxis": true,
-        "displayYAxis": true,
-        "hexbinRadius": 20,
-        "hexbinNumber": 20,
-        "hexbinRadiusMode": "NUM_HEXAGONS",
-        "yCustomExtent": {
-          "editMode": "AUTO",
-          "manualExtent": [
-            null,
-            null
-          ]
-        },
-        "xCustomExtent": {
-          "editMode": "AUTO",
-          "manualExtent": [
-            null,
-            null
-          ]
-        },
-        "chartHeight": 200,
-        "singleXAxis": true,
-        "multiTooltips": false,
         "animationFrameDuration": 3000,
         "animationRepeat": true,
-        "colorOptions": {
-          "singleColor": "#2678B1",
-          "transparency": 0.75,
-          "colorPalette": "default",
-          "ccScaleMode": "NORMAL",
-          "customPalette": {
-            "id": "__dku_custom__",
-            "name": "Custom Palette",
-            "colors": [],
-            "values": [],
-            "fixedValues": false
-          },
-          "paletteType": "CONTINUOUS",
-          "quantizationMode": "NONE",
-          "numQuantizeSteps": 5,
-          "paletteMiddleValue": 0.0,
-          "customColors": {},
-          "heatDensityMapIntensity": 0.5,
-          "heatDensityMapRadius": 0.5
-        },
+        "axis1LogScale": false,
+        "axis2LogScale": false,
+        "boxplotBreakdownDim": [],
+        "boxplotValue": [],
         "bubblesOptions": {
           "defaultRadius": 5.0,
           "singleShape": "FILLED_CIRCLE"
         },
+        "chartHeight": 200,
+        "colorMeasure": [],
+        "colorOptions": {
+          "ccScaleMode": "NORMAL",
+          "colorPalette": "default",
+          "customColors": {},
+          "customPalette": {
+            "colors": [],
+            "fixedValues": false,
+            "id": "__dku_custom__",
+            "name": "Custom Palette",
+            "values": []
+          },
+          "heatDensityMapIntensity": 0.5,
+          "heatDensityMapRadius": 0.5,
+          "numQuantizeSteps": 5,
+          "paletteMiddleValue": 0.0,
+          "paletteType": "CONTINUOUS",
+          "quantizationMode": "NONE",
+          "singleColor": "#2678B1",
+          "transparency": 0.75
+        },
         "computeMode": "NORMAL",
-        "xAxisMode": "NORMAL",
-        "yAxisMode": "NORMAL",
+        "disableSafetyLimits": false,
+        "displayXAxis": true,
+        "displayYAxis": true,
+        "facetDimension": [],
+        "fillOpacity": 0.6,
+        "filters": [],
+        "genericDimension0": [
+          {
+            "column": "Country",
+            "filters": [],
+            "generateOthersCategory": true,
+            "isA": "dimension",
+            "maxValues": 20,
+            "numParams": {
+              "emptyBinsMode": "ZEROS"
+            },
+            "oneTickPerBin": "NO",
+            "possibleSorts": [
+              {
+                "label": "Natural ordering",
+                "sortAscending": true,
+                "type": "NATURAL"
+              },
+              {
+                "label": "Count of records, descending",
+                "measureIdx": 0,
+                "type": "AGGREGATION"
+              },
+              {
+                "label": "Count of records, ascending",
+                "measureIdx": 0,
+                "sortAscending": true,
+                "type": "AGGREGATION"
+              }
+            ],
+            "sort": {
+              "label": "Count of records, descending",
+              "measureIdx": 0,
+              "type": "AGGREGATION"
+            },
+            "type": "ALPHANUM"
+          }
+        ],
+        "genericDimension1": [],
+        "genericMeasures": [
+          {
+            "computeMode": "NORMAL",
+            "computeModeDim": 0,
+            "displayAxis": "axis1",
+            "displayType": "column",
+            "displayed": true,
+            "function": "COUNT",
+            "isA": "measure",
+            "type": "NUMERICAL"
+          }
+        ],
+        "geometry": [],
+        "groupDimension": [],
+        "hexbinNumber": 20,
+        "hexbinRadius": 20,
+        "hexbinRadiusMode": "NUM_HEXAGONS",
+        "includeZero": true,
+        "legendPlacement": "OUTER_RIGHT",
+        "mapGridOptions": {
+          "gridLatDeg": 0.5,
+          "gridLonDeg": 0.5
+        },
+        "mapOptions": {
+          "lockSquareGrid": false,
+          "tilesLayer": "cartodb-positron"
+        },
+        "multiTooltips": false,
+        "name": "Count by Country",
         "pieOptions": {
           "donutHoleSize": 54.0
         },
@@ -1060,20 +1022,212 @@
           "equalScales": false,
           "identityLine": false
         },
-        "mapOptions": {
-          "tilesLayer": "cartodb-positron",
-          "lockSquareGrid": false
-        },
-        "mapGridOptions": {
-          "gridLonDeg": 0.5,
-          "gridLatDeg": 0.5
-        },
-        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAA+FJREFUeF7t3b1rVEEUBfBz38aYqIU2gpjCIoignSj42UUhiVpYChYKioWClf4Dgm7lR2VAi2hlYyMLgigkfoAhIGgwRZosSiyCCgYxuPuurIvJzuwWI+M+976clLMz+86c33sTkpBEwI9cNyC53h03BwLn/CYgMIFz3kDOt8cnmMA5byDn2+MTTOB6A/3nS6tbdTFza3Ax5x2Z3l7wE7zl0qPDClxu3K0KrpSvDj8x3UDOwxOYwPUG+ATbvBP4BNt0C05N4OCqbE4ksE234NQEDq7K5kQC23QLTk3g4KpsTiSwTbfg1AQOrsrmRALbdAtOTeDgqmxOJLBNt+DUBA6uyuZEAtt0C05N4OCqbE4ksE234NQEDq7K5kQC23QLTk3g4KpsTiSwTbfg1AQOrsrmRALbdAtOTeDgqmxOJLBNt+DUBA6uyuZEAtt0C05N4OCqbE4ksE23ptR9Fx/0dnWvPeS/QOAcARe615Sc7SjGCUzgegP87cLOvhNqR/Q/f4JFCiOq6fHGratirFwcutnZdeQvXRuBq2dcYHlI4OxvIAJn33mmVyRwpnVnfzECZ995plfMFFigb/3dzRaHn2W64xV2sYyBMQDRdX86VpXpcnHo3ArrPNPtEjjTurO/2H8HFuAboL2NW58tDl0ARLOvI39X7Axg0V2N1YomNyDqAKeozpSvHZ3KH0F7d9ShwDKqoicddJGRVLHRqSPBZ9F0wa+okhYm/LGPxcEP7a2yM9/dFLCqut8dS+SupHrKqVbxFIKtAPqWxkXmoPoOIjvc765pCYrNjWOJFGaRVN40cVWSr/5Y1w/54o912h9hXVnAwIADDNwR4LRzUqBwW1E969009wGcgDT8LwvFJER6AN2+NFfxHSIlhR5x31NHFeKeSKr3JEncEwlAmlbnm8+CwqemmytRTSX56Yynul40mXbGKpWedJVc9/bz1z8uPOYep4Vx1eoB92mRaRHd1hReZaHxS6fa66Iyof7nZZFxVXXfM5FXkuoeL/wcBJtaHJi1I3r5qQagwEsB9nrAY4rqQe89JyHY6Y3VMGvAiXstmXLQf7+ozwHZ767XFxDZ562dAbS/RfbaSbHB7Vheq+puN7s81vrptXzPVRffS9I96GWfD/55cIswHDLQAIENIMVEJHBMewbWEtgAUkxEAse0Z2AtgQ0gxUQkcEx7BtYS2ABSTEQCx7RnYC2BDSDFRCRwTHsG1hLYAFJMRALHtGdgLYENIMVEJHBMewbWEtgAUkxEAse0Z2AtgQ0gxUQkcEx7BtYS2ABSTEQCx7RnYC2BDSDFRCRwTHsG1hLYAFJMxF+ENZGFmQYAgAAAAABJRU5ErkJggg\u003d\u003d",
-        "disableSafetyLimits": false,
+        "showInChartLabels": true,
+        "showInChartValues": false,
+        "showLegend": true,
+        "showXAxis": false,
+        "showXAxisLabel": true,
+        "showYAxisLabel": true,
+        "singleXAxis": true,
+        "sizeMeasure": [],
+        "smoothing": true,
+        "strokeWidth": 1,
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAA+FJREFUeF7t3b1rVEEUBfBz38aYqIU2gpjCIoignSj42UUhiVpYChYKioWClf4Dgm7lR2VAi2hlYyMLgigkfoAhIGgwRZosSiyCCgYxuPuurIvJzuwWI+M+976clLMz+86c33sTkpBEwI9cNyC53h03BwLn/CYgMIFz3kDOt8cnmMA5byDn2+MTTOB6A/3nS6tbdTFza3Ax5x2Z3l7wE7zl0qPDClxu3K0KrpSvDj8x3UDOwxOYwPUG+ATbvBP4BNt0C05N4OCqbE4ksE234NQEDq7K5kQC23QLTk3g4KpsTiSwTbfg1AQOrsrmRALbdAtOTeDgqmxOJLBNt+DUBA6uyuZEAtt0C05N4OCqbE4ksE234NQEDq7K5kQC23QLTk3g4KpsTiSwTbfg1AQOrsrmRALbdAtOTeDgqmxOJLBNt+DUBA6uyuZEAtt0C05N4OCqbE4ksE23ptR9Fx/0dnWvPeS/QOAcARe615Sc7SjGCUzgegP87cLOvhNqR/Q/f4JFCiOq6fHGratirFwcutnZdeQvXRuBq2dcYHlI4OxvIAJn33mmVyRwpnVnfzECZ995plfMFFigb/3dzRaHn2W64xV2sYyBMQDRdX86VpXpcnHo3ArrPNPtEjjTurO/2H8HFuAboL2NW58tDl0ARLOvI39X7Axg0V2N1YomNyDqAKeozpSvHZ3KH0F7d9ShwDKqoicddJGRVLHRqSPBZ9F0wa+okhYm/LGPxcEP7a2yM9/dFLCqut8dS+SupHrKqVbxFIKtAPqWxkXmoPoOIjvc765pCYrNjWOJFGaRVN40cVWSr/5Y1w/54o912h9hXVnAwIADDNwR4LRzUqBwW1E969009wGcgDT8LwvFJER6AN2+NFfxHSIlhR5x31NHFeKeSKr3JEncEwlAmlbnm8+CwqemmytRTSX56Yynul40mXbGKpWedJVc9/bz1z8uPOYep4Vx1eoB92mRaRHd1hReZaHxS6fa66Iyof7nZZFxVXXfM5FXkuoeL/wcBJtaHJi1I3r5qQagwEsB9nrAY4rqQe89JyHY6Y3VMGvAiXstmXLQf7+ozwHZ767XFxDZ562dAbS/RfbaSbHB7Vheq+puN7s81vrptXzPVRffS9I96GWfD/55cIswHDLQAIENIMVEJHBMewbWEtgAUkxEAse0Z2AtgQ0gxUQkcEx7BtYS2ABSTEQCx7RnYC2BDSDFRCRwTHsG1hLYAFJMRALHtGdgLYENIMVEJHBMewbWEtgAUkxEAse0Z2AtgQ0gxUQkcEx7BtYS2ABSTEQCx7RnYC2BDSDFRCRwTHsG1hLYAFJMxF+ENZGFmQYAgAAAAABJRU5ErkJggg==",
+        "tooltipMeasures": [],
+        "type": "grouped_columns",
+        "uaColor": [],
+        "uaShape": [],
+        "uaSize": [],
+        "uaTooltip": [],
+        "uaXDimension": [],
+        "uaYDimension": [],
         "useLiveProcessingIfAvailable": true,
-        "legendPlacement": "OUTER_RIGHT"
+        "userEditedName": false,
+        "valuesInChartDisplayOptions": {
+          "displayMode": "VALUES",
+          "displayValues": false
+        },
+        "variant": "normal",
+        "xAxisFormatting": {
+          "customExtent": {
+            "editMode": "AUTO",
+            "manualExtent": [
+              null,
+              null
+            ]
+          },
+          "displayAxis": true,
+          "isLogScale": false,
+          "showAxisTitle": true
+        },
+        "xAxisMode": "NORMAL",
+        "xCustomExtent": {
+          "editMode": "AUTO",
+          "manualExtent": [
+            null,
+            null
+          ]
+        },
+        "xDimension": [],
+        "xMeasure": [],
+        "yAxesFormatting": [
+          {
+            "customExtent": {
+              "editMode": "AUTO",
+              "manualExtent": [
+                null,
+                null
+              ]
+            },
+            "displayAxis": true,
+            "isLogScale": false,
+            "showAxisTitle": true
+          }
+        ],
+        "yAxisMode": "NORMAL",
+        "yCustomExtent": {
+          "editMode": "AUTO",
+          "manualExtent": [
+            null,
+            null
+          ]
+        },
+        "yDimension": [],
+        "yMeasure": []
       },
+      "engineType": "LINO",
       "maxDataBytes": 157286400
     }
-  ]
+  ],
+  "script": {
+    "analysisColumnData": {},
+    "coloring": {
+      "individualColumns": [],
+      "scheme": "MEANING_AND_STATUS",
+      "valueColoringMode": "HASH"
+    },
+    "columnWidthsByName": {
+      "Country": 127,
+      "GDP_per_cap": 100,
+      "High_Revenue": 105,
+      "Tier_Rev": 106,
+      "age": 100,
+      "campaign": 100,
+      "customer_id": 134,
+      "gender": 100,
+      "ip": 120,
+      "ip_geopoint": 190,
+      "pages_visited": 113,
+      "price_first_item_purchased": 210,
+      "revenue": 100
+    },
+    "columnsSelection": {
+      "mode": "ALL"
+    },
+    "explorationFilters": [],
+    "explorationSampling": {
+      "_refreshTrigger": 8,
+      "autoRefreshSample": false,
+      "selection": {
+        "filter": {
+          "distinct": false,
+          "enabled": false
+        },
+        "latestPartitionsN": 1,
+        "maxReadUncompressedBytes": -1,
+        "maxRecords": 100000,
+        "maxRecordsForDisplay": -1,
+        "maxStoredBytes": 104857600,
+        "ordering": {
+          "enabled": false,
+          "rules": []
+        },
+        "partitionSelectionMethod": "ALL",
+        "samplingMethod": "HEAD_SEQUENTIAL",
+        "targetRatio": 0.5,
+        "timeout": -1,
+        "withinFirstN": -1
+      }
+    },
+    "exploreUIParams": {
+      "autoRefresh": true
+    },
+    "fullSampleStatistics": {
+      "advanced": true,
+      "basic": true,
+      "computeCostFreeMetrics": false,
+      "countDistinct": true,
+      "engineConfig": {
+        "basic": {},
+        "dss": {
+          "active": true,
+          "selection": {
+            "filter": {
+              "distinct": false,
+              "enabled": false
+            },
+            "latestPartitionsN": 1,
+            "maxReadUncompressedBytes": -1,
+            "maxRecords": -1,
+            "ordering": {
+              "enabled": false,
+              "rules": []
+            },
+            "partitionSelectionMethod": "ALL",
+            "samplingMethod": "FULL",
+            "targetRatio": 0.02,
+            "useMemTable": false,
+            "withinFirstN": -1
+          }
+        },
+        "hive": {
+          "active": true,
+          "extraConf": []
+        },
+        "impala": {
+          "active": true
+        },
+        "padRunsWithMetrics": false,
+        "python": {},
+        "spark": {
+          "active": true,
+          "extraConf": []
+        },
+        "sql": {
+          "active": true
+        }
+      },
+      "numberTopValues": 10,
+      "percentile": false,
+      "updateOnAnalyzeBoxOpen": false,
+      "validity": false
+    },
+    "globalSearchQuery": "",
+    "maxProcessedMemTableBytes": -1,
+    "previewMode": "ALL_ROWS",
+    "sorting": [],
+    "steps": [],
+    "vizSampling": {
+      "_refreshTrigger": 0,
+      "autoRefreshSample": false,
+      "selection": {
+        "filter": {
+          "distinct": false,
+          "enabled": false
+        },
+        "latestPartitionsN": 1,
+        "maxReadUncompressedBytes": -1,
+        "maxRecords": -1,
+        "ordering": {
+          "enabled": false,
+          "rules": []
+        },
+        "partitionSelectionMethod": "ALL",
+        "samplingMethod": "FULL",
+        "targetRatio": 0.02,
+        "useMemTable": false,
+        "withinFirstN": -1
+      }
+    }
+  }
 }
