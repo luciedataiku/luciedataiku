@@ -6,6 +6,7 @@
     "columnsSelection": {
       "mode": "ALL"
     },
+    "columnOrder": [],
     "columnWidthsByName": {},
     "columnUseScientificNotationByName": {},
     "coloring": {
@@ -165,6 +166,17 @@
           "displayPieLabelsOrValues": false,
           "displayMode": "VALUES"
         },
+        "stackedColumnsOptions": {
+          "totalsInChartDisplayOptions": {
+            "textFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "addDetails": false,
+            "additionalMeasures": []
+          }
+        },
         "chartHeight": 200,
         "singleXAxis": true,
         "multiTooltips": false,
@@ -223,6 +235,7 @@
           "identityLine": false,
           "connectPoints": {
             "enabled": false,
+            "splitBy": "COLOR",
             "lineFormatting": {
               "color": "#000",
               "size": 1
@@ -249,6 +262,7 @@
         "scatterMPOptions": {
           "connectPoints": {
             "enabled": false,
+            "splitBy": "COLOR",
             "lineFormatting": {
               "color": "#000",
               "size": 1
@@ -289,6 +303,9 @@
         "sankeyOptions": {
           "curveness": 0.5,
           "linkColorVariant": "GRADIENT"
+        },
+        "gaugeOptions": {
+          "displayPointer": false
         },
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT"
