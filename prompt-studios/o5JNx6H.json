@@ -22,7 +22,7 @@
           "requiredJSONObjectKeys": [],
           "forbiddenTerms": []
         },
-        "promptTemplateQueriesSource": "DATASET"
+        "promptTemplateQueriesSource": "INLINE"
       },
       "llmId": "agent:pE41HjvE",
       "containerSelection": {
@@ -32,7 +32,14 @@
         "stopSequences": []
       },
       "nbRows": 8,
-      "inlinePromptTemplateQueries": [],
+      "inlinePromptTemplateQueries": [
+        {
+          "data": {
+            "input": "How should I handle customer conflict?"
+          },
+          "singleInputData": ""
+        }
+      ],
       "tags": [],
       "starred": false
     }
