@@ -19,14 +19,6 @@
       "objectType": "DATASET"
     },
     {
-      "objectId": "evaluate_on_evaluation_data_prepared",
-      "objectType": "RECIPE"
-    },
-    {
-      "objectId": "F5lDhVmk",
-      "objectType": "MODEL_EVALUATION_STORE"
-    },
-    {
       "objectId": "7Z1ITqvo",
       "objectType": "MANAGED_FOLDER"
     },
@@ -72,6 +64,7 @@
     }
   ],
   "shared": [],
+  "position": {},
   "tags": [],
   "customFields": {},
   "checklists": {
