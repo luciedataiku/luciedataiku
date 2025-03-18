@@ -1,5 +1,5 @@
 {
-  "type": "Snowflake",
+  "type": "PostgreSQL",
   "managed": true,
   "featureGroup": false,
   "shortDesc": "",
@@ -73,21 +73,20 @@
     "Model Train"
   ],
   "params": {
-    "connection": "Snowflake-AWS",
+    "writeWithCopyBadDataBehavior": "NOVERIFY_ERROR",
+    "connection": "Postgres-local",
     "notReadyIfEmpty": false,
     "mode": "table",
     "partitioningType": "custom",
     "normalizeDoubles": true,
-    "catalog": "SEDEMO",
-    "table": "${projectKey}_CUSTOMER_DATA_CLEAN_PYTHON",
-    "schema": "MIKEW",
+    "table": "${projectKey}_customer_data_clean_python",
     "tableCreationMode": "auto",
     "writeInsertBatchSize": 10000,
     "writeDescriptionsAsSQLComment": false,
     "noDropOnSchemaMismatch": false,
     "writeJDBCBadDataBehavior": "DISCARD_ROW",
-    "datetimenotzReadMode": "AS_STRING",
-    "dateonlyReadMode": "AS_DATE",
+    "datetimenotzReadMode": "AS_IS",
+    "dateonlyReadMode": "AS_IS",
     "variablesExpansionLoopConfig": {
       "enabled": false,
       "mode": "CREATE_VARIABLE_FOR_EACH_COLUMN",
