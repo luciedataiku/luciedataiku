@@ -11,10 +11,6 @@
       "objectType": "SAVED_MODEL"
     },
     {
-      "objectId": "compute_new_customer_data_1_sql",
-      "objectType": "RECIPE"
-    },
-    {
       "objectId": "new_customer_data_1_sql",
       "objectType": "DATASET"
     },
