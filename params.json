@@ -269,10 +269,10 @@
       }
     },
     "container": {
-      "containerMode": "NONE"
+      "containerMode": "INHERIT"
     },
     "containerForVisualRecipesWorkloads": {
-      "containerMode": "NONE"
+      "containerMode": "INHERIT"
     },
     "datasetsCreationSettings": {
       "useGlobal": true,
