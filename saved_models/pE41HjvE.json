@@ -42,7 +42,22 @@
         "maxParallelRequestsPerProcess": 4
       },
       "toolsUsingAgentSettings": {
-        "tools": [],
+        "tools": [
+          {
+            "toolRef": "8JPyoQl"
+          },
+          {
+            "toolRef": "AVXJ9fx"
+          },
+          {
+            "toolRef": "ReFfmER"
+          },
+          {
+            "toolRef": "l1NXJtn"
+          }
+        ],
+        "llmId": "openai:SE-open-ai:gpt-4o",
+        "systemPromptAppend": "This agent should:\n1. act as an expert on customer service policies. \n2. act as an expert on our customers by being able to query a related dataset. \n3. be able to predict whether a prospective customer should be identified as a high value customer by using a predictive model.\n4. act as an expert on querying datasets related to sales to customers that aren\u0027t answered with a simple lookup.",
         "containerExecSelection": {
           "containerMode": "INHERIT"
         },
