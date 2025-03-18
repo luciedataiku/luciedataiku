@@ -332,7 +332,7 @@
     },
     "dkuProperties": []
   },
-  "name": "Customer Lifetime Value (Baseline)",
+  "name": "Agentic CLV and Policies",
   "imgPattern": 2,
   "showInitials": false,
   "metrics": {
@@ -399,7 +399,7 @@
     "extendedProperties": {}
   },
   "description": "# Introduction\n\nIn this project, we want to predict how much net profit each new customer is going to bring us in total and focus on those who will be high revenue customers.\n\n# Business goals\nThe goal is to build a model to predict how much money a customer will spend, based on his first interactions on our website.\nTo do this, we\u0027ll be using lots of types of data: web traffic data, and historical customer purchases, enriched with open data on countries (GDP).\n\n# How do we do this?\n\nWe have collected several different types of data from our historical customers:\n- Demographic information (age, gender, location)\n- Their actions on our website\n- The marketing campaigns they received\n- Their previous purchases\n\nIn addition, we\u0027re going to use data about their location to enrich our dataset.\n\nUsing a preparation step, we\u0027re going to start by joining the different data sources. Then we\u0027ll enrich that data in order to train the model. Then, we can copy the recipe and apply it to new data, so we can score new users using our model!",
-  "shortDesc": "The goal of this project is to predict high-value customers",
+  "shortDesc": "The goal of this project is to predict high-value customers\nThe project *AGENTICCLVANDPOLICIES* was copied from *CLV* by Administrator on Mar 18th 2025",
   "tags": [
     "retail",
     "visual recipe",
