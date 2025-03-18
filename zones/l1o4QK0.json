@@ -11,10 +11,6 @@
       "objectType": "SAVED_MODEL"
     },
     {
-      "objectId": "new_customer_data_1_sql",
-      "objectType": "DATASET"
-    },
-    {
       "objectId": "new_customers_data",
       "objectType": "DATASET"
     },
