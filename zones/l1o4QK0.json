@@ -19,14 +19,6 @@
       "objectType": "DATASET"
     },
     {
-      "objectId": "score_new_customer_data_1_1",
-      "objectType": "RECIPE"
-    },
-    {
-      "objectId": "new_customer_data_1_scored",
-      "objectType": "DATASET"
-    },
-    {
       "objectId": "compute_new_customer_data_1_sql",
       "objectType": "RECIPE"
     },
