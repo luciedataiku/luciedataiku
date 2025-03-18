@@ -1,7 +1,6 @@
 {
   "type": "shaker",
   "neverRecomputeExistingPartitions": false,
-  "optionalDependencies": false,
   "params": {
     "engineType": "DSS",
     "engineParams": {
@@ -47,7 +46,10 @@
         "pipelineAllowStart": true,
         "pipelineAllowMerge": true
       },
-      "maxThreads": 8
+      "maxThreads": 8,
+      "containerSelection": {
+        "containerMode": "INHERIT"
+      }
     }
   },
   "customMeta": {
@@ -55,6 +57,7 @@
   },
   "redispatchPartitioning": false,
   "maxRunningActivities": 0,
+  "hashPropagationBehavior": "INHERIT",
   "variables": {},
   "dkuProperties": [],
   "inputs": {
@@ -78,13 +81,6 @@
     }
   },
   "labels": [],
-  "versionTag": {
-    "versionNumber": 46,
-    "lastModifiedBy": {
-      "login": "admin"
-    },
-    "lastModifiedOn": 1649772564750
-  },
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
