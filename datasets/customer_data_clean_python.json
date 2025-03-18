@@ -2,7 +2,7 @@
   "type": "PostgreSQL",
   "managed": true,
   "featureGroup": false,
-  "shortDesc": "",
+  "shortDesc": "This dataset can be used for SQL queires and customer lookups",
   "formatType": "csv",
   "checklists": {
     "checklists": []
@@ -109,7 +109,7 @@
       {"name":"Tier_Rev","type":"string"},
       {"name":"High_Revenue","type":"boolean"}
     ],
-    "userModified": false
+    "userModified": true
   },
   "typeSystemVersion": "V1",
   "dkuProperties": [],
