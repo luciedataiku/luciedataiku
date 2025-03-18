@@ -8,7 +8,7 @@
     "input": {
       "record": {
         "age": 30,
-        "gender": "M",
+        "gender": "F",
         "Country": "China"
       }
     },
