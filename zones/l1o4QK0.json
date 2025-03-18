@@ -21,6 +21,14 @@
     {
       "objectId": "compute_new_customers_data_prepared",
       "objectType": "RECIPE"
+    },
+    {
+      "objectId": "new_customers_scored",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "score_new_customers_data_prepared",
+      "objectType": "RECIPE"
     }
   ],
   "shared": [],
