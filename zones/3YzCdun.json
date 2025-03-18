@@ -1,7 +1,12 @@
 {
   "name": "Customer Service RAG",
   "color": "#465A64",
-  "items": [],
+  "items": [
+    {
+      "objectId": "eg2JixD8",
+      "objectType": "MANAGED_FOLDER"
+    }
+  ],
   "shared": [],
   "position": {},
   "tags": [],
