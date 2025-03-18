@@ -1,0 +1,17 @@
+{
+  "name": "predict_high_value",
+  "type": "ClassicalPredictionModelPredict",
+  "dkuProperties": [],
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "admin"
+    },
+    "lastModifiedOn": 1742306784348
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
