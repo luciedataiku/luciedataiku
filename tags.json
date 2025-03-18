@@ -1,19 +1,7 @@
 {
   "tags": {
-    "dataanalyst": {
-      "color": "#d66b9b"
-    },
-    "Data Prep": {
-      "color": "#de1ea5"
-    },
-    "visual recipe": {
-      "color": "#FFD83D"
-    },
     "recipe-editor": {
       "color": "#1ac2ab"
-    },
-    "Model Score": {
-      "color": "#0d3b82"
     },
     "retail": {
       "color": "#28aadd"
@@ -45,8 +33,8 @@
     "imported": {
       "color": "#263238"
     },
-    "Data Preparation:Data Cleansing": {
-      "color": "#0f6d82"
+    "department:engineering": {
+      "color": "#de1ea5"
     },
     "hadoop": {
       "color": "#a088bd"
@@ -54,10 +42,37 @@
     "Code Language:Python": {
       "color": "#94be8e"
     },
+    "department:finance": {
+      "color": "#00a55a"
+    },
+    "creator_admin": {
+      "color": "#1ac2ab"
+    },
+    "dataanalyst": {
+      "color": "#d66b9b"
+    },
+    "Data Prep": {
+      "color": "#de1ea5"
+    },
+    "visual recipe": {
+      "color": "#FFD83D"
+    },
+    "Model Score": {
+      "color": "#0d3b82"
+    },
+    "department:marketing": {
+      "color": "#28aadd"
+    },
+    "department:sales": {
+      "color": "#FFD83D"
+    },
+    "Data Preparation:Data Cleansing": {
+      "color": "#0f6d82"
+    },
     "datascientist": {
       "color": "#FFD83D"
     },
-    "creator_admin": {
+    "department:hr": {
       "color": "#1ac2ab"
     }
   }
