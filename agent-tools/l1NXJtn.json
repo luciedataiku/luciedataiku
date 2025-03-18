@@ -18,7 +18,7 @@
     "input": {
       "question": {
         "type": "string",
-        "description": "What is the total revenue by country for people over 35?"
+        "description": "What is the total revenue by country for people over 35? Return all rows."
       }
     },
     "context": {}
