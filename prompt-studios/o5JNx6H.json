@@ -5,12 +5,7 @@
       "id": "szjsjnszol",
       "prompt": {
         "promptMode": "PROMPT_TEMPLATE_STRUCTURED",
-        "promptTemplateInputs": [
-          {
-            "name": "input",
-            "type": "TEXT"
-          }
-        ],
+        "promptTemplateInputs": [],
         "structuredPromptPrefix": "How should I handle customer conflict?",
         "structuredPromptExamples": [],
         "textPromptTemplateInputs": [],
