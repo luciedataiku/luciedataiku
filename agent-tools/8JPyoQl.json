@@ -7,8 +7,9 @@
   "quickTestQuery": {
     "input": {
       "record": {
-        "\u003cFEATURE1_NAME\u003e": "\u003cFEATURE1_VALUE\u003e",
-        "\u003cFEATURE2_NAME\u003e": "\u003cFEATURE2_VALUE\u003e"
+        "age": 30,
+        "gender": "M",
+        "Country": "China"
       }
     },
     "context": {}
