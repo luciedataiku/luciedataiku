@@ -7,10 +7,6 @@
       "objectType": "RECIPE"
     },
     {
-      "objectId": "2hfV29H6",
-      "objectType": "SAVED_MODEL"
-    },
-    {
       "objectId": "new_customers_data",
       "objectType": "DATASET"
     },
@@ -29,6 +25,14 @@
     {
       "objectId": "score_new_customers_data_prepared",
       "objectType": "RECIPE"
+    },
+    {
+      "objectId": "pE41HjvE",
+      "objectType": "SAVED_MODEL"
+    },
+    {
+      "objectId": "2hfV29H6",
+      "objectType": "SAVED_MODEL"
     }
   ],
   "shared": [],
