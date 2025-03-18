@@ -1,7 +1,20 @@
 {
   "name": "Webapp",
   "color": "#C82423",
-  "items": [],
+  "items": [
+    {
+      "objectId": "history",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "api_history",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "profiles",
+      "objectType": "DATASET"
+    }
+  ],
   "shared": [],
   "position": {},
   "tags": [],
