@@ -1,6 +1,28 @@
 {
   "name": "Text2SQL_tool",
   "type": "Custom_agent_tool_sql-question-answering-tool_sql-question-answering",
+  "params": {
+    "containerExecSelection": {
+      "containerMode": "INHERIT"
+    },
+    "config": {
+      "datasets": [
+        "customer_data_clean_python"
+      ],
+      "connection": "Postgres-local",
+      "llmId": "openai:SE-open-ai:gpt-4o",
+      "additionalInformation": "Use this tool to answers questions related to the custeorm_data_clean_python dataset by generating the right SQL to answer the question and returning the result of the SQL query in plain English."
+    }
+  },
+  "quickTestQuery": {
+    "input": {
+      "question": {
+        "type": "string",
+        "description": "What is the total revenue by country for High Revenue customers?"
+      }
+    },
+    "context": {}
+  },
   "dkuProperties": [],
   "creationTag": {
     "versionNumber": 0,
