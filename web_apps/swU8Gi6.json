@@ -188,10 +188,10 @@
     "user_profile_dataset": "profiles",
     "title_llm_id": "openai:SE-open-ai:gpt-4o-mini",
     "json_decision_llm_id": "openai:SE-open-ai:gpt-4o-mini",
-    "message_dataset": "history"
+    "message_dataset": "api_history"
   },
   "name": "Customer Service Chatbot",
-  "apiKey": "e:AES:X2:cXvljFoLokb8mYoQlZ4BLaxP0MpnGvZNLfG3Ux7/bwJRell6bWRWiLTj1f4f/J6CISGvvNh5ZGvvMap9J9fmlf8bd4muPpZtfmPiZQyCw8lOSvVFX9gl",
+  "apiKey": "e:AES:X2:OPCB1reAxYKRATquV30e3X7B5WPTjAqJXJPjUNFtrSkj3gYsgBzInYFFN7GQrjo2uYLOP/ijF+z1gxaUhqabzZuV4BxviRSO613mbZlIXFIG3wFVXxqS",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
