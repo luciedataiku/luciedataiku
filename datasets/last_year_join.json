@@ -98,12 +98,10 @@
       {"name":"ip","type":"string","maxLength":4194304},
       {"name":"Country","type":"string","maxLength":4194304},
       {"name":"pages_visited","type":"double"},
-      {"name":"campaign","type":"boolean"},
-      {"name":"GDP_per_cap","type":"bigint"},
       {"name":"birth","type":"string","maxLength":4194304},
-      {"name":"price_first_item_purchased","type":"string","maxLength":4194304},
+      {"name":"price_first_item_purchased","type":"double","maxLength":4194304},
       {"name":"gender","type":"string","maxLength":4194304},
-      {"name":"revenue","type":"string","meaning":"LongMeaning","maxLength":4194304}
+      {"name":"revenue","type":"bigint","meaning":"LongMeaning","maxLength":4194304}
     ],
     "userModified": true
   },
