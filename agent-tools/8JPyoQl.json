@@ -1,7 +1,20 @@
 {
   "name": "predict_high_value",
   "type": "ClassicalPredictionModelPredict",
+  "params": {
+    "smRef": "2hfV29H6"
+  },
+  "quickTestQuery": {
+    "input": {
+      "record": {
+        "\u003cFEATURE1_NAME\u003e": "\u003cFEATURE1_VALUE\u003e",
+        "\u003cFEATURE2_NAME\u003e": "\u003cFEATURE2_VALUE\u003e"
+      }
+    },
+    "context": {}
+  },
   "dkuProperties": [],
+  "additionalDescriptionForLLM": "Use this model to predict whether or not a customer will become a High Value customer.  The Prediction tells us 1 when the an customer will be a High Value customer , 0 when the customer will not be High Value customer",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
