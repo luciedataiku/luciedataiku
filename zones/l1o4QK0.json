@@ -37,6 +37,14 @@
     {
       "objectId": "new_customers_data",
       "objectType": "DATASET"
+    },
+    {
+      "objectId": "new_customers_data_prepared",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "compute_new_customers_data_prepared",
+      "objectType": "RECIPE"
     }
   ],
   "shared": [],
