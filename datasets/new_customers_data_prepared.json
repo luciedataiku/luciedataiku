@@ -68,8 +68,7 @@
       {"name":"ip","type":"string"},
       {"name":"Country","type":"string"},
       {"name":"pages_visited","type":"double"},
-      {"name":"campaign","type":"boolean"},
-      {"name":"GDP_per_cap","type":"bigint"}
+      {"name":"campaign","type":"boolean"}
     ],
     "userModified": true
   },
