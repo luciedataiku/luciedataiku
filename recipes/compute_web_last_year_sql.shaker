@@ -1,6 +1,28 @@
 {
   "columnsSelection": {
-    "mode": "ALL"
+    "mode": "ALL",
+    "list": [
+      {
+        "d": true,
+        "name": "customer_id"
+      },
+      {
+        "d": true,
+        "name": "ip"
+      },
+      {
+        "d": true,
+        "name": "Country"
+      },
+      {
+        "d": true,
+        "name": "pages_visited"
+      },
+      {
+        "d": true,
+        "name": "campain"
+      }
+    ]
   },
   "explorationSampling": {
     "_refreshTrigger": 0,
