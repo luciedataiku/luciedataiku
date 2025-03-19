@@ -2,43 +2,6 @@
   "name": "Prompt tests",
   "prompts": [
     {
-      "id": "szjsjnszol",
-      "prompt": {
-        "promptMode": "PROMPT_TEMPLATE_STRUCTURED",
-        "promptTemplateInputs": [],
-        "structuredPromptPrefix": "How should I handle customer conflict?",
-        "structuredPromptExamples": [],
-        "textPromptTemplateInputs": [],
-        "guardrailsPipelineSettings": {
-          "guardrails": []
-        },
-        "resultValidation": {
-          "expectedFormat": "NONE",
-          "requiredJSONObjectKeys": [],
-          "forbiddenTerms": []
-        },
-        "promptTemplateQueriesSource": "INLINE"
-      },
-      "llmId": "agent:pE41HjvE",
-      "containerSelection": {
-        "containerMode": "INHERIT"
-      },
-      "llmSettings": {
-        "stopSequences": []
-      },
-      "nbRows": 8,
-      "inlinePromptTemplateQueries": [
-        {
-          "data": {
-            "input": "How should I handle customer conflict?"
-          },
-          "singleInputData": ""
-        }
-      ],
-      "tags": [],
-      "starred": false
-    },
-    {
       "id": "e0vgt4zcxv",
       "prompt": {
         "promptMode": "RAW_PROMPT",
