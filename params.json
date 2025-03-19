@@ -107,14 +107,7 @@
     ]
   },
   "exposedObjects": {
-    "objects": [
-      {
-        "type": "DATASET",
-        "localName": "customer_data_clean_python",
-        "quickSharingEnabled": true,
-        "rules": []
-      }
-    ]
+    "objects": []
   },
   "projectType": "REGULAR",
   "projectAppType": "REGULAR",
