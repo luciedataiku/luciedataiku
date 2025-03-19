@@ -2467,6 +2467,19 @@
         "supportsSampleWeights": false,
         "acceptsSparseMatrix": false,
         "enabled": false
+      },
+      "CustomPyPredAlgo_custom-models_custom-models_xgboost-with-optuna-classifier": {
+        "pluginId": "custom-models",
+        "pluginVersion": "0.0.1",
+        "elementId": "custom-models_xgboost-with-optuna-classifier",
+        "name": "XGBoost Classifier + Optuna",
+        "params": {
+          "n_trials": 10.0,
+          "scoring": "[accuracy]"
+        },
+        "supportsSampleWeights": false,
+        "acceptsSparseMatrix": false,
+        "enabled": false
       }
     },
     "keras": {
