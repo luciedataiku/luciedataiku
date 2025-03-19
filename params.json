@@ -332,6 +332,7 @@
     "dkuProperties": []
   },
   "name": "Agentic Customer Services",
+  "projectStatus": "Sandbox",
   "imgPattern": 2,
   "showInitials": false,
   "metrics": {
