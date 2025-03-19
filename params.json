@@ -457,16 +457,30 @@
             "stateChangedOn": 0
           },
           {
-            "done": false,
+            "done": true,
             "text": "Add Agent Tools - Text2SQL, Google Search, GraphRag",
             "createdOn": 1742401017390,
             "createdBy": "mike.westlein@dataiku.com",
             "stateChangedOn": 0
           },
           {
-            "done": false,
+            "done": true,
             "text": "Rebuild RAG code env container",
             "createdOn": 1742401031905,
+            "createdBy": "mike.westlein@dataiku.com",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "Test Answers sample prompts",
+            "createdOn": 1742405494470,
+            "createdBy": "mike.westlein@dataiku.com",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "Test Prompt Studio",
+            "createdOn": 1742405502896,
             "createdBy": "mike.westlein@dataiku.com",
             "stateChangedOn": 0
           }
