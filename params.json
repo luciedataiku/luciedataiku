@@ -199,7 +199,7 @@
       "exportForeignObjectsReferences": true
     }
   },
-  "owner": "admin",
+  "owner": "mike.westlein@dataiku.com",
   "permissionsVersion": "V2",
   "permissions": [],
   "additionalDashboardUsers": {

@@ -16,6 +16,7 @@
       "dataiku",
       "font_awesome"
     ],
+    "runAs": "mike.westlein@dataiku.com",
     "infra": {
       "containerSelection": {
         "containerMode": "NONE"
@@ -192,7 +193,7 @@
     "answers_description": "Use this application to answer questions about customer service policies and to lookup customer information.  This application can also predict high value customers."
   },
   "name": "Customer Service Chatbot",
-  "apiKey": "e:AES:X2:iI/Fh7is+l1HG8JL8PnpiCPMo8trF/ir7IFj9l7htWD4ZuWPinaKIC94QAKl67U7nkv25sYKGB+4nLNPinU0yVubMPpLqXDrPyJPL8q9Xr/pG05b74KF",
+  "apiKey": "e:AES:X2:jjJsNEmAMNrcFBQkb/BsZEwWtxVHcv2nTJlGS30xr58XWb4Fu9/Sqx4j/5RlQOkFsojX+4AF0VykXt+0P+ca1oZS+QaQQ0y04mOnF8Xt4RE2WfhdFkI2",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {

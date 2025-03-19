@@ -4,13 +4,13 @@
   "params": {
     "autoStartBackend": false,
     "envSelection": {
-      "envMode": "EXPLICIT_ENV",
+      "envMode": "USE_BUILTIN_MODE",
       "envName": "Python36"
     },
     "nbProcesses": 1,
     "serveLocally": true,
     "backendAPIAccessEnabled": false,
-    "runAs": "admin",
+    "runAs": "mike.westlein@dataiku.com",
     "infra": {
       "containerSelection": {
         "containerMode": "INHERIT"

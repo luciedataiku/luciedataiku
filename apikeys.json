@@ -86,7 +86,7 @@
     },
     "expiresOn": 0,
     "id": "0o6c9UeTjBQCRdng",
-    "key": "dkuaps-IZC0s61DP07fikAh9j34qogWmVVviSKi",
+    "key": "sha256:7MmIz2l7:dcd907cdeed3698411ca261f131069957d435d81fdb1a246169ce68a34505ff2",
     "label": "Key for Web app Interactive Scoring(Bg1zzPq)",
     "createdOn": 1557149612906
   },
@@ -122,7 +122,7 @@
     "onBehalf": "8yEpcWE",
     "expiresOn": 0,
     "id": "DwAU3dTjMcoHuAAK",
-    "key": "dkuaps-NZ0ytA9XqNccsI0dGNZUlYdrZB0zCiSX",
+    "key": "sha256:2xYn2JDs:3fd2f9330df6b56822752fbefa1d9d516d4f63b9b0cfb83fddd7d6901187bc6c",
     "label": "Key for Web app jp_clv(8yEpcWE)",
     "createdOn": 1583957352835
   },
@@ -158,7 +158,7 @@
     "onBehalf": "swU8Gi6",
     "expiresOn": 0,
     "id": "dnLx0YgLnm7m1bJR",
-    "key": "dkuaps-WEK5mokQXvzMMA8IGiYxWe1JnZbPeDRf",
+    "key": "sha256:Pnb9ramp:60c393b23768cbca1771fa11f19386dfe73004e10f536da63a635b6635ecb33a",
     "label": "Key for Web app Customer Service Chatbot(swU8Gi6)",
     "createdOn": 1742307511453
   },
@@ -194,7 +194,7 @@
     "onBehalf": "uzW1uuw",
     "expiresOn": 0,
     "id": "UhJGTqnVos3KKR4j",
-    "key": "dkuaps-8FvriCNRLEVJHOfX6RlPWHrOIJlrRs8q",
+    "key": "sha256:RZNiuCa4:a2d51b73ce7b1cc726dd3784997c2014d7f7a65b91ddb0b3800ddb5fd4beb405",
     "label": "Key for Web app Traces(uzW1uuw)",
     "createdOn": 1742310793540
   }

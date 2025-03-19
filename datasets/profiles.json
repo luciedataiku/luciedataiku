@@ -38,7 +38,7 @@
   "tags": [],
   "params": {
     "writeWithCopyBadDataBehavior": "NOVERIFY_ERROR",
-    "connection": "Postgres-local",
+    "connection": "api-node-referenced-data",
     "notReadyIfEmpty": false,
     "mode": "table",
     "partitioningType": "custom",
