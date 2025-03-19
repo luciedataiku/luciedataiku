@@ -1,5 +1,5 @@
 {
-  "type": "PostgreSQL",
+  "type": "Snowflake",
   "managed": true,
   "featureGroup": false,
   "checklists": {
@@ -40,13 +40,13 @@
     "Data Prep"
   ],
   "params": {
-    "writeWithCopyBadDataBehavior": "NOVERIFY_ERROR",
-    "connection": "api-node-referenced-data",
+    "connection": "SEDEMO",
     "notReadyIfEmpty": false,
     "mode": "table",
     "partitioningType": "custom",
     "normalizeDoubles": true,
-    "table": "${projectKey}_crm_last_year_sql",
+    "table": "${NODE}_${projectKey}_CRM_LAST_YEAR_SQL",
+    "schema": "PUBLIC",
     "tableCreationMode": "auto",
     "writeInsertBatchSize": 10000,
     "writeDescriptionsAsSQLComment": false,

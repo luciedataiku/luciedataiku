@@ -1,5 +1,5 @@
 {
-  "type": "PostgreSQL",
+  "type": "Snowflake",
   "managed": true,
   "featureGroup": false,
   "shortDesc": "This dataset can be used for SQL queires and customer lookups",
@@ -73,13 +73,13 @@
     "Model Train"
   ],
   "params": {
-    "writeWithCopyBadDataBehavior": "NOVERIFY_ERROR",
-    "connection": "api-node-referenced-data",
+    "connection": "SEDEMO",
     "notReadyIfEmpty": false,
     "mode": "table",
     "partitioningType": "custom",
     "normalizeDoubles": true,
-    "table": "${projectKey}_customer_data_clean_python",
+    "table": "${NODE}_${projectKey}_CUSTOMER_DATA_CLEAN_PYTHON",
+    "schema": "PUBLIC",
     "tableCreationMode": "auto",
     "writeInsertBatchSize": 10000,
     "writeDescriptionsAsSQLComment": false,
@@ -97,16 +97,16 @@
   },
   "schema": {
     "columns": [
-      {"name":"customer_id","type":"string"},
-      {"name":"ip","type":"string"},
-      {"name":"ip_geopoint","type":"string"},
-      {"name":"Country","type":"string"},
+      {"name":"customer_id","type":"string","maxLength":16777216},
+      {"name":"ip","type":"string","maxLength":16777216},
+      {"name":"ip_geopoint","type":"string","maxLength":16777216},
+      {"name":"Country","type":"string","maxLength":16777216},
       {"name":"pages_visited","type":"double"},
       {"name":"age","type":"bigint"},
       {"name":"price_first_item_purchased","type":"double"},
-      {"name":"gender","type":"string"},
+      {"name":"gender","type":"string","maxLength":16777216},
       {"name":"revenue","type":"bigint"},
-      {"name":"Tier_Rev","type":"string"},
+      {"name":"Tier_Rev","type":"string","maxLength":16777216},
       {"name":"High_Revenue","type":"boolean"}
     ],
     "userModified": true

@@ -1,5 +1,5 @@
 {
-  "type": "PostgreSQL",
+  "type": "Snowflake",
   "managed": true,
   "featureGroup": false,
   "checklists": {
@@ -37,17 +37,17 @@
   },
   "tags": [],
   "params": {
-    "writeWithCopyBadDataBehavior": "NOVERIFY_ERROR",
-    "connection": "api-node-referenced-data",
+    "connection": "SEDEMO",
     "notReadyIfEmpty": false,
     "mode": "table",
     "partitioningType": "custom",
     "normalizeDoubles": true,
-    "table": "${projectKey}_new_customers_data_prepared",
+    "table": "${NODE}_${projectKey}_NEW_CUSTOMERS_DATA_PREPARED",
+    "schema": "PUBLIC",
     "tableCreationMode": "auto",
     "writeInsertBatchSize": 10000,
-    "writeDescriptionsAsSQLComment": true,
-    "noDropOnSchemaMismatch": true,
+    "writeDescriptionsAsSQLComment": false,
+    "noDropOnSchemaMismatch": false,
     "writeJDBCBadDataBehavior": "DISCARD_ROW",
     "datetimenotzReadMode": "AS_IS",
     "dateonlyReadMode": "AS_IS",
@@ -61,12 +61,12 @@
   },
   "schema": {
     "columns": [
-      {"name":"customer_id","type":"string"},
+      {"name":"customer_id","type":"string","maxLength":16777216},
       {"name":"age","type":"bigint"},
       {"name":"price_first_item_purchased","type":"double"},
-      {"name":"gender","type":"string"},
-      {"name":"ip","type":"string"},
-      {"name":"Country","type":"string"},
+      {"name":"gender","type":"string","maxLength":16777216},
+      {"name":"ip","type":"string","maxLength":16777216},
+      {"name":"Country","type":"string","maxLength":16777216},
       {"name":"pages_visited","type":"double"},
       {"name":"campaign","type":"boolean"}
     ],
