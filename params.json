@@ -113,12 +113,6 @@
         "localName": "customer_data_clean_python",
         "quickSharingEnabled": true,
         "rules": []
-      },
-      {
-        "type": "SAVED_MODEL",
-        "localName": "2hfV29H6",
-        "quickSharingEnabled": true,
-        "rules": []
       }
     ]
   },
