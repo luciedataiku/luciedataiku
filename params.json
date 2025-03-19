@@ -410,6 +410,49 @@
     "gdpr_forbid_uploaded_datasets": false
   },
   "checklists": {
-    "checklists": []
+    "checklists": [
+      {
+        "id": "be573a",
+        "title": "Todo list - admins",
+        "createdOn": 0,
+        "items": [
+          {
+            "done": false,
+            "text": "Add Agent Connect",
+            "createdOn": 1742400961171,
+            "createdBy": "mike.westlein@dataiku.com",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "Add Trace Explorer",
+            "createdOn": 1742400968504,
+            "createdBy": "mike.westlein@dataiku.com",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "Update Answers",
+            "createdOn": 1742400993442,
+            "createdBy": "mike.westlein@dataiku.com",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "Add Agent Tools - Text2SQL, Google Search, GraphRag",
+            "createdOn": 1742401017390,
+            "createdBy": "mike.westlein@dataiku.com",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "Rebuild RAG code env container",
+            "createdOn": 1742401031905,
+            "createdBy": "mike.westlein@dataiku.com",
+            "stateChangedOn": 0
+          }
+        ]
+      }
+    ]
   }
 }
