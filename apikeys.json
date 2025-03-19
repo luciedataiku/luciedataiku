@@ -64,42 +64,6 @@
       "manageAdditionalDashboardUsers": false,
       "executeApp": false
     },
-    "onBehalf": "swU8Gi6",
-    "expiresOn": 0,
-    "id": "dnLx0YgLnm7m1bJR",
-    "key": "sha256:Pnb9ramp:60c393b23768cbca1771fa11f19386dfe73004e10f536da63a635b6635ecb33a",
-    "label": "Key for Web app Customer Service Chatbot(swU8Gi6)",
-    "createdOn": 1742307511453
-  },
-  {
-    "execSQLLike": false,
-    "localDatasets": [
-      {
-        "datasets": [],
-        "privileges": [
-          "READ_DATA",
-          "READ_METADATA",
-          "READ_SCHEMA"
-        ]
-      }
-    ],
-    "projectPrivileges": {
-      "admin": false,
-      "editPermissions": false,
-      "readProjectContent": false,
-      "writeProjectContent": false,
-      "exportDatasetsData": false,
-      "readDashboards": false,
-      "writeDashboards": false,
-      "moderateDashboards": false,
-      "publishToDataCollections": false,
-      "shareToWorkspaces": false,
-      "runScenarios": false,
-      "manageDashboardAuthorizations": false,
-      "manageExposedElements": false,
-      "manageAdditionalDashboardUsers": false,
-      "executeApp": false
-    },
     "onBehalf": "uzW1uuw",
     "expiresOn": 0,
     "id": "UhJGTqnVos3KKR4j",
