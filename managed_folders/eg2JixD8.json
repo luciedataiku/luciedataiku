@@ -1,8 +1,9 @@
 {
   "name": "Policies",
-  "type": "Filesystem",
+  "type": "S3",
   "params": {
-    "connection": "filesystem_folders",
+    "metastoreSynchronizationEnabled": true,
+    "connection": "s3-managed",
     "path": "${projectKey}/${odbId}",
     "notReadyIfEmpty": false,
     "filesSelectionRules": {
