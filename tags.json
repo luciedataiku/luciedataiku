@@ -1,13 +1,385 @@
 {
   "tags": {
-    "recipe-editor": {
-      "color": "#1ac2ab"
-    },
-    "retail": {
+    "Business Function:Accounting / Finance": {
       "color": "#28aadd"
+    },
+    "Feature - Machine Learning:Visual ML - Clustering": {
+      "color": "#FFD83D"
+    },
+    "Feature - Technical Integration:Databricks Connect": {
+      "color": "#FFD83D"
+    },
+    "Owner:nenad.gataric": {
+      "color": "#4cbd31"
+    },
+    "Owner:mingzuo.liew": {
+      "color": "#4cbd31"
+    },
+    "Owner:kevin.ashworth": {
+      "color": "#4cbd31"
+    },
+    "Feature - Coding:Python API": {
+      "color": "#FFD83D"
+    },
+    "Feature - Data Wrangling:Editable Dataset": {
+      "color": "#FFD83D"
     },
     "origin:hive_import:dataiku_design": {
       "color": "#123883"
+    },
+    "Owner:aashish.majethia": {
+      "color": "#4cbd31"
+    },
+    "Owner:stephen.franks": {
+      "color": "#4cbd31"
+    },
+    "CERTIFIED": {
+      "color": "#94be8e"
+    },
+    "Owner:crystal.glenn": {
+      "color": "#4cbd31"
+    },
+    "Data Scientist": {
+      "color": "#123883"
+    },
+    "Owner:sang.kim": {
+      "color": "#4cbd31"
+    },
+    "Owner:triveni.gandhi": {
+      "color": "#4cbd31"
+    },
+    "Owner:andrew.samant": {
+      "color": "#4cbd31"
+    },
+    "Feature - Coding:SQL Notebooks": {
+      "color": "#FFD83D"
+    },
+    "Owner:ishanee.rudra": {
+      "color": "#4cbd31"
+    },
+    "department:finance": {
+      "color": "#00a55a"
+    },
+    "Feature - Machine Learning:Causal Prediction": {
+      "color": "#FFD83D"
+    },
+    "Owner:sachin.gupta": {
+      "color": "#4cbd31"
+    },
+    "Owner:harini.potluri": {
+      "color": "#4cbd31"
+    },
+    "Owner:amanda.milberg": {
+      "color": "#4cbd31"
+    },
+    "Owner:roberto.mastrangelo": {
+      "color": "#4cbd31"
+    },
+    "Feature - Technical Integration:GCP": {
+      "color": "#FFD83D"
+    },
+    "Feature - Data Wrangling:Fuzzy Join / Fuzzy Matching": {
+      "color": "#FFD83D"
+    },
+    "department:sales": {
+      "color": "#FFD83D"
+    },
+    "Owner:mohammed.alhadi": {
+      "color": "#4cbd31"
+    },
+    "Owner:pauline.domachowski": {
+      "color": "#4cbd31"
+    },
+    "Owner:sheena.satpute": {
+      "color": "#4cbd31"
+    },
+    "Owner:molly.jones": {
+      "color": "#4cbd31"
+    },
+    "Persona:Line Of Business Leader": {
+      "color": "#a088bd"
+    },
+    "Owner:nicolas.pommier": {
+      "color": "#4cbd31"
+    },
+    "Feature - Collaboration:Plugins": {
+      "color": "#FFD83D"
+    },
+    "Owner:kelci.miclaus": {
+      "color": "#4cbd31"
+    },
+    "Owner:peter.pham": {
+      "color": "#4cbd31"
+    },
+    "Owner:abigail.edwards": {
+      "color": "#4cbd31"
+    },
+    "Feature - Data Access:API Data sources": {
+      "color": "#FFD83D"
+    },
+    "Business Function:Internal Processes / Operational Efficiency": {
+      "color": "#28aadd"
+    },
+    "Feature - Coding:Experiment Tracking": {
+      "color": "#FFD83D"
+    },
+    "Feature - MLOps:Metrics \u0026 Checks": {
+      "color": "#FFD83D"
+    },
+    "Feature - Documentation:Document Generator": {
+      "color": "#FFD83D"
+    },
+    "Owner:david.talaga": {
+      "color": "#4cbd31"
+    },
+    "Owner:amaury.jacob": {
+      "color": "#4cbd31"
+    },
+    "Feature - Results Consumption:External BI Tool": {
+      "color": "#FFD83D"
+    },
+    "Feature - Technical Integration:AWS": {
+      "color": "#FFD83D"
+    },
+    "Owner:adam.gugliciello": {
+      "color": "#4cbd31"
+    },
+    "deleted-recipe-editor": {
+      "color": "#90a8b7"
+    },
+    "Feature - MLOps:Deploy Anywhere": {
+      "color": "#FFD83D"
+    },
+    "Owner:patrick.peinoit": {
+      "color": "#4cbd31"
+    },
+    "Business Function:Marketing / Sales / CRM": {
+      "color": "#28aadd"
+    },
+    "Feature - Results Consumption:API Endpoint": {
+      "color": "#FFD83D"
+    },
+    "Owner:christina.hsiao": {
+      "color": "#4cbd31"
+    },
+    "Owner:odile.aslan": {
+      "color": "#4cbd31"
+    },
+    "Feature - Machine Learning:Custom Model": {
+      "color": "#FFD83D"
+    },
+    "Industry:Energy / Utilities /Extraction": {
+      "color": "#123883"
+    },
+    "Owner:frank.silva": {
+      "color": "#4cbd31"
+    },
+    "Owner:thomas.brady": {
+      "color": "#4cbd31"
+    },
+    "Feature - MLOps:Models Drift": {
+      "color": "#FFD83D"
+    },
+    "Owner:mike.westlein": {
+      "color": "#4cbd31"
+    },
+    "Owner:jimmy.garrett": {
+      "color": "#4cbd31"
+    },
+    "Owner:maxime.mouchet": {
+      "color": "#4cbd31"
+    },
+    "Owner:johnson.zhang": {
+      "color": "#4cbd31"
+    },
+    "Owner:zaynab.elmawardy": {
+      "color": "#4cbd31"
+    },
+    "Owner:michael.grucella": {
+      "color": "#4cbd31"
+    },
+    "Feature - Governance:Data Catalog": {
+      "color": "#FFD83D"
+    },
+    "Feature - Machine Learning:Visual ML - Regression": {
+      "color": "#FFD83D"
+    },
+    "Industry:Cross-Industries": {
+      "color": "#123883"
+    },
+    "Feature - Coding:Python/R Notebooks": {
+      "color": "#FFD83D"
+    },
+    "Feature - Platform Control:Macro": {
+      "color": "#FFD83D"
+    },
+    "Feature - Machine Learning:Pre-trained Models": {
+      "color": "#FFD83D"
+    },
+    "Owner:mehdi.djemame": {
+      "color": "#4cbd31"
+    },
+    "datascientist": {
+      "color": "#FFD83D"
+    },
+    "Owner:stephen.peeters": {
+      "color": "#4cbd31"
+    },
+    "Feature - Machine Learning:Visual ML - Deep Learning": {
+      "color": "#FFD83D"
+    },
+    "Owner:jaeha.woo": {
+      "color": "#4cbd31"
+    },
+    "Owner:qingqing.xue": {
+      "color": "#4cbd31"
+    },
+    "Feature - Technical Integration:Snowpark": {
+      "color": "#FFD83D"
+    },
+    "Owner:valentina.pena": {
+      "color": "#4cbd31"
+    },
+    "Owner:jeff.cavey": {
+      "color": "#4cbd31"
+    },
+    "Owner:emma.irwin": {
+      "color": "#4cbd31"
+    },
+    "Owner:shashank.gaur": {
+      "color": "#4cbd31"
+    },
+    "Feature - Coding:Gradio": {
+      "color": "#FFD83D"
+    },
+    "Owner:devesh.singh": {
+      "color": "#4cbd31"
+    },
+    "Owner:conor.jensen": {
+      "color": "#4cbd31"
+    },
+    "Feature - Governance:Govern": {
+      "color": "#FFD83D"
+    },
+    "Feature - MLOps:Models Deployment": {
+      "color": "#FFD83D"
+    },
+    "Feature - Platform Control:Resource Control": {
+      "color": "#FFD83D"
+    },
+    "Feature - Governance:Data Quality": {
+      "color": "#FFD83D"
+    },
+    "Industry:Manufacturing \u0026 Chemical": {
+      "color": "#123883"
+    },
+    "Industry:Health \u0026 Pharamaceuticals": {
+      "color": "#123883"
+    },
+    "Feature - MLOps:Models Explainability": {
+      "color": "#FFD83D"
+    },
+    "Owner:kateryna.savchyn": {
+      "color": "#4cbd31"
+    },
+    "Owner:ben.silverstein": {
+      "color": "#4cbd31"
+    },
+    "Owner:anthony.galinier": {
+      "color": "#4cbd31"
+    },
+    "Feature - Technical Integration:Snowflake": {
+      "color": "#FFD83D"
+    },
+    "Business Function:Data / Analytics": {
+      "color": "#28aadd"
+    },
+    "Data Prep": {
+      "color": "#de1ea5"
+    },
+    "Feature - Generative AI:Prompt Studio": {
+      "color": "#FFD83D"
+    },
+    "Owner:matthew.galloway": {
+      "color": "#4cbd31"
+    },
+    "Owner:tsuyoshi.kawarasaki": {
+      "color": "#4cbd31"
+    },
+    "Owner:ryan.fischman": {
+      "color": "#4cbd31"
+    },
+    "Owner:austin.cook": {
+      "color": "#4cbd31"
+    },
+    "Industry:Retail \u0026 CPG": {
+      "color": "#123883"
+    },
+    "Owner:jack.fitchett": {
+      "color": "#4cbd31"
+    },
+    "Owner:patrick.masi-phelps": {
+      "color": "#4cbd31"
+    },
+    "Business Function:Manufacturing": {
+      "color": "#28aadd"
+    },
+    "Owner:chris.splees": {
+      "color": "#4cbd31"
+    },
+    "Feature - Machine Learning:Visual ML - Image Labeling": {
+      "color": "#FFD83D"
+    },
+    "Owner:shivani.chaudhary": {
+      "color": "#4cbd31"
+    },
+    "Owner:pierre-nicolas.hutin": {
+      "color": "#4cbd31"
+    },
+    "Industry:Construction \u0026 Real Estate": {
+      "color": "#123883"
+    },
+    "Owner:jordan.green": {
+      "color": "#4cbd31"
+    },
+    "Feature - Generative AI:RAG": {
+      "color": "#FFD83D"
+    },
+    "Owner:arnaud.pichery": {
+      "color": "#4cbd31"
+    },
+    "Owner:matthew.pickford": {
+      "color": "#4cbd31"
+    },
+    "Persona:Administrator": {
+      "color": "#a088bd"
+    },
+    "Owner:laurent.gonzalez": {
+      "color": "#4cbd31"
+    },
+    "Owner:andrea.santiago": {
+      "color": "#4cbd31"
+    },
+    "Owner:alexandre.buhl": {
+      "color": "#4cbd31"
+    },
+    "Owner:christelle.ren": {
+      "color": "#4cbd31"
+    },
+    "recipe-editor": {
+      "color": "#1ac2ab"
+    },
+    "Owner:kyle.berry": {
+      "color": "#4cbd31"
+    },
+    "Owner:bhavik.mehta": {
+      "color": "#4cbd31"
+    },
+    "Feature - Collaboration:Application-as-a-Recipe": {
+      "color": "#FFD83D"
+    },
+    "Persona:ML Engineer": {
+      "color": "#a088bd"
     },
     "duplicated": {
       "color": "#3A85AD"
@@ -15,23 +387,35 @@
     "in-progrress": {
       "color": "#28aadd"
     },
-    "Analyst": {
-      "color": "#123883"
+    "Persona:Business User": {
+      "color": "#a088bd"
     },
-    "CERTIFIED": {
-      "color": "#94be8e"
+    "Owner:lucien.ramakichenin": {
+      "color": "#4cbd31"
     },
-    "deleted-recipe-editor": {
-      "color": "#90a8b7"
+    "Feature - Data Access:Streaming Data": {
+      "color": "#FFD83D"
     },
-    "Model Train": {
-      "color": "#0fd900"
+    "Owner:grant.case": {
+      "color": "#4cbd31"
     },
-    "Data Scientist": {
-      "color": "#123883"
+    "Owner:melissa.capece": {
+      "color": "#4cbd31"
     },
-    "imported": {
-      "color": "#263238"
+    "Owner:ted.engvall": {
+      "color": "#4cbd31"
+    },
+    "Owner:abdulmohsin.almadi": {
+      "color": "#4cbd31"
+    },
+    "Owner:youngseok.kim": {
+      "color": "#4cbd31"
+    },
+    "Owner:savannah.linders": {
+      "color": "#4cbd31"
+    },
+    "Owner:chad.covin": {
+      "color": "#4cbd31"
     },
     "department:engineering": {
       "color": "#de1ea5"
@@ -39,41 +423,557 @@
     "hadoop": {
       "color": "#a088bd"
     },
-    "Code Language:Python": {
-      "color": "#94be8e"
-    },
-    "department:finance": {
-      "color": "#00a55a"
+    "Industry:Software \u0026 Technology": {
+      "color": "#123883"
     },
     "creator_admin": {
       "color": "#1ac2ab"
     },
-    "dataanalyst": {
-      "color": "#d66b9b"
+    "Owner:clemence.bic": {
+      "color": "#4cbd31"
     },
-    "Data Prep": {
-      "color": "#de1ea5"
+    "Owner:bill.hyman": {
+      "color": "#4cbd31"
+    },
+    "Owner:harry.ritchie": {
+      "color": "#4cbd31"
+    },
+    "Owner:ana.villacanas": {
+      "color": "#4cbd31"
     },
     "visual recipe": {
+      "color": "#FFD83D"
+    },
+    "Feature - Generative AI:LLM Agent": {
+      "color": "#FFD83D"
+    },
+    "Feature - Data Wrangling:RegEx": {
+      "color": "#FFD83D"
+    },
+    "Owner:sean.angiolillo": {
+      "color": "#4cbd31"
+    },
+    "Owner:lauren.diperna": {
+      "color": "#4cbd31"
+    },
+    "Owner:natalie.infante": {
+      "color": "#4cbd31"
+    },
+    "Owner:francois.sergot": {
+      "color": "#4cbd31"
+    },
+    "Persona:Data Engineer": {
+      "color": "#a088bd"
+    },
+    "Owner:nate.kim": {
+      "color": "#4cbd31"
+    },
+    "Feature - Machine Learning:Transfer Learning": {
+      "color": "#FFD83D"
+    },
+    "Owner:marine.darnige": {
+      "color": "#4cbd31"
+    },
+    "Feature - Data Access:NoSQL Databases": {
+      "color": "#FFD83D"
+    },
+    "Industry:Professional \u0026 Commercial Services": {
+      "color": "#123883"
+    },
+    "Business Function:Sustainability / ESG": {
+      "color": "#28aadd"
+    },
+    "Industry:Public Administration / Nonprofit / Social Services": {
+      "color": "#123883"
+    },
+    "Feature - Data Analysis and Visualization:Charts": {
+      "color": "#FFD83D"
+    },
+    "Owner:imran.khan": {
+      "color": "#4cbd31"
+    },
+    "Owner:lee.thorpe": {
+      "color": "#4cbd31"
+    },
+    "Feature - MLOps:External Models": {
+      "color": "#FFD83D"
+    },
+    "Feature - Data Wrangling:Low/No Code Prep": {
+      "color": "#FFD83D"
+    },
+    "Industry:Media / Entertainment / Hospitality / Tourism": {
+      "color": "#123883"
+    },
+    "Owner:alex.gobolos": {
+      "color": "#4cbd31"
+    },
+    "Persona:Data Analyst / Business Analyst": {
+      "color": "#a088bd"
+    },
+    "Owner:aung.myatkhaing": {
+      "color": "#4cbd31"
+    },
+    "Owner:aude.colleville": {
+      "color": "#4cbd31"
+    },
+    "Owner:daniel.farinha": {
+      "color": "#4cbd31"
+    },
+    "Owner:jonas.triebel": {
+      "color": "#4cbd31"
+    },
+    "Owner:maily.turlure": {
+      "color": "#4cbd31"
+    },
+    "Feature - Computation Capabilities:GPU": {
+      "color": "#FFD83D"
+    },
+    "Owner:steve.egan": {
+      "color": "#4cbd31"
+    },
+    "Feature - Computation Capabilities:SQL Pipeline": {
+      "color": "#FFD83D"
+    },
+    "Feature - MLOps:Models Export": {
+      "color": "#FFD83D"
+    },
+    "Owner:eloise.gomez": {
+      "color": "#4cbd31"
+    },
+    "Owner:fumihiko.kimura": {
+      "color": "#4cbd31"
+    },
+    "Feature - Coding:Dash": {
+      "color": "#FFD83D"
+    },
+    "Owner:ekta.sehgal": {
+      "color": "#4cbd31"
+    },
+    "Feature - Technical Integration:Databricks": {
       "color": "#FFD83D"
     },
     "Model Score": {
       "color": "#0d3b82"
     },
+    "Feature - Computation Capabilities:Streaming": {
+      "color": "#FFD83D"
+    },
+    "Industry:Education \u0026 Others": {
+      "color": "#123883"
+    },
+    "Owner:christiaan.burrett": {
+      "color": "#4cbd31"
+    },
+    "Persona:Cloud Architect": {
+      "color": "#a088bd"
+    },
+    "Owner:lea.fleckner": {
+      "color": "#4cbd31"
+    },
+    "Business Function:Supply Chain / Logistics": {
+      "color": "#28aadd"
+    },
+    "Owner:michael.jeckmans": {
+      "color": "#4cbd31"
+    },
+    "Owner:andrew.loo": {
+      "color": "#4cbd31"
+    },
+    "Business Function:Pricing / Underwriting / Claims": {
+      "color": "#28aadd"
+    },
+    "Feature - Coding:Streamlit": {
+      "color": "#FFD83D"
+    },
+    "Owner:lyubov.volkova": {
+      "color": "#4cbd31"
+    },
+    "Feature - Data Wrangling:Geospatial Data Wrangling / Geo Join": {
+      "color": "#FFD83D"
+    },
+    "Business Function:Markets / Investment / Trading": {
+      "color": "#28aadd"
+    },
+    "Owner:erin.mcgowan": {
+      "color": "#4cbd31"
+    },
+    "Owner:shubhi.gupta": {
+      "color": "#4cbd31"
+    },
+    "Owner:nasim.bano": {
+      "color": "#4cbd31"
+    },
+    "Owner:ludwig.ehlert": {
+      "color": "#4cbd31"
+    },
+    "Owner:giorgio.martinelli": {
+      "color": "#4cbd31"
+    },
+    "Feature - MLOps:Models Comparison": {
+      "color": "#FFD83D"
+    },
+    "Feature - Results Consumption:Dataiku Application": {
+      "color": "#FFD83D"
+    },
+    "Feature - MLOps:Version control": {
+      "color": "#FFD83D"
+    },
+    "retail": {
+      "color": "#28aadd"
+    },
+    "Owner:anjaney.shrivastava": {
+      "color": "#4cbd31"
+    },
+    "Feature - Machine Learning:Visual ML - Objects Detection": {
+      "color": "#FFD83D"
+    },
+    "Persona:IT Leader": {
+      "color": "#a088bd"
+    },
+    "Owner:jed.dougherty": {
+      "color": "#4cbd31"
+    },
+    "Owner:alberto.niebla-martel": {
+      "color": "#4cbd31"
+    },
+    "Business Function:R\u0026D / New Services": {
+      "color": "#28aadd"
+    },
+    "Owner:quentin.groshens": {
+      "color": "#4cbd31"
+    },
+    "Owner:matthew.kim": {
+      "color": "#4cbd31"
+    },
+    "Owner:maddie.short": {
+      "color": "#4cbd31"
+    },
+    "Industry:Transportation \u0026 Logistics": {
+      "color": "#123883"
+    },
+    "Owner:lennard.henjes": {
+      "color": "#4cbd31"
+    },
+    "Owner:catalina.herrera": {
+      "color": "#4cbd31"
+    },
+    "Owner:ryan.slay": {
+      "color": "#4cbd31"
+    },
+    "dataanalyst": {
+      "color": "#d66b9b"
+    },
+    "Owner:manthan.shah": {
+      "color": "#4cbd31"
+    },
+    "Owner:tim.leimbach": {
+      "color": "#4cbd31"
+    },
+    "Owner:darien.mitchell-tontar": {
+      "color": "#4cbd31"
+    },
+    "Feature - Technical Integration:Azure": {
+      "color": "#FFD83D"
+    },
+    "Owner:lorena.delaparra": {
+      "color": "#4cbd31"
+    },
+    "Owner:marieme.dieng": {
+      "color": "#4cbd31"
+    },
+    "Feature - Governance:User-Defined Meanings": {
+      "color": "#FFD83D"
+    },
+    "Owner:carolina.ortecho": {
+      "color": "#4cbd31"
+    },
+    "Feature - MLOps:Models Documentation": {
+      "color": "#FFD83D"
+    },
+    "Feature - Coding:Code Studio": {
+      "color": "#FFD83D"
+    },
+    "Owner:brian.seo": {
+      "color": "#4cbd31"
+    },
+    "Owner:vicent.osabel": {
+      "color": "#4cbd31"
+    },
+    "Feature - Coding:Git Integration": {
+      "color": "#FFD83D"
+    },
+    "Business Function:Human Resources": {
+      "color": "#28aadd"
+    },
+    "Owner:jason.blanco": {
+      "color": "#4cbd31"
+    },
+    "Feature - Governance:Features Store": {
+      "color": "#FFD83D"
+    },
+    "Owner:jing.zhao": {
+      "color": "#4cbd31"
+    },
+    "department:hr": {
+      "color": "#1ac2ab"
+    },
+    "Owner:umut.satir": {
+      "color": "#4cbd31"
+    },
+    "Owner:walid.elkara": {
+      "color": "#4cbd31"
+    },
+    "Feature - Machine Learning:NLP": {
+      "color": "#FFD83D"
+    },
+    "Owner:rehan.ahmad": {
+      "color": "#4cbd31"
+    },
+    "Owner:alex.ford": {
+      "color": "#4cbd31"
+    },
+    "Feature - Data Analysis and Visualization:Interactive Statistics": {
+      "color": "#FFD83D"
+    },
+    "Owner:daniel.ionita": {
+      "color": "#4cbd31"
+    },
+    "Feature - Collaboration:Sharing": {
+      "color": "#FFD83D"
+    },
+    "Owner:salvatore.ciaravino": {
+      "color": "#4cbd31"
+    },
+    "Owner:gregory.willis": {
+      "color": "#4cbd31"
+    },
+    "Industry:Telecommunications": {
+      "color": "#123883"
+    },
+    "Feature - Generative AI:Finetune LLMs": {
+      "color": "#FFD83D"
+    },
+    "Owner:tomoyoshi.bando": {
+      "color": "#4cbd31"
+    },
+    "Feature - Machine Learning:Visual ML - Classification": {
+      "color": "#FFD83D"
+    },
+    "Owner:guillermo.gomez": {
+      "color": "#4cbd31"
+    },
+    "Owner:nick.jewell": {
+      "color": "#4cbd31"
+    },
+    "Owner:evandro.henriquepacolla": {
+      "color": "#4cbd31"
+    },
+    "Owner:emilie.bacher": {
+      "color": "#4cbd31"
+    },
+    "Business Function:IT / Cybersecurity": {
+      "color": "#28aadd"
+    },
+    "Code Language:Python": {
+      "color": "#94be8e"
+    },
+    "Owner:wided.boutar": {
+      "color": "#4cbd31"
+    },
+    "Owner:cody.brooks": {
+      "color": "#4cbd31"
+    },
+    "Owner:philipp.schuetzbach": {
+      "color": "#4cbd31"
+    },
+    "Owner:greg.cashman": {
+      "color": "#4cbd31"
+    },
+    "Owner:will.nowak": {
+      "color": "#4cbd31"
+    },
+    "Feature - MLOps:Scenarios": {
+      "color": "#FFD83D"
+    },
+    "Owner:arthur.apalis": {
+      "color": "#4cbd31"
+    },
+    "Feature - Platform Control:Monitoring": {
+      "color": "#FFD83D"
+    },
+    "Owner:dmitri.ryssev": {
+      "color": "#4cbd31"
+    },
+    "Feature - Computation Capabilities:Spark": {
+      "color": "#FFD83D"
+    },
+    "Owner:erin.davis": {
+      "color": "#4cbd31"
+    },
+    "Owner:oliver.reinecke": {
+      "color": "#4cbd31"
+    },
+    "Business Function:Risk / Audit / Legal": {
+      "color": "#28aadd"
+    },
+    "Feature - Design:Partitions": {
+      "color": "#FFD83D"
+    },
+    "Owner:bernard.borderie": {
+      "color": "#4cbd31"
+    },
+    "Feature - Data Analysis and Visualization:Static Insights": {
+      "color": "#FFD83D"
+    },
+    "Owner:jiseong.kim": {
+      "color": "#4cbd31"
+    },
+    "Owner:jacqueline.kuo": {
+      "color": "#4cbd31"
+    },
+    "Feature - Design:Variables": {
+      "color": "#FFD83D"
+    },
+    "Owner:serena.yuen": {
+      "color": "#4cbd31"
+    },
+    "Feature - Results Consumption:Dashboard": {
+      "color": "#FFD83D"
+    },
+    "Owner:benoit.guillouet": {
+      "color": "#4cbd31"
+    },
+    "Owner:darin.brown": {
+      "color": "#4cbd31"
+    },
+    "Owner:nanae.matsushima": {
+      "color": "#4cbd31"
+    },
+    "Feature - MLOps:API Services": {
+      "color": "#FFD83D"
+    },
+    "Owner:christa.suntoo": {
+      "color": "#4cbd31"
+    },
+    "Owner:hailey.shutkowski": {
+      "color": "#4cbd31"
+    },
+    "Owner:vinicius.vivaldi": {
+      "color": "#4cbd31"
+    },
+    "Owner:rogier.vanaarle": {
+      "color": "#4cbd31"
+    },
+    "Analyst": {
+      "color": "#123883"
+    },
+    "Feature - MLOps:Models Evaluation Store": {
+      "color": "#FFD83D"
+    },
+    "Owner:sophie.dionnet": {
+      "color": "#4cbd31"
+    },
+    "Owner:gaku.shoji": {
+      "color": "#4cbd31"
+    },
+    "Model Train": {
+      "color": "#0fd900"
+    },
+    "Owner:jad.khalife": {
+      "color": "#4cbd31"
+    },
+    "imported": {
+      "color": "#263238"
+    },
+    "Owner:yann.guermond": {
+      "color": "#4cbd31"
+    },
+    "Owner:chris.helmus": {
+      "color": "#4cbd31"
+    },
+    "Owner:brandon.koudelka": {
+      "color": "#4cbd31"
+    },
+    "Owner:ludovic.blusseau": {
+      "color": "#4cbd31"
+    },
+    "Owner:andrew.williams": {
+      "color": "#4cbd31"
+    },
+    "Industry:Financial Services \u0026 Insurances": {
+      "color": "#123883"
+    },
+    "Feature - Machine Learning:Visual ML - Interpretability and Diagnostic": {
+      "color": "#FFD83D"
+    },
+    "Business Function:Service Delivery / Professional services": {
+      "color": "#28aadd"
+    },
+    "Owner:vincent.delpino": {
+      "color": "#4cbd31"
+    },
+    "Owner:kirsten.hoogenakker": {
+      "color": "#4cbd31"
+    },
+    "Feature - Computation Capabilities:Spark Pipeline": {
+      "color": "#FFD83D"
+    },
+    "Owner:harrison.greer": {
+      "color": "#4cbd31"
+    },
+    "Feature - Generative AI:LLM": {
+      "color": "#FFD83D"
+    },
+    "Feature - Machine Learning:Visual ML - Time Series": {
+      "color": "#FFD83D"
+    },
+    "Owner:cassandra.chuljian": {
+      "color": "#4cbd31"
+    },
+    "Feature - MLOps:MLflow Integration": {
+      "color": "#FFD83D"
+    },
     "department:marketing": {
       "color": "#28aadd"
     },
-    "department:sales": {
+    "Feature - Results Consumption:WebApps": {
       "color": "#FFD83D"
+    },
+    "Owner:alexandra.alfille": {
+      "color": "#4cbd31"
+    },
+    "Feature - MLOps:Projects Deployment": {
+      "color": "#FFD83D"
+    },
+    "Owner:neha.tammana": {
+      "color": "#4cbd31"
+    },
+    "Owner:nathan.bry": {
+      "color": "#4cbd31"
+    },
+    "Owner:heather.ramsey": {
+      "color": "#4cbd31"
+    },
+    "Owner:alexis.ung": {
+      "color": "#4cbd31"
     },
     "Data Preparation:Data Cleansing": {
       "color": "#0f6d82"
     },
-    "datascientist": {
+    "Persona:Data Scientist": {
+      "color": "#a088bd"
+    },
+    "Owner:daniel.ong": {
+      "color": "#4cbd31"
+    },
+    "Feature - Machine Learning:Visual ML - Ensemble Modeling": {
       "color": "#FFD83D"
     },
-    "department:hr": {
-      "color": "#1ac2ab"
+    "Owner:jordangreen21": {
+      "color": "#4cbd31"
+    },
+    "Owner:charles.thomas": {
+      "color": "#4cbd31"
     }
   }
 }
