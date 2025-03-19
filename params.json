@@ -464,14 +464,14 @@
             "stateChangedOn": 0
           },
           {
-            "done": false,
+            "done": true,
             "text": "Test Answers sample prompts",
             "createdOn": 1742405494470,
             "createdBy": "mike.westlein@dataiku.com",
             "stateChangedOn": 0
           },
           {
-            "done": false,
+            "done": true,
             "text": "Test Prompt Studio",
             "createdOn": 1742405502896,
             "createdBy": "mike.westlein@dataiku.com",
