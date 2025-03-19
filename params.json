@@ -436,21 +436,21 @@
         "createdOn": 0,
         "items": [
           {
-            "done": false,
+            "done": true,
             "text": "Add Agent Connect",
             "createdOn": 1742400961171,
             "createdBy": "mike.westlein@dataiku.com",
             "stateChangedOn": 0
           },
           {
-            "done": false,
+            "done": true,
             "text": "Add Trace Explorer",
             "createdOn": 1742400968504,
             "createdBy": "mike.westlein@dataiku.com",
             "stateChangedOn": 0
           },
           {
-            "done": false,
+            "done": true,
             "text": "Update Answers",
             "createdOn": 1742400993442,
             "createdBy": "mike.westlein@dataiku.com",
