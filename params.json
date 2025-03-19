@@ -145,26 +145,16 @@
       "exportEditableDatasets": true,
       "includedDatasetsData": [
         {
-          "name": "evaluation_data_csv",
+          "name": "web_last_year",
           "type": "UploadedFiles"
         },
         {
-          "name": "crm_last_year_sql"
+          "name": "new_customers_data",
+          "type": "UploadedFiles"
         },
         {
-          "name": "customer_data_clean_python"
-        },
-        {
-          "name": "customer_data_clean"
-        },
-        {
-          "name": "last_year_join"
-        },
-        {
-          "name": "web_last_year"
-        },
-        {
-          "name": "crm_last_year"
+          "name": "crm_last_year",
+          "type": "UploadedFiles"
         }
       ],
       "includedSavedModels": [
@@ -175,12 +165,21 @@
       "includedModelEvaluationStores": [],
       "includedManagedFolders": [
         {
-          "id": "7Z1ITqvo",
-          "name": "Test"
+          "id": "tTu3EmuE",
+          "name": "Policies_embedded_images"
+        },
+        {
+          "id": "eg2JixD8",
+          "name": "Policies"
         }
       ],
       "includedCodeStudios": [],
-      "includedKnowledgeBanks": [],
+      "includedKnowledgeBanks": [
+        {
+          "id": "yLSIr1CZ",
+          "name": "Policies_embedded"
+        }
+      ],
       "includedLabelingTasks": [],
       "shareAllInputDatasets": false,
       "exportForeignObjectsReferences": true
