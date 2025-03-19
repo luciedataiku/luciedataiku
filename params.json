@@ -256,8 +256,7 @@
     "codeEnvs": {
       "python": {
         "mode": "INHERIT",
-        "preventOverride": false,
-        "envName": "Python36_VisualML"
+        "preventOverride": false
       },
       "r": {
         "mode": "INHERIT",
@@ -297,10 +296,10 @@
       "promoted": false
     },
     "cluster": {
-      "clusterMode": "EXPLICIT_CLUSTER"
+      "clusterMode": "INHERIT"
     },
     "k8sCluster": {
-      "clusterMode": "EXPLICIT_CLUSTER",
+      "clusterMode": "INHERIT",
       "clusterId": ""
     },
     "virtualWebAppBackendSettings": {
