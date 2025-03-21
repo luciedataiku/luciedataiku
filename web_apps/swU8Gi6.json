@@ -16,7 +16,7 @@
       "dataiku",
       "font_awesome"
     ],
-    "runAs": "mike.westlein@dataiku.com",
+    "runAs": "darin.brown@dataiku.com",
     "infra": {
       "containerSelection": {
         "containerMode": "NONE"

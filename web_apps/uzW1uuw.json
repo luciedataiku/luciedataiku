@@ -16,6 +16,7 @@
       "dataiku",
       "font_awesome"
     ],
+    "runAs": "darin.brown@dataiku.com",
     "infra": {
       "containerSelection": {
         "containerMode": "NONE"
@@ -46,7 +47,7 @@
     "llm_responses_column": "llm_context"
   },
   "name": "Traces",
-  "apiKey": "dummyKey_dkuaps-06Q2Uzt7XzbjzCGkRQOkhYgFdWpBhVKC",
+  "apiKey": "e:AES:X2:lu4n67K/UQV+pxLrWm66jjKz1s8Y4lCWLxLmGz9GFRHqvPmu8Ym61Vk2rWJcAO1+UXzfEqHxDLNGf1+0tH3vYMmiRUgl0tu/7zrciKAHvJ/TL0gBmGpaQ6M3sI4sDxsf",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {

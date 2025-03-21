@@ -185,7 +185,7 @@
       "exportForeignObjectsReferences": true
     }
   },
-  "owner": "mike.westlein@dataiku.com",
+  "owner": "darin.brown@dataiku.com",
   "permissionsVersion": "V2",
   "permissions": [
     {
@@ -337,7 +337,6 @@
     "dkuProperties": []
   },
   "name": "Agentic Customer Services",
-  "projectStatus": "In Gallery",
   "imgPattern": 2,
   "showInitials": false,
   "metrics": {
@@ -413,7 +412,8 @@
     "Feature - Machine Learning:Visual ML - Classification",
     "Feature - Coding:Python/R Notebooks",
     "Feature - Generative AI:RAG",
-    "Feature - Generative AI:LLM Agent"
+    "Feature - Generative AI:LLM Agent",
+    "duplicated"
   ],
   "customFields": {
     "gdpr_forbid_dataset_export": false,
