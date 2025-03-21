@@ -411,7 +411,8 @@
     "Industry:Retail \u0026 CPG",
     "Persona:Data Analyst / Business Analyst",
     "Persona:Data Scientist",
-    "Feature - Data Wrangling:Low/No Code Prep"
+    "Feature - Data Wrangling:Low/No Code Prep",
+    "Feature - Machine Learning:Visual ML - Classification"
   ],
   "customFields": {
     "gdpr_forbid_dataset_export": false,
