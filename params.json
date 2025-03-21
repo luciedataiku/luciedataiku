@@ -406,13 +406,12 @@
   "description": "The data processing flow is a comprehensive system designed to manage and enhance interactions and data across various domains, including user interactions with a language model, customer data management, predictive modeling, and customer service insights.\n\nThe **Data Access** flow zone processes and enhances customer data from a CRM dataset and a web activity dataset. It synchronizes and refines CRM data for consistency and enriches web activity data by integrating geographic information. The result is two enhanced datasets that provide deeper insights into customer demographics and online behavior.\n\nThe **Data Preparation** flow zone integrates and cleans customer data from web activity and CRM sources. It merges datasets, applies data preparation steps like age calculation and revenue categorization, and enriches data with geographic points. The final output, `customer_data_clean_python`, is a comprehensive dataset ready for analysis and decision-making.\n\nThe **Train Model \u0026 Score New Customers** flow zone uses historical customer data to train a predictive model. It prepares new customer data, trains the model, and scores new customers to predict outcomes. The output, `new_customers_scored`, includes predictions and explanations, aiding in targeted marketing and strategic decisions.\n\nThe **Customer Service RAG** flow zone processes customer service data to enhance its quality and utility. It transforms the input dataset by integrating additional information, resulting in an output dataset that provides valuable insights for customer service decision-making.\n\nOverall, this flow is designed to optimize data processing and analysis across different areas, supporting improved interactions, customer insights, predictive modeling, and customer service enhancements.\n\nDescription generated on 3/19/2025",
   "shortDesc": "This project is an example of agents in Dataiku, combing the ability to search corporate polices, look up customer info, and predict high-value customers.\n",
   "tags": [
-    "retail",
     "visual recipe",
     "Data Preparation:Data Cleansing",
-    "Analyst",
-    "Data Scientist",
-    "imported",
-    "duplicated"
+    "Industry:Retail \u0026 CPG",
+    "Persona:Data Analyst / Business Analyst",
+    "Persona:Data Scientist",
+    "Feature - Data Wrangling:Low/No Code Prep"
   ],
   "customFields": {
     "gdpr_forbid_dataset_export": false,
