@@ -195,9 +195,11 @@
     "Owner:zaynab.elmawardy": {
       "color": "#4cbd31"
     },
+    "Feature - Generative AI:Finetune LLM": {},
     "Owner:michael.grucella": {
       "color": "#4cbd31"
     },
+    "Feature - Generative AI:Agent": {},
     "Feature - Governance:Data Catalog": {
       "color": "#FFD83D"
     },
@@ -444,9 +446,6 @@
     "visual recipe": {
       "color": "#FFD83D"
     },
-    "Feature - Generative AI:LLM Agent": {
-      "color": "#FFD83D"
-    },
     "Feature - Data Wrangling:RegEx": {
       "color": "#FFD83D"
     },
@@ -615,9 +614,6 @@
     "Feature - Results Consumption:Dataiku Application": {
       "color": "#FFD83D"
     },
-    "Feature - MLOps:Version control": {
-      "color": "#FFD83D"
-    },
     "retail": {
       "color": "#28aadd"
     },
@@ -663,6 +659,7 @@
     "dataanalyst": {
       "color": "#d66b9b"
     },
+    "Feature - MLOps:Version Control": {},
     "Owner:manthan.shah": {
       "color": "#4cbd31"
     },
@@ -749,9 +746,6 @@
     },
     "Industry:Telecommunications": {
       "color": "#123883"
-    },
-    "Feature - Generative AI:Finetune LLMs": {
-      "color": "#FFD83D"
     },
     "Owner:tomoyoshi.bando": {
       "color": "#4cbd31"
