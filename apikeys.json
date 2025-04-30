@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "execSQLLike": false,
+    "localDatasets": [
+      {
+        "datasets": [],
+        "privileges": [
+          "READ_DATA",
+          "READ_METADATA",
+          "READ_SCHEMA"
+        ]
+      }
+    ],
+    "projectPrivileges": {
+      "admin": false,
+      "editPermissions": false,
+      "readProjectContent": false,
+      "writeProjectContent": false,
+      "exportDatasetsData": false,
+      "readDashboards": false,
+      "writeDashboards": false,
+      "moderateDashboards": false,
+      "publishToDataCollections": false,
+      "shareToWorkspaces": false,
+      "runScenarios": false,
+      "manageDashboardAuthorizations": false,
+      "manageExposedElements": false,
+      "manageAdditionalDashboardUsers": false,
+      "executeApp": false
+    },
+    "onBehalf": "oQEdBuU",
+    "expiresOn": 0,
+    "id": "HtRrINU8SHjL33Nm",
+    "key": "sha256:aQzm0R7W:683e5908df0bab33dd879e1c0ed442dd2e402764aac65f01b08acbc29136cb37",
+    "label": "Key for Web app Ben Answers(oQEdBuU)",
+    "createdOn": 1746028963291
+  }
+]
