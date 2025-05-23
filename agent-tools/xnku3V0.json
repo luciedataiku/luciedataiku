@@ -4,7 +4,11 @@
   "params": {
     "config": {
       "google_search_api_connection": {
-        "mode": "NONE"
+        "mode": "INLINE",
+        "inlinedConfig": {
+          "apiKey": "AIzaSyBjeMHs07weax8Sn1dTTXX8k_2TYmndiSQ"
+        },
+        "inlinedPluginConfig": {}
       },
       "cx": "8755fedff01ae4fab"
     },
