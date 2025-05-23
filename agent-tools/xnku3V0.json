@@ -13,7 +13,9 @@
     }
   },
   "quickTestQuery": {
-    "input": {},
+    "input": {
+      "q": "What is Dataiku in 1 sentence"
+    },
     "context": {}
   },
   "dkuProperties": [],
