@@ -115,7 +115,9 @@
   "bundleContainerSettings": {
     "remapping": {
       "connections": [],
-      "codeEnvs": []
+      "codeEnvs": [],
+      "containerExecs": [],
+      "enableContainerExecRemapping": false
     },
     "codeEnvsBehavior": {
       "envImportSpecificationMode": "SPECIFIED",
@@ -143,6 +145,8 @@
       "exportForNewBranch": false,
       "exportKnowledgeBanks": false,
       "exportEditableDatasets": true,
+      "exportPromptStudioHistories": false,
+      "exportNotebooks": true,
       "includedDatasetsData": [
         {
           "name": "web_last_year",
@@ -181,6 +185,7 @@
         }
       ],
       "includedLabelingTasks": [],
+      "includedPromptStudiosHistories": [],
       "shareAllInputDatasets": false,
       "exportForeignObjectsReferences": true
     }
@@ -372,7 +377,7 @@
     },
     "dkuProperties": []
   },
-  "name": "Agentic Customer Services [GALLERY]",
+  "name": "Agentic Customer Services",
   "projectStatus": "In Gallery",
   "imgPattern": 2,
   "showInitials": false,
