@@ -2,10 +2,19 @@
   "name": "google_search",
   "type": "Custom_agent_tool_google-search-tool_google-search-tool",
   "params": {
-    "config": {},
+    "config": {
+      "google_search_api_connection": {
+        "mode": "NONE"
+      },
+      "cx": "8755fedff01ae4fab"
+    },
     "containerExecSelection": {
       "containerMode": "INHERIT"
     }
+  },
+  "quickTestQuery": {
+    "input": {},
+    "context": {}
   },
   "dkuProperties": [],
   "creationTag": {
