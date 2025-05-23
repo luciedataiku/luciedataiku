@@ -115,9 +115,7 @@
   "bundleContainerSettings": {
     "remapping": {
       "connections": [],
-      "codeEnvs": [],
-      "containerExecs": [],
-      "enableContainerExecRemapping": false
+      "codeEnvs": []
     },
     "codeEnvsBehavior": {
       "envImportSpecificationMode": "SPECIFIED",
@@ -145,8 +143,6 @@
       "exportForNewBranch": false,
       "exportKnowledgeBanks": false,
       "exportEditableDatasets": true,
-      "exportPromptStudioHistories": false,
-      "exportNotebooks": true,
       "includedDatasetsData": [
         {
           "name": "web_last_year",
@@ -185,7 +181,6 @@
         }
       ],
       "includedLabelingTasks": [],
-      "includedPromptStudiosHistories": [],
       "shareAllInputDatasets": false,
       "exportForeignObjectsReferences": true
     }

@@ -31,7 +31,6 @@
           "containerMode": "INHERIT"
         },
         "dependencies": [],
-        "supportsImageInputs": false,
         "devMode": false,
         "maxParallelRequestsPerProcess": 4
       },
@@ -62,9 +61,6 @@
         "containerExecSelection": {
           "containerMode": "INHERIT"
         },
-        "completionSettings": {
-          "stopSequences": []
-        },
         "devMode": true,
         "maxParallelRequestsPerProcess": 4
       },
@@ -91,8 +87,7 @@
   "flowOptions": {
     "virtualizable": false,
     "rebuildBehavior": "NORMAL",
-    "crossProjectBuildBehavior": "DEFAULT",
-    "ignoreErrorStatusOnBuild": false
+    "crossProjectBuildBehavior": "DEFAULT"
   },
   "metrics": {
     "probes": [],
