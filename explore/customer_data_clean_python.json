@@ -72,7 +72,8 @@
       "scheme": "MEANING_AND_STATUS",
       "individualColumns": [],
       "individualColumnsRules": [],
-      "valueColoringMode": "HASH"
+      "valueColoringMode": "HASH",
+      "coloringGroups": []
     },
     "sorting": [],
     "analysisColumnData": {},
@@ -128,7 +129,78 @@
       "autoRefresh": true
     },
     "globalSearchQuery": "",
-    "explorationFilters": [],
+    "explorationFilters": [
+      {
+        "column": "Country",
+        "type": "columnFilter",
+        "currentMode": "FACET",
+        "active": true,
+        "facet": {
+          "type": "facet",
+          "column": "Country",
+          "columnType": "ALPHANUM",
+          "currentMode": "ALPHANUM",
+          "sort": "count",
+          "selectedValues": {
+            "United States": true
+          }
+        },
+        "alphanumFilter": {
+          "type": "alphanum",
+          "column": "Country",
+          "selectedValues": [],
+          "params": {
+            "mode": "full_string",
+            "normalization": "exact"
+          }
+        },
+        "validityFilter": {
+          "type": "validity",
+          "column": "Country",
+          "params": {
+            "type": "CountryMeaning",
+            "ok": true,
+            "nok": false,
+            "empty": false
+          }
+        }
+      },
+      {
+        "column": "gender",
+        "type": "columnFilter",
+        "currentMode": "FACET",
+        "active": true,
+        "facet": {
+          "type": "facet",
+          "column": "gender",
+          "columnType": "ALPHANUM",
+          "currentMode": "ALPHANUM",
+          "sort": "count",
+          "selectedValues": {
+            "F": true
+          }
+        },
+        "alphanumFilter": {
+          "type": "alphanum",
+          "column": "gender",
+          "selectedValues": [],
+          "params": {
+            "mode": "full_string",
+            "normalization": "exact"
+          }
+        },
+        "validityFilter": {
+          "type": "validity",
+          "column": "gender",
+          "params": {
+            "type": "Gender",
+            "ok": true,
+            "nok": false,
+            "empty": false
+          }
+        }
+      }
+    ],
     "previewMode": "ALL_ROWS"
   },
   "charts": [
@@ -446,6 +518,7 @@
           "displayPieLabelsOrValues": false,
           "displayMode": "VALUES",
           "overlappingStrategy": "AUTO",
+          "placementMode": "AUTO",
           "textFormatting": {
             "fontSize": 11,
             "fontColor": "AUTO",
@@ -972,6 +1045,7 @@
           "displayPieLabelsOrValues": false,
           "displayMode": "VALUES",
           "overlappingStrategy": "AUTO",
+          "placementMode": "AUTO",
           "textFormatting": {
             "fontSize": 11,
             "fontColor": "AUTO",
@@ -1506,6 +1580,7 @@
           "displayPieLabelsOrValues": false,
           "displayMode": "VALUES",
           "overlappingStrategy": "AUTO",
+          "placementMode": "AUTO",
           "textFormatting": {
             "fontSize": 11,
             "fontColor": "AUTO",
@@ -2087,6 +2162,7 @@
           "displayPieLabelsOrValues": false,
           "displayMode": "VALUES",
           "overlappingStrategy": "AUTO",
+          "placementMode": "AUTO",
           "textFormatting": {
             "fontSize": 11,
             "fontColor": "AUTO",
@@ -2619,6 +2695,7 @@
           "displayPieLabelsOrValues": true,
           "displayMode": "VALUES_AND_LABELS",
           "overlappingStrategy": "AUTO",
+          "placementMode": "AUTO",
           "textFormatting": {
             "fontSize": 11,
             "fontColor": "AUTO",
