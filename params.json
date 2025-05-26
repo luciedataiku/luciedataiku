@@ -115,7 +115,9 @@
   "bundleContainerSettings": {
     "remapping": {
       "connections": [],
-      "codeEnvs": []
+      "codeEnvs": [],
+      "containerExecs": [],
+      "enableContainerExecRemapping": false
     },
     "codeEnvsBehavior": {
       "envImportSpecificationMode": "SPECIFIED",
@@ -143,6 +145,8 @@
       "exportForNewBranch": false,
       "exportKnowledgeBanks": false,
       "exportEditableDatasets": true,
+      "exportPromptStudioHistories": false,
+      "exportNotebooks": true,
       "includedDatasetsData": [
         {
           "name": "web_last_year",
@@ -181,11 +185,12 @@
         }
       ],
       "includedLabelingTasks": [],
+      "includedPromptStudiosHistories": [],
       "shareAllInputDatasets": false,
       "exportForeignObjectsReferences": true
     }
   },
-  "owner": "mike.westlein@dataiku.com",
+  "owner": "alex.gobolos@dataiku.com",
   "permissionsVersion": "V2",
   "permissions": [
     {
@@ -373,7 +378,6 @@
     "dkuProperties": []
   },
   "name": "Agentic Customer Services [GALLERY]",
-  "projectStatus": "In Gallery",
   "imgPattern": 2,
   "showInitials": false,
   "metrics": {

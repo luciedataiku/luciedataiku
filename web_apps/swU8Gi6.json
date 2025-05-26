@@ -6,6 +6,7 @@
     "enableJavascriptModules": true,
     "autoStartBackend": false,
     "hideJSSecurityPanel": true,
+    "hideWebAppConfig": false,
     "envSelection": {
       "envMode": "INHERIT"
     },
@@ -16,7 +17,7 @@
       "dataiku",
       "font_awesome"
     ],
-    "runAs": "darin.brown@dataiku.com",
+    "runAs": "alex.gobolos@dataiku.com",
     "infra": {
       "containerSelection": {
         "containerMode": "NONE"
