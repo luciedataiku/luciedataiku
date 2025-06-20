@@ -1,0 +1,8 @@
+.journal
+.mainlock
+.wlock
+.ts
+.git
+.gitignore
+
+version-tags.json
