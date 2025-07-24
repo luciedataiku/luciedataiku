@@ -13,7 +13,8 @@
   "flowOptions": {
     "virtualizable": false,
     "rebuildBehavior": "NORMAL",
-    "crossProjectBuildBehavior": "DEFAULT"
+    "crossProjectBuildBehavior": "DEFAULT",
+    "ignoreErrorStatusOnBuild": false
   },
   "readWriteOptions": {
     "preserveOrder": false,
@@ -171,7 +172,44 @@
   },
   "metricsChecks": {
     "monitor": false,
-    "checks": [],
+    "checks": [
+      {
+        "type": "python",
+        "code": "def process(last_values, dataset, partition_id):\n    \"\"\"\n    Function that returns the outcome of the rule\n\n    :param dict(str, dataiku.metrics.MetricDataPoint) last_values: last values of the metrics\n    :param dataiku.Dataset dataset: dataset on which the rule is computed\n    :param str partition_id: The id of the partition where the rule is computed\n    :return: (state, message) with state one of \u0027Error\u0027, \u0027Warning\u0027, or \u0027OK\u0027 and\n              optional observed value message\n    \"\"\"\n    # Get the last value of a metric using last_values[\"metric id\"].get_value(),\n    # using the available metrics table on the left to find the id\n\n    return \u0027Warning\u0027, \u0027No rule definition implemented yet\u0027\n",
+        "envSelection": {
+          "envMode": "USE_BUILTIN_MODE",
+          "envName": ""
+        },
+        "meta": {
+          "name": "",
+          "label": ""
+        },
+        "id": "ahDW8Nd2",
+        "displayName": "Python code",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": false,
+        "enabled": true
+      },
+      {
+        "type": "ColumnAvgInRangeRule",
+        "columns": [
+          "DrivAge"
+        ],
+        "minimum": 0.0,
+        "minimumEnabled": false,
+        "maximum": 60.0,
+        "maximumEnabled": true,
+        "softMinimum": 30.0,
+        "softMinimumEnabled": true,
+        "softMaximum": 50.0,
+        "softMaximumEnabled": true,
+        "id": "UPIDEz0K",
+        "displayName": "Avg of DrivAge is between 30 and 60",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": true,
+        "enabled": true
+      }
+    ],
     "displayedState": {
       "checks": []
     }
