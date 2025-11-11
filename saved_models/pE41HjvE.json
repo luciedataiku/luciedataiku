@@ -10,11 +10,11 @@
     {
       "versionId": "v1",
       "versionTag": {
-        "versionNumber": 1,
+        "versionNumber": 2,
         "lastModifiedBy": {
           "login": "lucie.luneau@dataiku.com"
         },
-        "lastModifiedOn": 1762877729850
+        "lastModifiedOn": 1762885007624
       },
       "creationTag": {
         "versionNumber": 0,
@@ -57,7 +57,7 @@
             "toolRef": "l1NXJtn"
           }
         ],
-        "llmId": "openai:openai:gpt-5-mini",
+        "llmId": "openai:openai:gpt-5",
         "systemPromptAppend": "This agent should:\n1. act as an expert on customer service policies. \n2. act as an expert on our customers by being able to query a related dataset. \n3. be able to predict whether a prospective customer should be identified as a high value customer by using a predictive model.\n4. act as an expert on querying datasets related to sales to customers that aren\u0027t answered with a simple lookup.",
         "completionSettings": {
           "stopSequences": [],
