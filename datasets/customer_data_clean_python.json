@@ -98,19 +98,19 @@
   },
   "schema": {
     "columns": [
-      {"name":"customer_id","type":"string","maxLength":16777216},
-      {"name":"ip","type":"string","maxLength":16777216},
-      {"name":"ip_geopoint","type":"string","maxLength":16777216},
-      {"name":"Country","type":"string","maxLength":16777216},
+      {"name":"customer_id","type":"string"},
+      {"name":"ip","type":"string"},
+      {"name":"ip_geopoint","type":"string"},
+      {"name":"Country","type":"string"},
       {"name":"pages_visited","type":"double"},
       {"name":"age","type":"bigint"},
       {"name":"price_first_item_purchased","type":"double"},
-      {"name":"gender","type":"string","maxLength":16777216},
+      {"name":"gender","type":"string"},
       {"name":"revenue","type":"bigint"},
-      {"name":"Tier_Rev","type":"string","maxLength":16777216},
+      {"name":"Tier_Rev","type":"string"},
       {"name":"High_Revenue","type":"boolean"}
     ],
-    "userModified": true
+    "userModified": false
   },
   "typeSystemVersion": "V1",
   "dkuProperties": [],
