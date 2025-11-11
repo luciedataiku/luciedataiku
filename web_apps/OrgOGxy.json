@@ -60,10 +60,17 @@
     "enable_app_smart_mode": true,
     "permanent_delete_messages": false,
     "logLevel": "INFO",
-    "homepage_examples": []
+    "homepage_examples": [],
+    "globalSystemPrompt": "",
+    "projects_keys": [],
+    "agents_ids": [],
+    "augmented_llms_ids": [],
+    "tools": [],
+    "embedding_llm": "openai:openai:text-embedding-3-small",
+    "default_llm_id": "openai:openai:gpt-5"
   },
   "name": "Hub",
-  "apiKey": "e:AES:X2:poLa2r2NxfZVfWpJaaz495YtJM8HBhVgVVdCYumdrBkzjg63yHJUumUqAm87dgTy5PhoXrWoGRmfeCF7NDdNSMYX9AACB6y3F7fDzZMcKYWwmuGN/SgY",
+  "apiKey": "e:AES:X2:accp/qWtCyMjA2/cBmdAmJtsTr4FlC/hOTmAFFPTrtYp0lqZiG0MKPuhon4z2kwDZVv/RX6DnXdDNdNlXNOO9i/ElMMT9lZPoPJSz0F5kCwMPv6lW71i",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
