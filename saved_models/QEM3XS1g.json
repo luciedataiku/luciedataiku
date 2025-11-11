@@ -10,11 +10,11 @@
     {
       "versionId": "v1",
       "versionTag": {
-        "versionNumber": 2,
+        "versionNumber": 3,
         "lastModifiedBy": {
           "login": "lucie.luneau@dataiku.com"
         },
-        "lastModifiedOn": 1762884079674
+        "lastModifiedOn": 1762884093762
       },
       "creationTag": {
         "versionNumber": 0,
@@ -44,6 +44,7 @@
       },
       "toolsUsingAgentSettings": {
         "tools": [],
+        "llmId": "openai:openai:gpt-5",
         "completionSettings": {
           "stopSequences": [],
           "outputTrajectory": false
