@@ -1,5 +1,5 @@
 {
-  "type": "Snowflake",
+  "type": "PostgreSQL",
   "managed": true,
   "featureGroup": false,
   "shortDesc": "",
@@ -72,13 +72,13 @@
     "Model Train"
   ],
   "params": {
-    "connection": "SEDemo",
+    "writeWithCopyBadDataBehavior": "NOVERIFY_ERROR",
+    "connection": "api-node-referenced-data",
     "notReadyIfEmpty": false,
     "mode": "table",
     "partitioningType": "custom",
     "normalizeDoubles": true,
-    "table": "${NODE}_${projectKey}_CUSTOMER_DATA_CLEAN",
-    "schema": "PUBLIC",
+    "table": "${NODE}_customer_data_clean_${projectKey}",
     "tableCreationMode": "auto",
     "writeInsertBatchSize": 10000,
     "writeDescriptionsAsSQLComment": false,
