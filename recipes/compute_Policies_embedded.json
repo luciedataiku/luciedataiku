@@ -45,7 +45,7 @@
           "splitUnit": "PAGE",
           "customNbPages": 1,
           "customPagesOverlap": 0,
-          "llmId": "openai:openai:gpt-4o",
+          "llmId": "openai:openai:gpt-5",
           "useCustomPrompt": false,
           "customPrompt": "Generate a concise summary, up to 500 words, derived from the screenshot(s) of document page(s) provided. \nBegin with a brief overview and highlight crucial words, facts, or concepts to enhance both semantic and keyword searchability.\nOmit any references to the original source.\n"
         },
@@ -131,6 +131,9 @@
           "deps": []
         }
       ]
+    },
+    "metadata_dataset": {
+      "items": []
     }
   },
   "outputs": {
