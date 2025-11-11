@@ -6,7 +6,7 @@
       "datasets": [
         "customer_data_clean_python"
       ],
-      "connection": "api-node-referenced-data",
+      "connection": "SEDemo",
       "llmId": "openai:openai:gpt-5-nano",
       "additionalInformation": "Use this tool to answers questions related to the customer_data_clean_python dataset by generating the right SQL to answer the question and returning the result of the SQL query in plain English.",
       "hard_sql_limit": 200,
