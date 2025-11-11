@@ -3,7 +3,7 @@
   "type": "S3",
   "params": {
     "metastoreSynchronizationEnabled": true,
-    "connection": "s3-managed",
+    "connection": "dataiku-managed-storage",
     "path": "${projectKey}/${odbId}",
     "notReadyIfEmpty": false,
     "filesSelectionRules": {
@@ -21,7 +21,8 @@
   "flowOptions": {
     "virtualizable": false,
     "rebuildBehavior": "NORMAL",
-    "crossProjectBuildBehavior": "DEFAULT"
+    "crossProjectBuildBehavior": "DEFAULT",
+    "ignoreErrorStatusOnBuild": false
   },
   "metrics": {
     "probes": [

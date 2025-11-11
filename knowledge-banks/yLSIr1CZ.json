@@ -3,7 +3,7 @@
   "retrieverType": "VECTOR_STORE_BACKED",
   "rebuildBehavior": "EXPLICIT",
   "vectorStoreType": "CHROMA",
-  "embeddingLLMId": "openai:SE-open-ai:text-embedding-3-small",
+  "embeddingLLMId": "openai:openai:text-embedding-3-small",
   "envSelection": {
     "envMode": "EXPLICIT_ENV",
     "envName": "INTERNAL_retrieval_augmented_generation_v1"
@@ -13,7 +13,6 @@
   },
   "managedFolderId": "AGENTICCLVANDPOLICIES_GALLERY.tTu3EmuE",
   "multimodalColumn": "DKU_MULTIMODAL_CONTENT",
-  "llmsExposedWith": [],
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {

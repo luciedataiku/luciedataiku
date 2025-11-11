@@ -42,7 +42,7 @@
     "Data Prep"
   ],
   "params": {
-    "connection": "SEDEMO",
+    "connection": "SEDemo",
     "notReadyIfEmpty": false,
     "mode": "table",
     "partitioningType": "custom",

@@ -399,7 +399,9 @@
         "all_features": false,
         "input_features": [],
         "behavior": "DISABLED"
-      }
+      },
+      "shifts": {},
+      "windows": []
     }
   },
   "timeVariable": "age",
@@ -423,6 +425,8 @@
     0.8,
     0.9
   ],
+  "customTrainTestSplit": false,
+  "customTrainTestIntervals": [],
   "evaluationParams": {
     "gapSize": 0,
     "testSize": 10
@@ -2481,6 +2485,21 @@
       },
       "enabled": false
     },
+    "arima_timeseries": {
+      "p": 0,
+      "d": 0,
+      "q": 0,
+      "P": 0,
+      "D": 0,
+      "Q": 0,
+      "s": 7,
+      "trend": "n",
+      "trend_offset": 1,
+      "enforce_stationarity": true,
+      "enforce_invertibility": true,
+      "concentrate_scale": false,
+      "enabled": false
+    },
     "autoarima_timeseries": {
       "m": {
         "gridMode": "EXPLICIT",
@@ -2581,6 +2600,58 @@
       "max_order": 5,
       "stationary": false,
       "maxiter": 50,
+      "enabled": false
+    },
+    "ets_timeseries": {
+      "trend": {
+        "values": {
+          "add": {
+            "enabled": false
+          },
+          "mul": {
+            "enabled": false
+          },
+          "none": {
+            "enabled": true
+          }
+        }
+      },
+      "damped_trend": {
+        "values": {
+          "false": {
+            "enabled": true
+          },
+          "true": {
+            "enabled": false
+          }
+        }
+      },
+      "seasonal": {
+        "values": {
+          "add": {
+            "enabled": false
+          },
+          "mul": {
+            "enabled": false
+          },
+          "none": {
+            "enabled": true
+          }
+        }
+      },
+      "error": {
+        "values": {
+          "add": {
+            "enabled": true
+          },
+          "mul": {
+            "enabled": false
+          }
+        }
+      },
+      "seasonal_periods": 7,
+      "include_unstable": false,
+      "seed": 1337,
       "enabled": false
     },
     "seasonal_loess_timeseries": {
@@ -3756,7 +3827,7 @@
   },
   "envSelection": {
     "envMode": "EXPLICIT_ENV",
-    "envName": "visual_ml_gpu"
+    "envName": "datascience"
   },
   "containerSelection": {
     "containerMode": "INHERIT"
@@ -3787,7 +3858,8 @@
       "scheme": "MEANING_AND_STATUS",
       "individualColumns": [],
       "individualColumnsRules": [],
-      "valueColoringMode": "HASH"
+      "valueColoringMode": "HASH",
+      "coloringGroups": []
     },
     "sorting": [],
     "analysisColumnData": {},
@@ -3846,5 +3918,6 @@
   },
   "predictionDisplayCharts": [],
   "customMeasures": [],
+  "reusableDimensions": [],
   "labels": []
 }

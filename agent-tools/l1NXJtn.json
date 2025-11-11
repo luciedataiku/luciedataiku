@@ -2,16 +2,16 @@
   "name": "Text2SQL_tool",
   "type": "Custom_agent_tool_sql-question-answering-tool_sql-question-answering",
   "params": {
-    "containerExecSelection": {
-      "containerMode": "NONE"
-    },
     "config": {
       "datasets": [
         "customer_data_clean_python"
       ],
       "connection": "SEDEMO",
-      "llmId": "openai:SE-open-ai:gpt-4o-mini",
+      "llmId": "openai:openai:gpt-4o-mini",
       "additionalInformation": "Use this tool to answers questions related to the customer_data_clean_python dataset by generating the right SQL to answer the question and returning the result of the SQL query in plain English."
+    },
+    "containerExecSelection": {
+      "containerMode": "NONE"
     }
   },
   "quickTestQuery": {

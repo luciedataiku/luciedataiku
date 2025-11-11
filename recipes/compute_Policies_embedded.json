@@ -2,7 +2,9 @@
   "type": "embed_documents",
   "neverRecomputeExistingPartitions": false,
   "params": {
-    "defaultVlmId": "openai:SE-open-ai:gpt-4o",
+    "extractionMode": "CUSTOM_RULES",
+    "defaultVlmId": "openai:openai:gpt-4o",
+    "defaultImageHandlingMode": "IGNORE",
     "rules": [
       {
         "filter": {
@@ -43,7 +45,7 @@
           "splitUnit": "PAGE",
           "customNbPages": 1,
           "customPagesOverlap": 0,
-          "llmId": "openai:SE-open-ai:gpt-4o",
+          "llmId": "openai:openai:gpt-4o",
           "useCustomPrompt": false,
           "customPrompt": "Generate a concise summary, up to 500 words, derived from the screenshot(s) of document page(s) provided. \nBegin with a brief overview and highlight crucial words, facts, or concepts to enhance both semantic and keyword searchability.\nOmit any references to the original source.\n"
         },
@@ -51,7 +53,8 @@
           "chunkSizeCharacters": 3000,
           "chunkOverlapCharacters": 120
         },
-        "storeInMultimodalColumn": "IMAGES"
+        "storeInMultimodalColumn": "IMAGES",
+        "reExtractUnmodifiedDocuments": false
       },
       {
         "filter": {
@@ -82,26 +85,34 @@
         "actionToPerform": "STRUCTURED",
         "structuredSettings": {
           "splitUnit": "SECTION",
-          "maxSectionDepth": 6
+          "maxSectionDepth": 6,
+          "imageHandlingMode": "IGNORE",
+          "ocrEngine": "AUTO",
+          "ocrLanguages": "en"
         },
         "splittingSettings": {
           "chunkSizeCharacters": 3000,
           "chunkOverlapCharacters": 120
         },
-        "storeInMultimodalColumn": "FULL_CONTENT"
+        "storeInMultimodalColumn": "FULL_CONTENT",
+        "reExtractUnmodifiedDocuments": false
       }
     ],
     "allOtherRule": {
       "actionToPerform": "DONOTEXTRACT",
       "structuredSettings": {
         "splitUnit": "SECTION",
-        "maxSectionDepth": 6
+        "maxSectionDepth": 6,
+        "imageHandlingMode": "IGNORE",
+        "ocrEngine": "AUTO",
+        "ocrLanguages": "en"
       },
       "splittingSettings": {
         "chunkSizeCharacters": 3000,
         "chunkOverlapCharacters": 120
       },
-      "storeInMultimodalColumn": "FULL_CONTENT"
+      "storeInMultimodalColumn": "FULL_CONTENT",
+      "reExtractUnmodifiedDocuments": false
     }
   },
   "customMeta": {
