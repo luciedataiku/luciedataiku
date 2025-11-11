@@ -10,11 +10,11 @@
     {
       "versionId": "v1",
       "versionTag": {
-        "versionNumber": 0,
+        "versionNumber": 1,
         "lastModifiedBy": {
           "login": "lucie.luneau@dataiku.com"
         },
-        "lastModifiedOn": 1762883902724
+        "lastModifiedOn": 1762883903171
       },
       "creationTag": {
         "versionNumber": 0,
@@ -110,6 +110,15 @@
           "snippetFormat": "TEXT",
           "metadataInSources": []
         }
+      },
+      "quickTestQuery": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "Put your query here"
+          }
+        ],
+        "context": {}
       },
       "guardrailsPipelineSettings": {
         "guardrails": []
