@@ -9,10 +9,6 @@
     {
       "objectId": "api_history",
       "objectType": "DATASET"
-    },
-    {
-      "objectId": "profiles",
-      "objectType": "DATASET"
     }
   ],
   "shared": [],
