@@ -6,16 +6,19 @@
     "enableJavascriptModules": false,
     "autoStartBackend": false,
     "hideJSSecurityPanel": false,
+    "hideWebAppConfig": false,
     "envSelection": {
       "envMode": "INHERIT"
     },
     "nbProcesses": 1,
+    "backendAPIAccessEnabled": false,
     "libraries": [
       "jquery",
       "dataiku",
       "d3",
       "font_awesome"
     ],
+    "runAs": "lucie.luneau@dataiku.com",
     "infra": {
       "containerSelection": {
         "containerMode": "INHERIT"
@@ -27,14 +30,23 @@
       },
       "scaling": {
         "initialReplicas": 1,
+        "progressDeadlineSeconds": 600,
         "hpa": false,
         "hpaTargetCPUPercent": 0,
+        "hpaTargetMemoryPercent": 0,
         "hpaMetrics": [],
         "hpaMinPods": 0,
         "hpaMaxPods": 0,
         "hpaAnnotations": []
       },
-      "deploymentModifier": {}
+      "podDisruptionBudget": {
+        "enable": false,
+        "isMaxUnavailable": false,
+        "minAvailable": "50%"
+      },
+      "deploymentModifier": {
+        "config": {}
+      }
     },
     "forceAuthentication": false
   },
@@ -42,14 +54,7 @@
     "input_folder": "7Z1ITqvo"
   },
   "name": "jp_clv",
-  "apiKey": "dummyKey_jRdRqCnmRaxINrlSDDwAvNEBgqhdZPUW",
-  "versionTag": {
-    "versionNumber": 1,
-    "lastModifiedBy": {
-      "login": "jposada"
-    },
-    "lastModifiedOn": 1583957379516
-  },
+  "apiKey": "e:AES:X2:8nBsvhfHGJ0886zPlnDNpXwKJrSuHD3GJchMn9A5Wcu4UD9tMQc0nCCUmbc6/EDGne/ZckAfSjQu/a5TwIegpqwY7cKxzBp7eTM+mxc4m6tPuK+MhdEgF7E\u003d",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {

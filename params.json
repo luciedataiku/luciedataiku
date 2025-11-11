@@ -190,7 +190,7 @@
       "exportForeignObjectsReferences": true
     }
   },
-  "owner": "alex.gobolos@dataiku.com",
+  "owner": "lucie.luneau@dataiku.com",
   "permissionsVersion": "V2",
   "permissions": [
     {
@@ -288,6 +288,14 @@
       "attachmentBytes": {
         "soft": -1,
         "hard": -1
+      },
+      "sqlNotebookResultSetBytes": {
+        "soft": -1,
+        "hard": -1
+      },
+      "sqlScenarioResultSetBytes": {
+        "soft": -1,
+        "hard": -1
       }
     },
     "relocationSettings": {
@@ -365,10 +373,16 @@
           "progressDeadlineSeconds": 600,
           "hpa": false,
           "hpaTargetCPUPercent": 0,
+          "hpaTargetMemoryPercent": 0,
           "hpaMetrics": [],
           "hpaMinPods": 0,
           "hpaMaxPods": 0,
           "hpaAnnotations": []
+        },
+        "podDisruptionBudget": {
+          "enable": false,
+          "isMaxUnavailable": false,
+          "minAvailable": "50%"
         },
         "deploymentModifier": {
           "config": {}

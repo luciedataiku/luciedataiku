@@ -17,7 +17,7 @@
       "dataiku",
       "font_awesome"
     ],
-    "runAs": "alex.gobolos@dataiku.com",
+    "runAs": "lucie.luneau@dataiku.com",
     "infra": {
       "containerSelection": {
         "containerMode": "NONE"
@@ -32,10 +32,16 @@
         "progressDeadlineSeconds": 600,
         "hpa": false,
         "hpaTargetCPUPercent": 0,
+        "hpaTargetMemoryPercent": 0,
         "hpaMetrics": [],
         "hpaMinPods": 0,
         "hpaMaxPods": 0,
         "hpaAnnotations": []
+      },
+      "podDisruptionBudget": {
+        "enable": false,
+        "isMaxUnavailable": false,
+        "minAvailable": "50%"
       },
       "deploymentModifier": {
         "config": {}
