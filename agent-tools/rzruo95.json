@@ -12,7 +12,8 @@
       "include_column_descriptions_in_descriptor": true,
       "datasets": [],
       "connection": "managed-snowflake",
-      "llmId": "openai:openai:gpt-5"
+      "llmId": "openai:openai:gpt-5",
+      "additionalInformation": "Use this tool to answers questions related to the customer_data_clean_python dataset by generating the right SQL to answer the question and returning the result of the SQL query in plain English."
     },
     "containerExecSelection": {
       "containerMode": "NONE"
