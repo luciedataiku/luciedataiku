@@ -1,45 +1,46 @@
 {
-    "name": "KB_tool",
-    "type": "VectorStoreSearch",
-    "params": {
-        "maxDocuments": 4,
-        "useMMR": false,
-        "mmrK": 20,
-        "mmrDiversity": 0.25,
-        "useHybridSearch": false,
-        "useAdvancedReranking": false,
-        "rrfRankConstant": 60,
-        "rrfRankWindowSize": 4,
-        "filter": {
-            "uiData": {
-                "mode": "&&",
-                "conditions": []
-            }
-        },
-        "knowledgeBankRef": "yLSIr1CZ",
-        "searchType": "SIMILARITY",
-        "sourcesSettings": {
-            "snippetFormat": "TEXT",
-            "metadataInSources": []
-        }
+  "name": "KB_tool",
+  "type": "VectorStoreSearch",
+  "params": {
+    "maxDocuments": 4,
+    "useMMR": false,
+    "mmrK": 20,
+    "mmrDiversity": 0.25,
+    "useHybridSearch": false,
+    "useAdvancedReranking": false,
+    "rrfRankConstant": 60,
+    "rrfRankWindowSize": 4,
+    "filter": {
+      "uiData": {
+        "mode": "\u0026\u0026",
+        "conditions": []
+      }
     },
-    "quickTestQuery": {
-        "input": {
-            "searchQuery": "What is our return policy?"
-        },
-        "context": {}
+    "knowledgeBankRef": "yLSIr1CZ",
+    "searchType": "SIMILARITY",
+    "sourcesSettings": {
+      "snippetFormat": "TEXT",
+      "metadataInSources": []
     },
-    "dkuProperties": [],
-    "creationTag": {
-        "versionNumber": 0,
-        "lastModifiedBy": {
-            "login": "admin"
-        },
-        "lastModifiedOn": 1742305993144
+    "similarityThreshold": 0.5
+  },
+  "quickTestQuery": {
+    "input": {
+      "searchQuery": "What is our return policy?"
     },
-    "tags": [],
-    "customFields": {},
-    "checklists": {
-        "checklists": []
-    }
+    "context": {}
+  },
+  "dkuProperties": [],
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "admin"
+    },
+    "lastModifiedOn": 1742305993144
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
 }
