@@ -50,10 +50,12 @@
     "forceAuthentication": false
   },
   "config": {
-    "log_level": "INFO"
+    "log_level": "INFO",
+    "llm_responses_dataset": "history_SQL",
+    "llm_responses_column": "answer"
   },
   "name": "Traces",
-  "apiKey": "e:AES:X2:dRg7TQrWZvjbC7Pk6tDn62NN3nkbfmkBzuRBhHVhNtyR21RSdU0vt+BOsXaO/RM0HBpsLGMFyNzW9cmztulPyOxu44C3y1CUFUg+fnej2Mbd7Ot4A/f2",
+  "apiKey": "e:AES:X2:0drf8K+MMwmcqfEfMLfzQ7ZpQSqtg8gQAgvjRgvc23Zem4PSTLcMSR88SUu5jjYl0i6RpMSuHshtT09Xj0KRLoViuIGeiDijnDKIPzHMw2droMMZWRwq",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
