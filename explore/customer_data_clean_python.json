@@ -141,9 +141,7 @@
           "columnType": "ALPHANUM",
           "currentMode": "ALPHANUM",
           "sort": "count",
-          "selectedValues": {
-            "United States": true
-          }
+          "selectedValues": {}
         },
         "alphanumFilter": {
           "type": "alphanum",
@@ -215,10 +213,13 @@
         "displayWithEChartsByDefault": true,
         "genericDimension0": [
           {
-            "column": "Country",
-            "type": "ALPHANUM",
             "numParams": {
-              "emptyBinsMode": "ZEROS"
+              "mode": "FIXED_NB",
+              "emptyBinsMode": "ZEROS",
+              "binSize": 1.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "maxValues": 20,
             "generateOthersCategory": true,
@@ -254,7 +255,9 @@
             "multiplier": "Auto",
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "Country",
+            "type": "ALPHANUM"
           }
         ],
         "genericDimension1": [],
@@ -534,6 +537,7 @@
               "hasBackground": false
             },
             "addDetails": false,
+            "placementMode": "AUTO",
             "additionalMeasures": []
           }
         },
@@ -1061,6 +1065,7 @@
               "hasBackground": false
             },
             "addDetails": false,
+            "placementMode": "AUTO",
             "additionalMeasures": []
           }
         },
@@ -1263,10 +1268,13 @@
         "displayWithEChartsByDefault": true,
         "genericDimension0": [
           {
-            "column": "Country",
-            "type": "ALPHANUM",
             "numParams": {
-              "emptyBinsMode": "ZEROS"
+              "mode": "FIXED_NB",
+              "emptyBinsMode": "ZEROS",
+              "binSize": 1.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "maxValues": 20,
             "generateOthersCategory": true,
@@ -1302,15 +1310,20 @@
             "multiplier": "Auto",
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "Country",
+            "type": "ALPHANUM"
           }
         ],
         "genericDimension1": [
           {
-            "column": "High_Revenue",
-            "type": "ALPHANUM",
             "numParams": {
-              "emptyBinsMode": "ZEROS"
+              "mode": "FIXED_NB",
+              "emptyBinsMode": "ZEROS",
+              "binSize": 1.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "maxValues": 20,
             "generateOthersCategory": true,
@@ -1346,7 +1359,9 @@
             "multiplier": "Auto",
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "High_Revenue",
+            "type": "ALPHANUM"
           }
         ],
         "facetDimension": [],
@@ -1596,6 +1611,7 @@
               "hasBackground": false
             },
             "addDetails": false,
+            "placementMode": "AUTO",
             "additionalMeasures": []
           }
         },
@@ -1842,13 +1858,13 @@
         "displayWithEChartsByDefault": true,
         "genericDimension0": [
           {
-            "column": "age",
-            "type": "NUMERICAL",
             "numParams": {
-              "binSize": "5",
-              "emptyBinsMode": "ZEROS",
               "mode": "FIXED_SIZE",
-              "nbBins": "10"
+              "emptyBinsMode": "ZEROS",
+              "binSize": 5.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "maxValues": 100,
             "generateOthersCategory": true,
@@ -1884,15 +1900,20 @@
             "multiplier": "Auto",
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "age",
+            "type": "NUMERICAL"
           }
         ],
         "genericDimension1": [
           {
-            "column": "gender",
-            "type": "ALPHANUM",
             "numParams": {
-              "emptyBinsMode": "ZEROS"
+              "mode": "FIXED_NB",
+              "emptyBinsMode": "ZEROS",
+              "binSize": 1.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "maxValues": 20,
             "generateOthersCategory": true,
@@ -1928,7 +1949,9 @@
             "multiplier": "Auto",
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "gender",
+            "type": "ALPHANUM"
           }
         ],
         "facetDimension": [],
@@ -2178,6 +2201,7 @@
               "hasBackground": false
             },
             "addDetails": false,
+            "placementMode": "AUTO",
             "additionalMeasures": []
           }
         },
@@ -2424,10 +2448,13 @@
         "displayWithEChartsByDefault": true,
         "genericDimension0": [
           {
-            "column": "gender",
-            "type": "ALPHANUM",
             "numParams": {
-              "emptyBinsMode": "ZEROS"
+              "mode": "FIXED_NB",
+              "emptyBinsMode": "ZEROS",
+              "binSize": 1.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "maxValues": 20,
             "generateOthersCategory": true,
@@ -2463,7 +2490,9 @@
             "multiplier": "Auto",
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "gender",
+            "type": "ALPHANUM"
           }
         ],
         "genericDimension1": [],
@@ -2711,6 +2740,7 @@
               "hasBackground": false
             },
             "addDetails": false,
+            "placementMode": "AUTO",
             "additionalMeasures": []
           }
         },
@@ -2906,5 +2936,6 @@
   "interactiveSearch": {
     "savedQueries": []
   },
-  "customMeasures": []
+  "customMeasures": [],
+  "reusableDimensions": []
 }
