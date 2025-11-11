@@ -5,10 +5,6 @@
     {
       "objectId": "history",
       "objectType": "DATASET"
-    },
-    {
-      "objectId": "api_history",
-      "objectType": "DATASET"
     }
   ],
   "shared": [],
