@@ -10,11 +10,11 @@
     {
       "versionId": "v1",
       "versionTag": {
-        "versionNumber": 1,
+        "versionNumber": 2,
         "lastModifiedBy": {
           "login": "lucie.luneau@dataiku.com"
         },
-        "lastModifiedOn": 1762885036618
+        "lastModifiedOn": 1762885036725
       },
       "creationTag": {
         "versionNumber": 0,
