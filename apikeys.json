@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "execSQLLike": false,
+    "localDatasets": [
+      {
+        "datasets": [],
+        "privileges": [
+          "READ_DATA",
+          "READ_METADATA",
+          "READ_SCHEMA"
+        ]
+      }
+    ],
+    "projectPrivileges": {
+      "admin": false,
+      "editPermissions": false,
+      "readProjectContent": false,
+      "writeProjectContent": false,
+      "exportDatasetsData": false,
+      "readDashboards": false,
+      "writeDashboards": false,
+      "moderateDashboards": false,
+      "publishToDataCollections": false,
+      "shareToWorkspaces": false,
+      "runScenarios": false,
+      "manageDashboardAuthorizations": false,
+      "manageExposedElements": false,
+      "manageAdditionalDashboardUsers": false,
+      "executeApp": false
+    },
+    "onBehalf": "OrgOGxy",
+    "expiresOn": 0,
+    "id": "WP0oFpb5YQZHZZAP",
+    "key": "sha256:bHCkVAY0:b24884f5f24b6ae1f86b4b7eeb531c15e5952561dcbc6fd764137fac8bedd029",
+    "label": "Key for Web app Hub(OrgOGxy)",
+    "createdOn": 1762878900705
+  }
+]
