@@ -1,12 +1,7 @@
 {
   "name": "Webapp",
   "color": "#C82423",
-  "items": [
-    {
-      "objectId": "history",
-      "objectType": "DATASET"
-    }
-  ],
+  "items": [],
   "shared": [],
   "position": {},
   "tags": [],
