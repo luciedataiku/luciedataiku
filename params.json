@@ -147,6 +147,7 @@
       "exportEditableDatasets": true,
       "exportPromptStudioHistories": false,
       "exportNotebooks": true,
+      "exportDatasetResources": true,
       "includedDatasetsData": [
         {
           "name": "web_last_year",
@@ -207,6 +208,7 @@
       "zonesManualPositioning": false
     },
     "gitCommitMode": "AUTO",
+    "useRemoteGit": true,
     "disableAutomaticTriggers": false,
     "integrations": {
       "integrations": []
