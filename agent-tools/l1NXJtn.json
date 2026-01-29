@@ -1,46 +1,38 @@
 {
-  "name": "Text2SQL_tool",
-  "type": "Custom_agent_tool_sql-question-answering-tool_sql-question-answering",
-  "params": {
-    "config": {
-      "datasets": [
-        "customer_data_clean_python"
-      ],
-      "connection": "managed-snowflake",
-      "llmId": "openai:openai:gpt-5-nano",
-      "additionalInformation": "Use this tool to answers questions related to the customer_data_clean_python dataset by generating the right SQL to answer the question and returning the result of the SQL query in plain English.",
-      "hard_sql_limit": 200,
-      "return_value_mode": "AUTO",
-      "max_records_for_artifact": -1,
-      "sample_values_strategy": "NONE",
-      "sample_values_from_data_cardinality_cutoff": 30,
-      "include_column_names_in_descriptor": true,
-      "include_column_descriptions_in_descriptor": true
+    "name": "Text2SQL_tool",
+    "type": "Custom_agent_tool_sql-question-answering-tool_sql-question-answering",
+    "params": {
+        "config": {
+            "datasets": [
+                "customer_data_clean_python"
+            ],
+            "connection": "managed-snowflake",
+            "llmId": "openai:openai:gpt-5-nano",
+            "additionalInformation": "Use this tool to answers questions related to the customer_data_clean_python dataset by generating the right SQL to answer the question and returning the result of the SQL query in plain English.",
+            "hard_sql_limit": 200,
+            "return_value_mode": "AUTO",
+            "max_records_for_artifact": -1,
+            "sample_values_strategy": "NONE",
+            "sample_values_from_data_cardinality_cutoff": 30,
+            "include_column_names_in_descriptor": true,
+            "include_column_descriptions_in_descriptor": true
+        },
+        "containerExecSelection": {
+            "containerMode": "NONE"
+        }
     },
-    "containerExecSelection": {
-      "containerMode": "NONE"
-    }
-  },
-  "quickTestQuery": {
-    "input": {
-      "question": {
-        "type": "string",
-        "description": "What is the total revenue by country for people over 35?"
-      }
+    "dkuProperties": [],
+    "creationTag": {
+        "versionNumber": 0,
+        "lastModifiedBy": {
+            "login": "admin"
+        },
+        "lastModifiedOn": 1742306271134
     },
-    "context": {}
-  },
-  "dkuProperties": [],
-  "creationTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "admin"
+    "tags": [],
+    "customFields": {},
+    "checklists": {
+        "checklists": []
     },
-    "lastModifiedOn": 1742306271134
-  },
-  "tags": [],
-  "customFields": {},
-  "checklists": {
-    "checklists": []
-  }
+    "quickTestQueryStr": "{\n  \"input\": {\n    \"question\": {\n      \"type\": \"string\",\n      \"description\": \"What is the total revenue by country for people over 35?\"\n    }\n  },\n  \"context\": {}\n}"
 }

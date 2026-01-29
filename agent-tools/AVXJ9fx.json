@@ -1,45 +1,36 @@
 {
-  "name": "Customer_Lookup",
-  "type": "DatasetRowLookup",
-  "params": {
-    "datasetRef": "customer_data_clean_python",
-    "usableLookupColumns": [
-      "customer_id"
-    ],
-    "returnedColumns": [
-      "ip",
-      "Country",
-      "age",
-      "price_first_item_purchased",
-      "gender",
-      "revenue",
-      "Tier_Rev",
-      "High_Revenue"
-    ],
-    "retrievalMode": "SINGLE_RECORD"
-  },
-  "quickTestQuery": {
-    "input": {
-      "filter": {
-        "column": "customer_id",
-        "value": "218013bf23",
-        "operator": "EQUALS"
-      }
+    "name": "Customer_Lookup",
+    "type": "DatasetRowLookup",
+    "params": {
+        "datasetRef": "customer_data_clean_python",
+        "usableLookupColumns": [
+            "customer_id"
+        ],
+        "returnedColumns": [
+            "ip",
+            "Country",
+            "age",
+            "price_first_item_purchased",
+            "gender",
+            "revenue",
+            "Tier_Rev",
+            "High_Revenue"
+        ],
+        "retrievalMode": "SINGLE_RECORD"
     },
-    "context": {}
-  },
-  "dkuProperties": [],
-  "additionalDescriptionForLLM": "This tool should be used to provide information about a customer when it\u0027s provided with the customer id. The tool should return general demographics of the customer.",
-  "creationTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "admin"
+    "dkuProperties": [],
+    "additionalDescriptionForLLM": "This tool should be used to provide information about a customer when it's provided with the customer id. The tool should return general demographics of the customer.",
+    "creationTag": {
+        "versionNumber": 0,
+        "lastModifiedBy": {
+            "login": "admin"
+        },
+        "lastModifiedOn": 1742306097344
     },
-    "lastModifiedOn": 1742306097344
-  },
-  "tags": [],
-  "customFields": {},
-  "checklists": {
-    "checklists": []
-  }
+    "tags": [],
+    "customFields": {},
+    "checklists": {
+        "checklists": []
+    },
+    "quickTestQueryStr": "{\n  \"input\": {\n    \"filter\": {\n      \"column\": \"customer_id\",\n      \"value\": \"218013bf23\",\n      \"operator\": \"EQUALS\"\n    }\n  },\n  \"context\": {}\n}"
 }

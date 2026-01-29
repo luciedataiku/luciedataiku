@@ -1,31 +1,22 @@
 {
-  "name": "predict_high_value",
-  "type": "ClassicalPredictionModelPredict",
-  "params": {
-    "smRef": "2hfV29H6"
-  },
-  "quickTestQuery": {
-    "input": {
-      "record": {
-        "age": 30,
-        "gender": "F",
-        "Country": "United States"
-      }
+    "name": "predict_high_value",
+    "type": "ClassicalPredictionModelPredict",
+    "params": {
+        "smRef": "2hfV29H6"
     },
-    "context": {}
-  },
-  "dkuProperties": [],
-  "additionalDescriptionForLLM": "Use this model to predict whether or not a customer will become a High Value customer.  The Prediction tells us 1 when the an customer will be a High Value customer , 0 when the customer will not be High Value customer",
-  "creationTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "admin"
+    "dkuProperties": [],
+    "additionalDescriptionForLLM": "Use this model to predict whether or not a customer will become a High Value customer.  The Prediction tells us 1 when the an customer will be a High Value customer , 0 when the customer will not be High Value customer",
+    "creationTag": {
+        "versionNumber": 0,
+        "lastModifiedBy": {
+            "login": "admin"
+        },
+        "lastModifiedOn": 1742306784348
     },
-    "lastModifiedOn": 1742306784348
-  },
-  "tags": [],
-  "customFields": {},
-  "checklists": {
-    "checklists": []
-  }
+    "tags": [],
+    "customFields": {},
+    "checklists": {
+        "checklists": []
+    },
+    "quickTestQueryStr": "{\n  \"input\": {\n    \"record\": {\n      \"age\": 30,\n      \"gender\": \"F\",\n      \"Country\": \"United States\"\n    }\n  },\n  \"context\": {}\n}"
 }

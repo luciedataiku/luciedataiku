@@ -1,46 +1,38 @@
 {
-  "name": "SQL Query",
-  "type": "Custom_agent_tool_sql-question-answering-tool_sql-question-answering",
-  "params": {
-    "config": {
-      "hard_sql_limit": 200,
-      "return_value_mode": "AUTO",
-      "max_records_for_artifact": -1,
-      "sample_values_strategy": "NONE",
-      "sample_values_from_data_cardinality_cutoff": 30,
-      "include_column_names_in_descriptor": true,
-      "include_column_descriptions_in_descriptor": true,
-      "datasets": [
-        "customer_data_clean_python"
-      ],
-      "connection": "managed-snowflake",
-      "llmId": "openai:openai:gpt-5",
-      "additionalInformation": "Use this tool to answers questions related to the customer_data_clean_python dataset by generating the right SQL to answer the question and returning the result of the SQL query in plain English."
+    "name": "SQL Query",
+    "type": "Custom_agent_tool_sql-question-answering-tool_sql-question-answering",
+    "params": {
+        "config": {
+            "hard_sql_limit": 200,
+            "return_value_mode": "AUTO",
+            "max_records_for_artifact": -1,
+            "sample_values_strategy": "NONE",
+            "sample_values_from_data_cardinality_cutoff": 30,
+            "include_column_names_in_descriptor": true,
+            "include_column_descriptions_in_descriptor": true,
+            "datasets": [
+                "customer_data_clean_python"
+            ],
+            "connection": "managed-snowflake",
+            "llmId": "openai:openai:gpt-5",
+            "additionalInformation": "Use this tool to answers questions related to the customer_data_clean_python dataset by generating the right SQL to answer the question and returning the result of the SQL query in plain English."
+        },
+        "containerExecSelection": {
+            "containerMode": "NONE"
+        }
     },
-    "containerExecSelection": {
-      "containerMode": "NONE"
-    }
-  },
-  "quickTestQuery": {
-    "input": {
-      "question": {
-        "type": "string",
-        "description": "what is the highest value in age column?"
-      }
+    "dkuProperties": [],
+    "creationTag": {
+        "versionNumber": 0,
+        "lastModifiedBy": {
+            "login": "lucie.luneau@dataiku.com"
+        },
+        "lastModifiedOn": 1762883484790
     },
-    "context": {}
-  },
-  "dkuProperties": [],
-  "creationTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "lucie.luneau@dataiku.com"
+    "tags": [],
+    "customFields": {},
+    "checklists": {
+        "checklists": []
     },
-    "lastModifiedOn": 1762883484790
-  },
-  "tags": [],
-  "customFields": {},
-  "checklists": {
-    "checklists": []
-  }
+    "quickTestQueryStr": "{\n  \"input\": {\n    \"question\": {\n      \"type\": \"string\",\n      \"description\": \"what is the highest value in age column?\"\n    }\n  },\n  \"context\": {}\n}"
 }

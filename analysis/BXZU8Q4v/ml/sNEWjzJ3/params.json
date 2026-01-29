@@ -3926,5 +3926,6 @@
     "predictionDisplayCharts": [],
     "customMeasures": [],
     "reusableDimensions": [],
-    "labels": []
+    "labels": [],
+    "customTrainTestIntervalsEndDatesMigrated": true
 }

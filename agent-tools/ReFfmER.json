@@ -28,12 +28,6 @@
         ],
         "columnsDescriptions": []
     },
-    "quickTestQuery": {
-        "input": {
-            "searchQuery": "What is our return policy?"
-        },
-        "context": {}
-    },
     "dkuProperties": [],
     "creationTag": {
         "versionNumber": 0,
@@ -46,5 +40,6 @@
     "customFields": {},
     "checklists": {
         "checklists": []
-    }
+    },
+    "quickTestQueryStr": "{\n  \"input\": {\n    \"searchQuery\": \"What is our return policy?\"\n  },\n  \"context\": {}\n}"
 }
